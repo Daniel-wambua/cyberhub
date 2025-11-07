@@ -120,9 +120,6 @@ Responsive design with mobile filter drawer and touch-optimized controls
 ### 🎯 SEO Optimized
 Individual pages for each resource with Open Graph, Twitter Cards, and JSON-LD structured data
 
-### 🚀 Auto-Description Fetching
-Automatically fetches genuine descriptions from websites using intelligent HTML parsing
-
 ---
 
 ## Project Structure
