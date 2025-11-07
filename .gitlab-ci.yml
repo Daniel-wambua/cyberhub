@@ -13,15 +13,14 @@ mirror_readme_to_github:
   
   before_script:
     - apk add --no-cache git openssh-client bash
-    - eval $(ssh-agent -s)
     - mkdir -p ~/.ssh
     - chmod 700 ~/.ssh
     - cp "$GITHUB_SSH_PRIVATE_KEY" ~/.ssh/id_ed25519
     - chmod 600 ~/.ssh/id_ed25519
-    - ssh-add ~/.ssh/id_ed25519
     - ssh-keyscan github.com >> ~/.ssh/known_hosts
     - git config --global user.name "Richie Havoc"
     - git config --global user.email "wambuahdaniel@gmail.com"
+    - git config --global core.sshCommand "ssh -i ~/.ssh/id_ed25519 -o IdentitiesOnly=yes"
   
   script:
     - git clone git@github.com:Daniel-wambua/cyberhub.git /tmp/github_repo
