@@ -11,6 +11,9 @@ mirror_readme_to_github:
       - README.md
   
   before_script:
+    # Install bash for script execution
+    - apk add --no-cache bash
+    
     # Configure git
     - git config --global user.name "Richie Havoc"
     - git config --global user.email "wambuahdaniel@gmail.com"
@@ -30,9 +33,16 @@ mirror_readme_to_github:
     # Copy the README.md from GitLab to GitHub repo
     - cp ../README.md ./README.md
     
-    # Commit and push if there are changes
+    # Check for changes and commit
     - git add README.md
-    - git diff --staged --quiet && echo "No changes to README.md" || (git commit -m "🔄 Auto-sync README.md from GitLab [skip ci]" && git push origin main && echo "✅ README.md synced to GitHub successfully")
+    - |
+      if ! git diff --staged --quiet; then
+        git commit -m "🔄 Auto-sync README.md from GitLab [skip ci]"
+        git push origin main
+        echo "✅ README.md synced to GitHub successfully"
+      else
+        echo "ℹ️ No changes to README.md"
+      fi
   
   only:
     - main
