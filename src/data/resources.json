@@ -4748,10 +4748,10 @@
   },
   {
     "id": 373,
-    "title": "Github",
+    "title": "SecLists",
     "url": "https://github.com/danielmiessler/SecLists",
     "description": "Collection of multiple types of lists used during security assessments, including usernames, passwords, and fuzzing payloads",
-    "category": "Tools",
+    "category": "Wordlists",
     "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
     "tags": [
       "Tools"
@@ -5587,7 +5587,7 @@
   {
     "id": 442,
     "title": "https://raw.githubusercontent.com/DragonJAR/Security-Wordlist/main/LFI-WordList-Linux",
-    "url": "https://raw.githubusercontent.com/DragonJAR/Security-Wordlist/main/LFI-WordList-Linux",
+    "url": "https://github.com/DragonJAR/Security-Wordlist/",
     "description": "Password and word lists for security testing",
     "category": "Wordlists",
     "favicon": "https://www.google.com/s2/favicons?domain=raw.githubusercontent.com&sz=64",
@@ -5599,7 +5599,7 @@
   {
     "id": 443,
     "title": "https://raw.githubusercontent.com/DragonJAR/Security-Wordlist/main/LFI-WordList-Windows",
-    "url": "https://raw.githubusercontent.com/DragonJAR/Security-Wordlist/main/LFI-WordList-Windows",
+    "url": "https://github.com/DragonJAR/Security-Wordlist/",
     "description": "Password and word lists for security testing",
     "category": "Wordlists",
     "favicon": "https://www.google.com/s2/favicons?domain=raw.githubusercontent.com&sz=64",
