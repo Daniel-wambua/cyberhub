@@ -9,40 +9,25 @@ mirror_readme_to_github:
   only:
     changes:
       - README.md
+    refs:
+      - main
   
   before_script:
     # Install bash for script execution
-    - apk add --no-cache bash
-    
+    - apk add --no-cache bash openssh-client
     # Configure git
     - git config --global user.name "Richie Havoc"
     - git config --global user.email "wambuahdaniel@gmail.com"
-    
     # Set up SSH
     - mkdir -p ~/.ssh
     - chmod 700 ~/.ssh
-    - echo "$GITHUB_SSH_PRIVATE_KEY" > ~/.ssh/id_rsa
+    - cat "$GITHUB_SSH_PRIVATE_KEY" > ~/.ssh/id_rsa
     - chmod 600 ~/.ssh/id_rsa
-    - ssh-keyscan -H github.com >> ~/.ssh/known_hosts
+    - ssh-keyscan -H github.com >> ~/.ssh/known_hosts 2>/dev/null
   
   script:
-    # Clone the GitHub repository
     - git clone git@github.com:Daniel-wambua/cyberhub.git github_repo
     - cd github_repo
-    
-    # Copy the README.md from GitLab to GitHub repo
     - cp ../README.md ./README.md
-    
-    # Check for changes and commit
     - git add README.md
-    - |
-      if ! git diff --staged --quiet; then
-        git commit -m "🔄 Auto-sync README.md from GitLab [skip ci]"
-        git push origin main
-        echo "✅ README.md synced to GitHub successfully"
-      else
-        echo "ℹ️ No changes to README.md"
-      fi
-  
-  only:
-    - main
+    - bash -c 'if ! git diff --staged --quiet; then git commit -m "🔄 Auto-sync README.md from GitLab [skip ci]" && git push origin main && echo "✅ README.md synced"; else echo "ℹ️ No changes"; fi'
