@@ -32,14 +32,7 @@ mirror_readme_to_github:
     
     # Commit and push if there are changes
     - git add README.md
-    - |
-      if git diff --staged --quiet; then
-        echo "No changes to README.md"
-      else
-        git commit -m "🔄 Auto-sync README.md from GitLab [skip ci]"
-        git push origin main
-        echo "✅ README.md synced to GitHub successfully"
-      fi
+    - git diff --staged --quiet && echo "No changes to README.md" || (git commit -m "🔄 Auto-sync README.md from GitLab [skip ci]" && git push origin main && echo "✅ README.md synced to GitHub successfully")
   
   only:
     - main
