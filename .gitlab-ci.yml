@@ -1,0 +1,45 @@
+stages:
+  - mirror
+
+mirror_readme_to_github:
+  stage: mirror
+  image: alpine/git:latest
+  
+  # Only run when README.md changes
+  only:
+    changes:
+      - README.md
+  
+  before_script:
+    # Configure git
+    - git config --global user.name "Richie Havoc"
+    - git config --global user.email "wambuahdaniel@gmail.com"
+    
+    # Set up SSH
+    - mkdir -p ~/.ssh
+    - chmod 700 ~/.ssh
+    - echo "$GITHUB_SSH_PRIVATE_KEY" > ~/.ssh/id_rsa
+    - chmod 600 ~/.ssh/id_rsa
+    - ssh-keyscan -H github.com >> ~/.ssh/known_hosts
+  
+  script:
+    # Clone the GitHub repository
+    - git clone git@github.com:Daniel-wambua/cyberhub.git github_repo
+    - cd github_repo
+    
+    # Copy the README.md from GitLab to GitHub repo
+    - cp ../README.md ./README.md
+    
+    # Commit and push if there are changes
+    - git add README.md
+    - |
+      if git diff --staged --quiet; then
+        echo "No changes to README.md"
+      else
+        git commit -m "🔄 Auto-sync README.md from GitLab [skip ci]"
+        git push origin main
+        echo "✅ README.md synced to GitHub successfully"
+      fi
+  
+  only:
+    - main
