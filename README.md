@@ -1,41 +1,35 @@
 <h1 align="center">CyberHub - Cybersecurity Resource Hub</h1>
 <p align="center">
-<a href="https://github.com/richie-havoc/cyberhub"><img src="https://img.shields.io/badge/security-hub-blue?style=for-the-badge&logo=shield" width="200" /><br /></a>
+<a href="https://github.com/Daniel-wambua/cyberhub"><img src="public/prof.png" width="200" /><br /></a>
 <i>A modern, automated cybersecurity resource hub</i>
 <br />
 <i>Built with Astro, featuring 458+ curated resources with genuine descriptions</i>
 <br />
-<b>🌐 <a href="https://cyberhub.vercel.app/">cyberhub.vercel.app</a> | 📦 <a href="https://github.com/richie-havoc/cyberhub"><code>458 Resources</code></a></b> <br />
+<b>🌐 <a href="https://cyberhub.havocsec.tech">cyberhub.</a> | 📦 <a href="https://github.com/Daniel-wambua/cyberhub"><code>Resources</code></a></b> <br />
 </p>
 
 ## Motive
-To create a comprehensive, automatically maintained cybersecurity resource hub.
-I did it this way so that I don't need to manually update hundreds of resource descriptions.
+CyberHub was built to eliminate one of cybersecurity’s biggest time-wasters:  
+> **Finding quality, up-to-date learning and research resources.**
+
+Instead of manually maintaining endless bookmarks or relying on outdated “awesome lists,”  
+CyberHub automates the entire process — collecting, verifying, and describing hundreds of tools and platforms across cybersecurity, IT, and computer science.
+
+This project is both a **learning accelerator** and a **proof-of-concept** in intelligent automation.
 
 <details>
   <summary>About the Developer</summary>
 
 > **Professional Background**<br>
-> I'm a cybersecurity enthusiast and full-stack developer passionate about automation, open-source tools, and building systems that work smarter, not harder. This project showcases modern web development practices combined with practical automation for the cybersecurity community.
+> I'm a cybersecurity enthusiast and full-stack developer passionate about automation,Security, open-source tools, and building systems that work smarter, not harder. This project showcases modern web development practices combined with practical automation for the cybersecurity community.
 >
-> This resource hub automation reflects my philosophy: why manually maintain hundreds of descriptions when you can build intelligent systems that fetch, validate, and update them automatically? The entire pipeline is designed for maximum efficiency and genuine content accuracy.
+> This resource hub automation reflects my philosophy: why manually maintain hundreds of descriptions when you can build intelligent systems that fetch, validate, and update them automatically? The entire pipeline is designed for maximum efficiency and genuine content accuracy.CyberHub is an experiment in that philosophy: build once, automate forever
 
 </details>
 
 ---
 
 ## About
-
-The resource content is defined in [`resources.yaml`](/resources.yaml), automatically synced to JSON, and enriched with genuine descriptions fetched directly from each website. A dark/light theme toggle, favorites system, and mobile-friendly interface provide the best user experience.
-
-The system features:
-- **Automatic description fetching** from websites using JSDOM and intelligent HTML parsing
-- **Smart duplicate detection** handling www/non-www and http/https variations
-- **Individual SEO pages** for each resource with Open Graph and Twitter Card meta tags
-- **Dynamic sitemap generation** and robots.txt for search engine optimization
-- **Mobile filter drawer** with category selection and favorites
-- **Hover preview tooltips** on desktop for quick resource insights
-- **Theme persistence** using localStorage across sessions
 
 The entire pipeline is optimized for content accuracy and user experience, with automatic handling of failed requests and fallback descriptions to ensure professional presentation.
 
@@ -45,19 +39,13 @@ Why? ...Because why spend hours manually updating resource descriptions, when yo
 
 ## Usage
 
-### Option #1 - GitLab
-1. Fork the repo
-2. Update resources.yaml with your own resources
-3. Run `npm run sync` to fetch descriptions automatically
-4. Push to GitLab, and deploy to Vercel/Netlify/GitHub Pages
-
 <details><summary>Scripts</summary>
 
 | Script              | Description                                                           | Usage                         |
 | :------------------ | :-------------------------------------------------------------------- | :---------------------------: |
 | `sync`              | Quick sync from YAML to JSON with automatic description fetching     | `npm run sync`                |
 | `fetch-descriptions`| Fetch genuine descriptions for all resources from their websites      | `npm run fetch-descriptions`  |
-| `build`             | Build production site with all 459 pages (458 resources + homepage)  | `npm run build`               |
+| `build`             | Build production site with all  pages   | `npm run build`               |
 | `dev`               | Start development server at localhost:4321                            | `npm run dev`                 |
 | `preview`           | Preview production build locally                                      | `npm run preview`             |
 
@@ -113,14 +101,6 @@ flowchart LR
 
 ---
 
-## Editing
-Modify resources by editing [`resources.yaml`](/resources.yaml)<br>
-If you need to customize components, edit files in [`src/components/`](/src/components/)<br>
-To change the page layout, edit [`src/pages/index.astro`](/src/pages/index.astro)<br>
-Or to modify styles and theming, edit [`src/styles/global.css`](/src/styles/global.css)<br>
-All automation scripts are located in [`src/scripts/`](/src/scripts/)<br>
-The description fetching system is in [`src/scripts/fetchDescriptions.js`](/src/scripts/fetchDescriptions.js)<br>
-
 ---
 
 ## Features
@@ -166,10 +146,10 @@ Automatically fetches genuine descriptions from websites using intelligent HTML 
 ## Screenshot
 
 <h3 align="center">Desktop 🖥️</h3>
-<p align="center"><img width="650" src="https://via.placeholder.com/650x400/1a1b26/58a6ff?text=CyberHub+Desktop+View" alt="Desktop View" /></p>
+<p align="center"><img width="650" src="public/laptop.png" alt="Desktop View" /></p>
 
 <h3 align="center">Mobile 📱</h3>
-<p align="center"><img width="350" src="https://via.placeholder.com/350x600/1a1b26/58a6ff?text=CyberHub+Mobile+View" alt="Mobile View" /></p>
+<p align="center"><img width="350" src="public/mobile.jpg" alt="Mobile View" /></p>
 
 ---
 
@@ -194,7 +174,7 @@ Found a bug or have a suggestion? Open an issue and I'll take a look.
 
 ---
 
-## Attribution
+## Attribution/credits
 This project uses the following open-source libraries:
 
 - [Astro](https://astro.build/)
@@ -207,7 +187,7 @@ This project uses the following open-source libraries:
 
 ## License
 
-> _**[CyberHub](https://github.com/richie-havoc/cyberhub)** is licensed under [MIT](https://github.com/richie-havoc/cyberhub/blob/HEAD/LICENSE) © [Havoc](https://havocsec.me) 2025._<br>
+> _**[CyberHub](https://github.com/Daniel-wambua/cyberhub)** is licensed under [MIT](https://github.com/Daniel-wambua/cyberhub/blob/HEAD/LICENSE) © [Havoc](https://lab.havocsec.me) 2025._<br>
 > <sup align="right">For information, see <a href="https://tldrlegal.com/license/mit-license">TLDR Legal > MIT</a></sup>
 
 <details>
@@ -255,4 +235,5 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
    |     |_   |   |  | |_|   ||   |___ |   |  | ||   _   ||       || |_|   |
    |_______|  |___|  |_______||_______||___|  |_||__| |__||_______||_______|
 -->
+
 
