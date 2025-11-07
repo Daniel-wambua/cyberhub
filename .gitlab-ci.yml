@@ -16,7 +16,7 @@ mirror_readme_to_github:
     - eval $(ssh-agent -s)
     - mkdir -p ~/.ssh
     - chmod 700 ~/.ssh
-    - cat "$GITHUB_SSH_PRIVATE_KEY" > ~/.ssh/id_ed25519
+    - echo "$GITHUB_SSH_PRIVATE_KEY" > ~/.ssh/id_ed25519
     - chmod 600 ~/.ssh/id_ed25519
     - ssh-add ~/.ssh/id_ed25519
     - ssh-keyscan github.com >> ~/.ssh/known_hosts
