@@ -169,7 +169,7 @@ Found a bug or have a suggestion? Open an issue and I'll take a look.
 ---
 
 ## Attribution/credits
-This project uses the following open-source libraries:
+This project was made possible by the following open-source libraries:
 
 - [Astro](https://astro.build/)
 - [TailwindCSS](https://tailwindcss.com/)
@@ -229,6 +229,7 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
    |     |_   |   |  | |_|   ||   |___ |   |  | ||   _   ||       || |_|   |
    |_______|  |___|  |_______||_______||___|  |_||__| |__||_______||_______|
 -->
+
 
 
 
