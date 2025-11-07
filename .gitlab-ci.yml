@@ -19,13 +19,15 @@ mirror_readme_to_github:
   script:
     - git clone https://oauth2:${GITHUB_TOKEN}@github.com/Daniel-wambua/cyberhub.git /tmp/github_repo
     - cp README.md /tmp/github_repo/README.md
+    - mkdir -p /tmp/github_repo/public
+    - cp -r public/prof.png public/laptop.png public/mobile.jpg /tmp/github_repo/public/ 2>/dev/null || true
     - cd /tmp/github_repo
-    - git add README.md
+    - git add README.md public/
     - |
       if git diff --cached --quiet; then
-        echo "No changes to README.md"
+        echo "No changes to README.md or images"
       else
-        git commit -m "🔄 Auto-sync README.md from GitLab"
+        git commit -m "🔄 Auto-sync README.md and images from GitLab"
         git push origin main
-        echo "README.md synced to GitHub"
+        echo "README.md and images synced to GitHub"
       fi
