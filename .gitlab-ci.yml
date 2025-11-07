@@ -12,18 +12,12 @@ mirror_readme_to_github:
       - main
   
   before_script:
-    - apk add --no-cache git openssh-client bash
-    - mkdir -p ~/.ssh
-    - chmod 700 ~/.ssh
-    - cp "$GITHUB_SSH_PRIVATE_KEY" ~/.ssh/id_ed25519
-    - chmod 600 ~/.ssh/id_ed25519
-    - ssh-keyscan github.com >> ~/.ssh/known_hosts
+    - apk add --no-cache git bash curl
     - git config --global user.name "Richie Havoc"
     - git config --global user.email "wambuahdaniel@gmail.com"
-    - git config --global core.sshCommand "ssh -i ~/.ssh/id_ed25519 -o IdentitiesOnly=yes"
   
   script:
-    - git clone git@github.com:Daniel-wambua/cyberhub.git /tmp/github_repo
+    - git clone https://oauth2:${GITHUB_TOKEN}@github.com/Daniel-wambua/cyberhub.git /tmp/github_repo
     - cp README.md /tmp/github_repo/README.md
     - cd /tmp/github_repo
     - git add README.md
