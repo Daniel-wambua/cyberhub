@@ -115,7 +115,7 @@ Bookmark your favorite resources with localStorage persistence across sessions
 Responsive design with mobile filter drawer and touch-optimized controls
 
 ### 🎯 SEO Optimized
-Individual pages for each resource with Open Graph, Twitter Cards, and JSON-LD structured data,etc.
+Individual pages for each resource with Open Graph, Twitter Cards, and JSON-LD structured data.
 
 ---
 
@@ -229,5 +229,6 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
    |     |_   |   |  | |_|   ||   |___ |   |  | ||   _   ||       || |_|   |
    |_______|  |___|  |_______||_______||___|  |_||__| |__||_______||_______|
 -->
+
 
 
