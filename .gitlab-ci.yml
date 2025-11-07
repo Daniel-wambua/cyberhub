@@ -3,9 +3,8 @@ stages:
 
 mirror_readme_to_github:
   stage: mirror
-  image: alpine/git:latest
+  image: alpine:latest
   
-  # Only run when README.md changes
   only:
     changes:
       - README.md
@@ -13,21 +12,27 @@ mirror_readme_to_github:
       - main
   
   before_script:
-    # Install bash for script execution
-    - apk add --no-cache bash openssh-client
-    # Configure git
-    - git config --global user.name "Richie Havoc"
-    - git config --global user.email "wambuahdaniel@gmail.com"
-    # Set up SSH
+    - apk add --no-cache git openssh-client bash
+    - eval $(ssh-agent -s)
     - mkdir -p ~/.ssh
     - chmod 700 ~/.ssh
     - cat "$GITHUB_SSH_PRIVATE_KEY" > ~/.ssh/id_rsa
     - chmod 600 ~/.ssh/id_rsa
-    - ssh-keyscan -H github.com >> ~/.ssh/known_hosts 2>/dev/null
+    - ssh-add ~/.ssh/id_rsa
+    - ssh-keyscan github.com >> ~/.ssh/known_hosts
+    - git config --global user.name "Richie Havoc"
+    - git config --global user.email "wambuahdaniel@gmail.com"
   
   script:
-    - git clone git@github.com:Daniel-wambua/cyberhub.git github_repo
-    - cd github_repo
-    - cp ../README.md ./README.md
+    - git clone git@github.com:Daniel-wambua/cyberhub.git /tmp/github_repo
+    - cp README.md /tmp/github_repo/README.md
+    - cd /tmp/github_repo
     - git add README.md
-    - bash -c 'if ! git diff --staged --quiet; then git commit -m "🔄 Auto-sync README.md from GitLab [skip ci]" && git push origin main && echo "✅ README.md synced"; else echo "ℹ️ No changes"; fi'
+    - |
+      if git diff --cached --quiet; then
+        echo "No changes to README.md"
+      else
+        git commit -m "🔄 Auto-sync README.md from GitLab"
+        git push origin main
+        echo "README.md synced to GitHub"
+      fi
