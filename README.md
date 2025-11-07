@@ -219,7 +219,7 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 <!-- License + Copyright -->
 <p align="center">
-  <i>© <a href="https://havocsec.me">Havoc</a> 2025</i><br>
+  <i>© <a href="https://lab.havocsec.me">Havoc</a> 2025</i><br>
   <i>Licensed under <a href="https://opensource.org/licenses/MIT">MIT</a></i><br>
   <a href="https://gitlab.com/richie-havoc"><img src="https://i.ibb.co/4KtpYxb/octocat-clean-mini.png" /></a><br>
   <sup>Thanks for visiting :)</sup>
