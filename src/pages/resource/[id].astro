@@ -1,0 +1,139 @@
+---
+import '../../styles/global.css';
+import resources from '../../data/resources.json';
+
+export async function getStaticPaths() {
+  return resources.map((resource) => ({
+    params: { id: resource.id.toString() },
+    props: { resource },
+  }));
+}
+
+const { resource } = Astro.props;
+const { id, title, url, description, category, tags, favicon, verified, lastUpdated } = resource;
+---
+
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- Primary Meta Tags -->
+  <title>{title} - CyberHub Resource</title>
+  <meta name="title" content={`${title} - CyberHub Resource`} />
+  <meta name="description" content={description || `${title} - Curated cybersecurity resource from CyberHub`} />
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content={`https://cyberhub.vercel.app/resource/${id}`} />
+  <meta property="og:title" content={`${title} - CyberHub`} />
+  <meta property="og:description" content={description || `${title} - Curated cybersecurity resource`} />
+  {favicon && <meta property="og:image" content={favicon} />}
+  
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary" />
+  <meta property="twitter:url" content={`https://cyberhub.vercel.app/resource/${id}`} />
+  <meta property="twitter:title" content={`${title} - CyberHub`} />
+  <meta property="twitter:description" content={description || `${title} - Curated cybersecurity resource`} />
+  
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": title,
+    "description": description,
+    "url": url,
+    "category": category,
+    "applicationCategory": "SecurityApplication",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  })} />
+  
+</head>
+<body class="bg-dark-bg text-gray-100 min-h-screen">
+  <div class="container mx-auto px-4 py-12 max-w-4xl">
+    <!-- Back Button -->
+    <a href="/" class="inline-flex items-center gap-2 text-cyber-blue hover:text-cyber-green transition-colors mb-8">
+      <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+      </svg>
+      Back to CyberHub
+    </a>
+    
+    <!-- Resource Card -->
+    <div class="bg-dark-card border border-dark-border rounded-lg p-8">
+      <div class="flex items-start gap-4 mb-6">
+        {favicon && (
+          <img 
+            src={favicon} 
+            alt={`${title} favicon`}
+            class="w-16 h-16 rounded"
+          />
+        )}
+        <div class="flex-1">
+          <h1 class="text-3xl font-bold text-white mb-2">{title}</h1>
+          <div class="flex items-center gap-3 flex-wrap">
+            <span class="px-3 py-1 text-sm rounded-full bg-cyber-blue/20 text-cyber-blue">
+              {category}
+            </span>
+            {verified && (
+              <span class="px-3 py-1 text-sm rounded-full bg-green-500/20 text-green-400 flex items-center gap-1">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                </svg>
+                Verified
+              </span>
+            )}
+          </div>
+        </div>
+      </div>
+      
+      {description && (
+        <div class="mb-6">
+          <h2 class="text-lg font-semibold text-white mb-2">Description</h2>
+          <p class="text-gray-400 leading-relaxed">{description}</p>
+        </div>
+      )}
+      
+      {tags && tags.length > 0 && (
+        <div class="mb-6">
+          <h2 class="text-lg font-semibold text-white mb-2">Tags</h2>
+          <div class="flex flex-wrap gap-2">
+            {tags.map(tag => (
+              <span class="px-3 py-1 text-sm bg-dark-hover text-gray-300 rounded">
+                {tag}
+              </span>
+            ))}
+          </div>
+        </div>
+      )}
+      
+      <div class="flex items-center justify-between pt-6 border-t border-dark-border">
+        <a 
+          href={url}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-primary flex items-center gap-2"
+        >
+          Visit Resource
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+          </svg>
+        </a>
+        
+        {lastUpdated && (
+          <span class="text-sm text-gray-500">
+            Updated: {new Date(lastUpdated).toLocaleDateString()}
+          </span>
+        )}
+      </div>
+    </div>
+  </div>
+</body>
+</html>

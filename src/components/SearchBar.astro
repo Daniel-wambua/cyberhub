@@ -1,0 +1,52 @@
+---
+// SearchBar Component
+---
+
+<div class="relative w-full max-w-2xl mx-auto">
+  <div class="relative">
+    <input
+      type="text"
+      id="searchInput"
+      placeholder="Search resources by title, description, or category..."
+      class="input pl-12"
+    />
+    <svg 
+      xmlns="http://www.w3.org/2000/svg" 
+      class="h-6 w-6 absolute left-4 top-1/2 -translate-y-1/2 text-gray-500" 
+      fill="none" 
+      viewBox="0 0 24 24" 
+      stroke="currentColor"
+    >
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+    </svg>
+  </div>
+  
+  <div id="searchResults" class="mt-2 text-sm text-gray-400 text-center"></div>
+</div>
+
+<script>
+  const searchInput = document.getElementById('searchInput') as HTMLInputElement;
+  const searchResults = document.getElementById('searchResults');
+  
+  if (searchInput) {
+    searchInput.addEventListener('input', (e) => {
+      const searchTerm = (e.target as HTMLInputElement).value.toLowerCase().trim();
+      
+      // Dispatch custom event for search
+      const event = new CustomEvent('search', { detail: searchTerm });
+      window.dispatchEvent(event);
+    });
+  }
+  
+  // Listen for result updates
+  window.addEventListener('searchResults', ((e: CustomEvent) => {
+    if (searchResults) {
+      const count = e.detail;
+      if (count === null) {
+        searchResults.textContent = '';
+      } else {
+        searchResults.textContent = `Found ${count} result${count !== 1 ? 's' : ''}`;
+      }
+    }
+  }) as EventListener);
+</script>

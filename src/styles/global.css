@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-dark-border;
+  }
+  
+  /* Dark mode (default) */
+  html.dark body {
+    @apply bg-dark-bg text-gray-100 font-sans antialiased;
+  }
+  
+  /* Light mode */
+  html.light body {
+    @apply bg-gray-50 text-gray-900 font-sans antialiased;
+  }
+  
+  html.light .card {
+    @apply bg-white border-gray-200 hover:border-cyber-blue;
+  }
+  
+  html.light .btn-secondary {
+    @apply bg-gray-100 text-gray-700 hover:bg-gray-200 hover:text-gray-900;
+  }
+  
+  html.light .input {
+    @apply bg-white border-gray-300 text-gray-900 placeholder-gray-400 focus:border-cyber-blue;
+  }
+  
+  html.light h1,
+  html.light h2,
+  html.light h3 {
+    @apply text-gray-900;
+  }
+  
+  html.light p {
+    @apply text-gray-700;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+    scrollbar-width: thin;
+    scrollbar-color: #2a2a3e #0a0a0f;
+  }
+  
+  html.light {
+    scrollbar-color: #cbd5e1 #f1f5f9;
+  }
+  
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    @apply bg-dark-bg;
+  }
+  
+  html.light ::-webkit-scrollbar-track {
+    @apply bg-gray-100;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    @apply bg-dark-border rounded-full;
+  }
+  
+  html.light ::-webkit-scrollbar-thumb {
+    @apply bg-gray-300 rounded-full;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-gray-600;
+  }
+  
+  html.light ::-webkit-scrollbar-thumb:hover {
+    @apply bg-gray-400;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-dark-card border border-dark-border rounded-lg p-6 transition-all duration-300 hover:border-cyber-blue hover:shadow-lg hover:shadow-cyber-blue/10 hover:-translate-y-1;
+  }
+  
+  .btn {
+    @apply px-4 py-2 rounded-md font-medium transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-dark-bg;
+  }
+  
+  .btn-primary {
+    @apply btn bg-cyber-blue text-dark-bg hover:bg-cyber-blue/80 focus:ring-cyber-blue;
+  }
+  
+  .btn-secondary {
+    @apply btn bg-dark-hover text-gray-300 hover:bg-dark-border hover:text-white focus:ring-dark-border;
+  }
+  
+  .input {
+    @apply w-full bg-dark-card border border-dark-border rounded-lg px-4 py-3 text-gray-100 placeholder-gray-500 focus:outline-none focus:border-cyber-blue focus:ring-1 focus:ring-cyber-blue transition-colors;
+  }
+}

@@ -1,0 +1,86 @@
+# CyberHub Resources Configuration
+# Add your resources here in a simple format
+# Format: category_name: [url1, url2, url3]
+# The system will automatically fetch metadata and update resources.json
+
+Blogs:
+  - https://havocsec.me
+  - https://portswigger.net/research
+  - https://krebsonsecurity.com
+  - https://www.hackingarticles.in/
+  - https://blog.talosintelligence.com
+  - https://unit42.paloaltonetworks.com
+  - https://thehackernews.com
+  - https://threatpost.com
+
+Pentesting:
+  - https://github.com/owasp-amass/amass
+  - https://github.com/sqlmapproject/sqlmap
+  - https://github.com/projectdiscovery/nuclei
+  - https://github.com/sherlock-project/sherlock
+  - https://github.com/commixproject/commix
+  - https://gobuster.io
+
+OSINT:
+  - https://osintframework.com
+  - https://inteltechniques.com
+  - https://osint.rocks
+  - https://whatsmyname.app
+  - https://github.com/smicallef/spiderfoot
+  - https://maltego.com
+
+CTFs:
+  - https://hackthebox.com
+  - https://tryhackme.com
+  - https://picoctf.org
+
+Tools:
+  - https://github.com/projectdiscovery/subfinder
+  - https://nmap.org
+  - https://www.wireshark.org
+  - https://github.com/danielmiessler/SecLists
+  - https://github.com/OWASP/wstg
+  - https://metasploit.com
+  - https://burpsuite.net
+
+Labs:
+  - https://portswigger.net/web-security
+  - https://pentesterlab.com
+
+"Malware Analysis":
+  - https://any.run
+  - https://hybrid-analysis.com
+  - https://virustotal.com
+
+Learning:
+  - https://overthewire.org
+  - https://cryptohack.org
+  - https://academy.hackthebox.com
+  - https://pwn.college
+  - https://www.cybrary.it
+  - https://www.offensive-security.com/courses-and-certifications
+
+"Bug Bounty":
+  - https://hackerone.com
+  - https://bugcrowd.com
+  - https://intigriti.com
+
+YouTube:
+  - https://youtube.com/@NetworkChuck
+  - https://youtube.com/@TCMSecurityAcademy
+  - https://youtube.com/@_JohnHammond
+
+Hardware:
+  - https://flipperzero.one
+  - https://shop.hak5.org/products/usb-rubber-ducky
+
+Cryptography:
+  - https://gchq.github.io/CyberChef
+  - https://crackstation.net
+
+"Operating Systems":
+  - https://kali.org
+  - https://parrotsec.org
+
+"AI Tools":
+  - https://claude.ai

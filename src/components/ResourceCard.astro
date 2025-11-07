@@ -1,0 +1,190 @@
+---
+interface Props {
+  id: number;
+  title: string;
+  url: string;
+  description: string;
+  category: string;
+  favicon?: string;
+  tags?: string[];
+  lastUpdated?: string;
+}
+
+const { id, title, url, description, category, favicon, tags = [], lastUpdated } = Astro.props;
+
+const categoryColors: Record<string, string> = {
+  'CTFs': 'bg-cyber-blue/20 text-cyber-blue',
+  'Labs': 'bg-cyber-green/20 text-cyber-green',
+  'Learning': 'bg-purple-500/20 text-purple-400',
+  'Tools': 'bg-yellow-500/20 text-yellow-400',
+  'Blogs': 'bg-pink-500/20 text-pink-400',
+  'OSINT': 'bg-orange-500/20 text-orange-400',
+  'AI Tools': 'bg-cyber-purple/20 text-cyber-purple',
+  'Platforms': 'bg-blue-500/20 text-blue-400',
+  'Pentesting': 'bg-red-500/20 text-red-400',
+  'Malware Analysis': 'bg-purple-600/20 text-purple-500',
+  'Bug Bounty': 'bg-green-500/20 text-green-400',
+  'YouTube': 'bg-red-600/20 text-red-500',
+};
+
+const categoryColor = categoryColors[category] || 'bg-gray-500/20 text-gray-400';
+
+// Extract domain for cleaner display
+function getDomain(urlString: string) {
+  try {
+    const url = new URL(urlString);
+    return url.hostname.replace('www.', '');
+  } catch {
+    return urlString;
+  }
+}
+
+const domain = getDomain(url);
+---
+
+<div class="resource-card card group animate-slide-up relative" data-id={id}>
+  <!-- Header with favicon and title -->
+  <div class="flex items-start gap-3 mb-3">
+    {favicon && (
+      <img 
+        src={favicon} 
+        alt={`${title} favicon`} 
+        class="w-10 h-10 rounded flex-shrink-0 object-cover favicon-img"
+        loading="lazy"
+        onerror="this.parentElement.removeChild(this)"
+      />
+    )}
+    
+    <div class="flex-1 min-w-0">
+      <h3 class="text-lg font-semibold text-white mb-1 line-clamp-2 group-hover:text-cyber-blue transition-colors">
+        {title}
+      </h3>
+      <div class="flex items-center gap-2">
+        <span class={`inline-block px-2 py-0.5 text-xs rounded-full font-medium ${categoryColor}`}>
+          {category}
+        </span>
+        <span class="text-xs text-gray-500">{domain}</span>
+        <button 
+          class="favorite-btn ml-auto p-1 hover:scale-110 transition-transform"
+          data-resource-id={id}
+          aria-label="Bookmark this resource"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" class="star-icon w-4 h-4 text-gray-500 hover:text-yellow-400 transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Collapsible content -->
+  <div class="collapsible-content">
+    <p class="text-gray-400 text-sm mb-4">
+      {description || 'No description available'}
+    </p>
+    
+    {tags && tags.length > 0 && (
+      <div class="flex flex-wrap gap-2 mb-4">
+        {tags.map(tag => (
+          <span class="px-2 py-1 text-xs bg-dark-hover text-gray-300 rounded">
+            {tag}
+          </span>
+        ))}
+      </div>
+    )}
+    
+    <div class="flex items-center justify-between mt-auto pt-4 border-t border-dark-border">
+      <a 
+        href={url}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn-primary text-sm flex items-center gap-2"
+      >
+        Visit Site
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+        </svg>
+      </a>
+      
+      {lastUpdated && (
+        <span class="text-xs text-gray-500">
+          {new Date(lastUpdated).toLocaleDateString()}
+        </span>
+      )}
+    </div>
+  </div>
+</div>
+
+<style>
+  .resource-card {
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .collapsible-content {
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: max-height 0.4s ease-out, opacity 0.3s ease-out;
+  }
+
+  .resource-card:hover .collapsible-content {
+    max-height: 500px;
+    opacity: 1;
+    transition: max-height 0.4s ease-in, opacity 0.3s ease-in;
+  }
+
+  .favicon-img {
+    filter: none !important;
+    opacity: 1 !important;
+  }
+  
+  .favorite-btn.favorited .star-icon {
+    fill: #facc15;
+    stroke: #facc15;
+  }
+</style>
+
+<script>
+  // Favorites functionality
+  function initFavorites() {
+    const favoriteButtons = document.querySelectorAll('.favorite-btn');
+    const favorites: Record<string, boolean> = JSON.parse(localStorage.getItem('favorites') || '{}');
+
+    favoriteButtons.forEach(btn => {
+      const resourceId = btn.getAttribute('data-resource-id');
+      if (resourceId && favorites[resourceId]) {
+        btn.classList.add('favorited');
+      }
+
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const id = btn.getAttribute('data-resource-id');
+        
+        if (id) {
+          if (favorites[id]) {
+            delete favorites[id];
+            btn.classList.remove('favorited');
+          } else {
+            favorites[id] = true;
+            btn.classList.add('favorited');
+          }
+          localStorage.setItem('favorites', JSON.stringify(favorites));
+          
+          // Dispatch event for filter to update
+          document.dispatchEvent(new CustomEvent('favoritesChanged'));
+        }
+      });
+    });
+  }
+  
+  // Initialize on page load
+  document.addEventListener('DOMContentLoaded', () => {
+    initFavorites();
+  });
+
+  // Re-initialize after search/filter updates
+  document.addEventListener('searchComplete', () => {
+    initFavorites();
+  });
+</script>
