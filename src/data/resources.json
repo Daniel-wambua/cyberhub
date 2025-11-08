@@ -26,7 +26,7 @@
     "likes": 0
   },
   {
-    "id": 4,
+    "id": 3,
     "title": "Claude",
     "url": "https://claude.ai",
     "description": "Talk with Claude, an AI assistant from Anthropic",
@@ -40,7 +40,7 @@
     "likes": 1
   },
   {
-    "id": 5,
+    "id": 4,
     "title": "Claude Code Templates - Supercharge Your AI-Powered Development with Anthropic's Claude Code",
     "url": "https://www.aitmpl.com/agents",
     "description": "Professional templates for Anthropic's Claude Code. Deep coding at terminal velocity with Claude Opus 4.1. Install 100+ agents, commands, settings & hooks. Transform your AI-powered development workflow.",
@@ -52,7 +52,7 @@
     "likes": 1
   },
   {
-    "id": 6,
+    "id": 5,
     "title": "CrackStation - Online Password Hash Cracking - MD5, SHA1, Linux, Rainbow Tables, etc.",
     "url": "https://crackstation.net/",
     "description": "Crackstation is the most effective hash cracking service. We crack: MD5, SHA1, SHA2, WPA, and much more...",
@@ -64,7 +64,7 @@
     "likes": 1
   },
   {
-    "id": 7,
+    "id": 6,
     "title": "DorkGPT - Generate Google Dorks with AI",
     "url": "https://www.dorkgpt.com/",
     "description": "DorkGPT is an AI-powered tool that generates Google dorks to help you find specific information online. Type in your query and let the AI create effective dorks for your search needs.",
@@ -76,7 +76,7 @@
     "likes": 1
   },
   {
-    "id": 8,
+    "id": 7,
     "title": "GamsGo&ChatGPT - GamsGo",
     "url": "https://www.gamsgo.com/gamsai",
     "description": "Try GPT-4.1, Gemini Pro, and Claude AI chatbots for free on Rita. No sign-up needed—get smart, instant answers from the world’s top AI models in one place.",
@@ -88,7 +88,7 @@
     "likes": 0
   },
   {
-    "id": 9,
+    "id": 8,
     "title": "is-a.dev - Free subdomains for developers",
     "url": "https://is-a.dev/",
     "description": "AI-powered security and productivity tool",
@@ -100,7 +100,7 @@
     "likes": 0
   },
   {
-    "id": 10,
+    "id": 9,
     "title": "Lumina: AI Transparency & Trust",
     "url": "https://hardy-yak-2.10web.cloud/",
     "description": "AI-powered security and productivity tool",
@@ -112,7 +112,7 @@
     "likes": 0
   },
   {
-    "id": 11,
+    "id": 10,
     "title": "Maintaining Privacy and Security Online",
     "url": "https://hackforums.net/showthread.php?tid=5377222",
     "description": "AI-powered security and productivity tool",
@@ -124,7 +124,7 @@
     "likes": 0
   },
   {
-    "id": 12,
+    "id": 11,
     "title": "Squatm3gator - a complete web solution based on the python tool squatm3, designed to enumerate available domains generated modifying the original domain name through different cybersquatting techniques",
     "url": "https://github.com/david3107/squatm3gator",
     "description": "Open source code repository and collaboration platform",
@@ -136,7 +136,7 @@
     "likes": 0
   },
   {
-    "id": 13,
+    "id": 12,
     "title": "Webhook.site - Test, process and transform emails and HTTP requests",
     "url": "https://webhook.site/",
     "description": "Instantly generate a free, unique URL and email address to test, inspect, and automate (with a visual workflow editor and scripts) incoming HTTP requests and emails",
@@ -145,6 +145,20 @@
     "tags": [],
     "lastUpdated": "2025-11-06T14:50:17.196Z",
     "verified": false,
+    "likes": 0
+  },
+  {
+    "id": 13,
+    "title": "Andwati",
+    "url": "https://andwati.xyz",
+    "description": "Personal blog covering hobby projects, offensive security, and reverse engineering experiences by 0xmockingspectre",
+    "category": "Blogs",
+    "favicon": "https://www.google.com/s2/favicons?domain=andwati.xyz&sz=64",
+    "tags": [
+      "Blogs"
+    ],
+    "lastUpdated": "2025-11-08T15:12:51.999Z",
+    "verified": true,
     "likes": 0
   },
   {
@@ -4748,20 +4762,6 @@
   },
   {
     "id": 373,
-    "title": "SecLists",
-    "url": "https://github.com/danielmiessler/SecLists",
-    "description": "Collection of multiple types of lists used during security assessments, including usernames, passwords, and fuzzing payloads",
-    "category": "Wordlists",
-    "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
-    "tags": [
-      "Tools"
-    ],
-    "lastUpdated": "2025-11-06T17:27:53.381Z",
-    "verified": true,
-    "likes": 0
-  },
-  {
-    "id": 374,
     "title": "Github",
     "url": "https://github.com/OWASP/wstg",
     "description": "Comprehensive guide to testing web application security - OWASP Web Security Testing Guide",
@@ -4775,7 +4775,7 @@
     "likes": 0
   },
   {
-    "id": 375,
+    "id": 374,
     "title": "Google Hacking DB",
     "url": "https://www.exploit-db.com/google-hacking-database",
     "description": "The GHDB is an index of search queries (we call them dorks) used to find publicly available information, intended for pentesters and security researchers.",
@@ -4787,7 +4787,7 @@
     "likes": 0
   },
   {
-    "id": 376,
+    "id": 375,
     "title": "GrayhatWarfare - Public Buckets",
     "url": "https://buckets.grayhatwarfare.com/",
     "description": "Security testing and penetration testing toolkit",
@@ -4799,7 +4799,7 @@
     "likes": 0
   },
   {
-    "id": 377,
+    "id": 376,
     "title": "GreyNoise Visualizer",
     "url": "https://www.greynoise.io/viz/",
     "description": "At GreyNoise, we collect and analyze untargeted, widespread, and opportunistic scan and attack activity that reaches every server directly connected to the Internet.",
@@ -4811,7 +4811,7 @@
     "likes": 0
   },
   {
-    "id": 378,
+    "id": 377,
     "title": "GTFOBins",
     "url": "https://gtfobins.github.io/",
     "description": "Security testing and penetration testing toolkit",
@@ -4823,7 +4823,7 @@
     "likes": 0
   },
   {
-    "id": 379,
+    "id": 378,
     "title": "Hacking Multifactor Authentication | Wiley",
     "url": "https://www.wiley.com/en-us/Hacking+Multifactor+Authentication-p-9781119650799",
     "description": "<p><b>Protect your organization from scandalously easy-to-hack MFA security &ldquo;solutions&rdquo;</b>&nbsp;</p>  <p>Multi-Factor Authentication (MFA) is&nbsp;spreading like wildfire across digital environments.&nbsp;However, hundreds of millions of dollars have been stolen from MFA-protected online accounts.&nbsp;How?&nbsp;Most&nbsp;people&nbsp;who use&nbsp;multifactor authentication (MFA)&nbsp;have been told that&nbsp;it&nbsp;is far less hackable&nbsp;than other types of authentication, or even&nbsp;that it is&nbsp;unhackable. You might be&nbsp;shocked to learn&nbsp;that&nbsp;all MFA solutions are&nbsp;actually&nbsp;<i>easy</i>&nbsp;to hack.&nbsp;That&rsquo;s right: there is no&nbsp;perfectly&nbsp;safe MFA solution.&nbsp;In fact, most can be hacked at least&nbsp;five&nbsp;different ways.&nbsp;<i>Hacking Multifactor Authentication</i>&nbsp;will&nbsp;show you&nbsp;how MFA works behind the scenes and how poorly&nbsp;linked&nbsp;multi-step&nbsp;authentication steps allows&nbsp;MFA to be hacked and compromised.&nbsp;</p>  <p>This&nbsp;book covers&nbsp;over&nbsp;two&nbsp;dozen&nbsp;ways&nbsp;that&nbsp;various MFA solutions can be hacked, including the methods (and defenses) common to all MFA solutions.&nbsp;You&rsquo;ll learn about the&nbsp;various types of MFA solutions, their strengthens and weaknesses, and&nbsp;how&nbsp;to pick the best, most defensible MFA solution for&nbsp;your (or your customers') needs.&nbsp;Finally, this book reveals&nbsp;a simple method&nbsp;for&nbsp;quickly evaluating&nbsp;your existing MFA&nbsp;solutions.&nbsp;If&nbsp;using&nbsp;or developing a secure MFA solution&nbsp;is important to you, you need this book.&nbsp;</p>  <ul>  <li>Learn how different types of multifactor authentication work behind the scenes</li>  <li>See how&nbsp;easy it is to hack MFA security solutions&mdash;no matter how secure they seem</li>  <li>Identify the strengths and weaknesses in your (or your&nbsp;customers&rsquo;) existing MFA security&nbsp;and how to mitigate</li>  </ul>  Author&nbsp;Roger Grimes is an internationally known security expert whose work&nbsp;on hacking MFA has generated significant buzz in the security world. Read this book to learn&nbsp;what decisions and preparations&nbsp;your&nbsp;organization needs&nbsp;to take to&nbsp;prevent losses from MFA hacking.",
@@ -4835,7 +4835,7 @@
     "likes": 0
   },
   {
-    "id": 380,
+    "id": 379,
     "title": "Have I Been Emotet",
     "url": "https://www.haveibeenemotet.com/",
     "description": "Search your email address on Emotet malspam database",
@@ -4847,7 +4847,7 @@
     "likes": 0
   },
   {
-    "id": 381,
+    "id": 380,
     "title": "Helpful free tools and resources.",
     "url": "https://hackforums.net/showthread.php?tid=6088637",
     "description": "Security testing and penetration testing toolkit",
@@ -4859,7 +4859,7 @@
     "likes": 0
   },
   {
-    "id": 382,
+    "id": 381,
     "title": "HTTP Ping | Networking Toolbox",
     "url": "https://networking-toolbox.as93.net/diagnostics/network/http-ping",
     "description": "Measure HTTP/HTTPS response latency with statistical analysis (median, p95) without raw ICMP",
@@ -4871,7 +4871,7 @@
     "likes": 0
   },
   {
-    "id": 383,
+    "id": 382,
     "title": "i2OCR - Free Online OCR",
     "url": "https://www.i2ocr.com/",
     "description": "i2OCR is a free online tool utilizing advanced artificial intelligence for optical character recognition (OCR). This tool enables the extraction of text from images, allowing users to subsequently edit, format, index, search, or translate the extracted content. i2OCR offers versatility in saving recognized text across various formats including plain text, Word documents, HTML, and PDF. Notably, it supports over 100 languages for recognition, facilitates multi-column document analysis, permits unlimited usage without requiring registration, and is entirely free of charge.",
@@ -4883,7 +4883,7 @@
     "likes": 0
   },
   {
-    "id": 384,
+    "id": 383,
     "title": "Insecam - World biggest online cameras directory",
     "url": "http://insecam.org/",
     "description": "Insecam.com - the world biggest directory of online cameras. Watch live street, traffic, parking, office, road, beach, earth online webcams.\n.",
@@ -4895,7 +4895,7 @@
     "likes": 0
   },
   {
-    "id": 385,
+    "id": 384,
     "title": "Interact.sh | Web Client",
     "url": "https://app.interactsh.com/",
     "description": "Security testing and penetration testing toolkit",
@@ -4907,7 +4907,7 @@
     "likes": 0
   },
   {
-    "id": 386,
+    "id": 385,
     "title": "JS NICE: Statistical renaming, Type inference and Deobfuscation",
     "url": "http://www.jsnice.org/",
     "description": "JS NICE | Software Reliability Lab in ETH",
@@ -4919,7 +4919,7 @@
     "likes": 0
   },
   {
-    "id": 387,
+    "id": 386,
     "title": "jwt.io - JSON Web Tokens",
     "url": "https://jwt.io/",
     "description": "JSON Web Token (JWT) is a compact URL-safe means of representing claims to be transferred between two parties. The claims in a JWT are encoded as a JSON object that is digitally signed using JSON Web Signature (JWS).",
@@ -4931,7 +4931,7 @@
     "likes": 0
   },
   {
-    "id": 388,
+    "id": 387,
     "title": "Kali NetHunter",
     "url": "https://www.kali.org/kali-nethunter/",
     "description": "Penetration testing and security auditing Linux distribution with pre-installed tools",
@@ -4943,7 +4943,7 @@
     "likes": 0
   },
   {
-    "id": 389,
+    "id": 388,
     "title": "Kali Tools",
     "url": "https://www.kali.org/tools/",
     "description": "Penetration testing and security auditing Linux distribution with pre-installed tools",
@@ -4955,7 +4955,7 @@
     "likes": 0
   },
   {
-    "id": 390,
+    "id": 389,
     "title": "KE1.be / CC Checker 4",
     "url": "https://ke1.be/en/checker4/",
     "description": "Security testing and penetration testing toolkit",
@@ -4967,7 +4967,7 @@
     "likes": 0
   },
   {
-    "id": 391,
+    "id": 390,
     "title": "KMimeMagic",
     "url": "https://opensource.apple.com/source/file/file-23/file/magic/magic.mime",
     "description": "Security testing and penetration testing toolkit",
@@ -4979,7 +4979,7 @@
     "likes": 0
   },
   {
-    "id": 392,
+    "id": 391,
     "title": "List of file signatures - Wikipedia",
     "url": "https://en.wikipedia.org/wiki/List_of_file_signatures",
     "description": "Security testing and penetration testing toolkit",
@@ -4991,7 +4991,7 @@
     "likes": 0
   },
   {
-    "id": 393,
+    "id": 392,
     "title": "LOLBAS",
     "url": "https://lolbas-project.github.io/#",
     "description": "Security testing and penetration testing toolkit",
@@ -5003,7 +5003,7 @@
     "likes": 0
   },
   {
-    "id": 394,
+    "id": 393,
     "title": "Maltiverse",
     "url": "https://maltiverse.com/search",
     "description": "Security testing and penetration testing toolkit",
@@ -5015,7 +5015,7 @@
     "likes": 0
   },
   {
-    "id": 395,
+    "id": 394,
     "title": "mandiant/flare-vm: A collection of software installations scripts for Windows systems that allows you to easily setup and maintain a reverse engineering environment on a VM.",
     "url": "https://github.com/mandiant/flare-vm",
     "description": "Open source code repository and collaboration platform",
@@ -5027,7 +5027,7 @@
     "likes": 0
   },
   {
-    "id": 396,
+    "id": 395,
     "title": "Metasploit",
     "url": "https://metasploit.com",
     "description": "Penetration testing framework for discovering, exploiting, and validating vulnerabilities",
@@ -5041,7 +5041,7 @@
     "likes": 0
   },
   {
-    "id": 397,
+    "id": 396,
     "title": "Metasploit anonymous question",
     "url": "https://hackforums.net/showthread.php?tid=6128538",
     "description": "Penetration testing framework for finding and exploiting vulnerabilities",
@@ -5053,7 +5053,7 @@
     "likes": 0
   },
   {
-    "id": 398,
+    "id": 397,
     "title": "NerdyData.com - Search The Web's Source Code for Technologies - NerdyData",
     "url": "https://www.nerdydata.com/",
     "description": "Security testing and penetration testing toolkit",
@@ -5065,7 +5065,7 @@
     "likes": 0
   },
   {
-    "id": 399,
+    "id": 398,
     "title": "Nessus Report Downloader script",
     "url": "https://raw.githubusercontent.com/eelsivart/nessus-report-downloader/master/nessus6-report-downloader.rb",
     "description": "Security testing and penetration testing toolkit",
@@ -5077,7 +5077,7 @@
     "likes": 0
   },
   {
-    "id": 400,
+    "id": 399,
     "title": "netograph.io ~ mapping the deep structure of the web.",
     "url": "https://netograph.io/",
     "description": "Netograph captures detailed, low-level snapshots of the web.",
@@ -5089,7 +5089,7 @@
     "likes": 0
   },
   {
-    "id": 401,
+    "id": 400,
     "title": "Nmap",
     "url": "https://nmap.org",
     "description": "Network scanning utility for security auditing and network discovery",
@@ -5103,7 +5103,7 @@
     "likes": 0
   },
   {
-    "id": 402,
+    "id": 401,
     "title": "NMAP - Default NSE Category",
     "url": "https://nmap.org/nsedoc/categories/default.html",
     "description": "Network scanning utility for security auditing and network discovery",
@@ -5115,7 +5115,7 @@
     "likes": 0
   },
   {
-    "id": 403,
+    "id": 402,
     "title": "pingb.in",
     "url": "http://pingb.in/",
     "description": "Security testing and penetration testing toolkit",
@@ -5127,7 +5127,7 @@
     "likes": 0
   },
   {
-    "id": 404,
+    "id": 403,
     "title": "Pipl - Identity Information for Investigation and Research",
     "url": "https://pipl.com/",
     "description": "Pipl is a provider of identity solutions. We aim to provide the best identity information to organizations in order to ensure that trustworthy people can be trusted.",
@@ -5139,7 +5139,7 @@
     "likes": 0
   },
   {
-    "id": 405,
+    "id": 404,
     "title": "Plugins (Nessus)",
     "url": "https://docs.tenable.com/nessus/Content/Plugins.htm",
     "description": "Security testing and penetration testing toolkit",
@@ -5151,7 +5151,7 @@
     "likes": 0
   },
   {
-    "id": 406,
+    "id": 405,
     "title": "Plugins | Tenable®",
     "url": "https://www.tenable.com/plugins",
     "description": "Tenable Research has published 288091 plugins, covering 110748 CVE IDs and 30933 Bugtraq IDs.",
@@ -5163,7 +5163,7 @@
     "likes": 0
   },
   {
-    "id": 407,
+    "id": 406,
     "title": "PyTorch - Documentation",
     "url": "https://pytorch.org/docs/stable/index.html",
     "description": "PyTorch is an optimized tensor library for deep learning using GPUs and CPUs.",
@@ -5175,7 +5175,7 @@
     "likes": 0
   },
   {
-    "id": 408,
+    "id": 407,
     "title": "Radio Frequency National Site Archive",
     "url": "https://www.rfnsa.com.au/2154006/detail",
     "description": "Security testing and penetration testing toolkit",
@@ -5187,7 +5187,7 @@
     "likes": 0
   },
   {
-    "id": 409,
+    "id": 408,
     "title": "Rapid7 Open Data",
     "url": "https://opendata.rapid7.com/",
     "description": "Offering researchers and partners access to data from Project Sonar, which conducts internet-wide surveys to gain insights into global exposure to common vulnerabilities.",
@@ -5199,7 +5199,7 @@
     "likes": 0
   },
   {
-    "id": 410,
+    "id": 409,
     "title": "Scamalytics",
     "url": "https://scamalytics.com/",
     "description": "Scamalytics IP address fraud risk lookup. Check IP addresses on our website or use our API. Check for proxies and fraud profile.",
@@ -5211,7 +5211,7 @@
     "likes": 0
   },
   {
-    "id": 411,
+    "id": 410,
     "title": "Scan and Policy Templates (Nessus)",
     "url": "https://docs.tenable.com/nessus/Content/ScanAndPolicyTemplates.htm",
     "description": "Security testing and penetration testing toolkit",
@@ -5223,7 +5223,7 @@
     "likes": 0
   },
   {
-    "id": 412,
+    "id": 411,
     "title": "Scanning a System — Greenbone Security Manager (GSM) 6 documentation",
     "url": "https://docs.greenbone.net/GSM-Manual/gos-6/en/scanning.html",
     "description": "Security testing and penetration testing toolkit",
@@ -5235,7 +5235,7 @@
     "likes": 0
   },
   {
-    "id": 413,
+    "id": 412,
     "title": "Secure-Cookie",
     "url": "https://secure-cookie.io/",
     "description": "Intentionally vulnerable web apps to learn and improve your web security skills.",
@@ -5247,7 +5247,7 @@
     "likes": 0
   },
   {
-    "id": 414,
+    "id": 413,
     "title": "SQL Injection Cheat Sheet | pentestmonkey",
     "url": "https://pentestmonkey.net/cheat-sheet/sql-injection/oracle-sql-injection-cheat-sheet",
     "description": "Security testing and penetration testing toolkit",
@@ -5259,7 +5259,7 @@
     "likes": 0
   },
   {
-    "id": 415,
+    "id": 414,
     "title": "Stegsolve - aldeid",
     "url": "https://www.aldeid.com/wiki/Stegsolve",
     "description": "Security testing and penetration testing toolkit",
@@ -5271,7 +5271,7 @@
     "likes": 0
   },
   {
-    "id": 416,
+    "id": 415,
     "title": "Telegram: Contact @hacker_resources",
     "url": "https://t.me/hacker_resources",
     "description": "Security testing and penetration testing toolkit",
@@ -5283,7 +5283,7 @@
     "likes": 0
   },
   {
-    "id": 417,
+    "id": 416,
     "title": "The Top 60 Rat Open Source Projects",
     "url": "https://awesomeopensource.com/projects/rat",
     "description": "Open source projects categorized as Rat",
@@ -5295,7 +5295,7 @@
     "likes": 0
   },
   {
-    "id": 418,
+    "id": 417,
     "title": "Tmux Cheat Sheet & Quick Reference",
     "url": "https://tmuxcheatsheet.com/",
     "description": "Master tmux with the comprehensive cheat sheet: session management, examples, installation guide and more for the ultimate terminal multiplexer.",
@@ -5307,7 +5307,7 @@
     "likes": 0
   },
   {
-    "id": 419,
+    "id": 418,
     "title": "Unswirl Image | CAS Cybersecurity",
     "url": "https://cas-cyber.gitbook.io/cas-cybersecurity/forensic-exercises/image-forensics/unswirl-image",
     "description": "Imagine you get an Image like this which contains a text. But the image is digitaly distored and you should find a way to made it readable.\nI’ve tried to solve a particular challenge of a CTF Game and the final flag was masked like this 😎",
@@ -5319,7 +5319,7 @@
     "likes": 0
   },
   {
-    "id": 420,
+    "id": 419,
     "title": "ViewDNS.info - Your one source for DNS related tools!",
     "url": "https://viewdns.info/",
     "description": "Find all sites hosted on a given server.",
@@ -5331,7 +5331,7 @@
     "likes": 0
   },
   {
-    "id": 421,
+    "id": 420,
     "title": "Vigilante.pw ‐ The Breached Database Directory",
     "url": "https://vigilante.pw/",
     "description": "Have you been compromised? DeHashed provides free deep-web scans and protection against credential leaks. A modern personal asset search engine\n      created for security analysts, journalists, security companies, and everyday people to help secure accounts and provide insight on compromised assets.\n      Free breach alerts & breach notifications.",
@@ -5343,7 +5343,7 @@
     "likes": 0
   },
   {
-    "id": 422,
+    "id": 421,
     "title": "villager · PyPI",
     "url": "https://pypi.org/project/villager/",
     "description": "This was an experimental technology project",
@@ -5355,7 +5355,7 @@
     "likes": 0
   },
   {
-    "id": 423,
+    "id": 422,
     "title": "Wappalyzer - Find out what websites are built with",
     "url": "https://www.wappalyzer.com/",
     "description": "Find out the technology stack of any website. Create lists of websites and contacts by the technologies they use.",
@@ -5367,7 +5367,7 @@
     "likes": 0
   },
   {
-    "id": 424,
+    "id": 423,
     "title": "WiGLE: Wireless Network Mapping",
     "url": "https://www.wigle.net/",
     "description": "Maps and database of 802.11 wireless networks, with statistics, submitted by wardrivers, netstumblers, and net huggers.",
@@ -5379,7 +5379,7 @@
     "likes": 0
   },
   {
-    "id": 425,
+    "id": 424,
     "title": "Wireshark",
     "url": "https://www.wireshark.org",
     "description": "Network protocol analyzer for troubleshooting, analysis, and security investigations",
@@ -5393,7 +5393,7 @@
     "likes": 0
   },
   {
-    "id": 426,
+    "id": 425,
     "title": "xResolver • Dashboard",
     "url": "https://xresolver.com/index",
     "description": "Welcome to xResolver - Your #1 Gamertag Resolver for Xbox & PlayStation along with many other tools.",
@@ -5405,7 +5405,7 @@
     "likes": 0
   },
   {
-    "id": 427,
+    "id": 426,
     "title": "XSS Hunter",
     "url": "https://xsshunter.com/",
     "description": "Security testing and penetration testing toolkit",
@@ -5417,7 +5417,7 @@
     "likes": 0
   },
   {
-    "id": 428,
+    "id": 427,
     "title": "Common Vulnerability Scoring System SIG",
     "url": "https://www.first.org/cvss/",
     "description": "Vulnerability database and security advisories",
@@ -5429,7 +5429,7 @@
     "likes": 0
   },
   {
-    "id": 429,
+    "id": 428,
     "title": "Common Vulnerability Scoring System Version 3.1 Calculator",
     "url": "https://www.first.org/cvss/calculator/3.1",
     "description": "Vulnerability database and security advisories",
@@ -5441,7 +5441,7 @@
     "likes": 0
   },
   {
-    "id": 430,
+    "id": 429,
     "title": "CWE - Common Weakness Enumeration",
     "url": "https://cwe.mitre.org/",
     "description": "Common Weakness Enumeration (CWE) is a list of software and hardware weaknesses.",
@@ -5453,7 +5453,7 @@
     "likes": 0
   },
   {
-    "id": 431,
+    "id": 430,
     "title": "Exploit Database - Exploits for Penetration Testers, Researchers, and Ethical Hackers",
     "url": "https://www.exploit-db.com/",
     "description": "The Exploit Database - Exploits, Shellcode, 0days, Remote Exploits, Local Exploits, Web Apps, Vulnerability Reports, Security Articles, Tutorials and more.",
@@ -5465,7 +5465,7 @@
     "likes": 0
   },
   {
-    "id": 432,
+    "id": 431,
     "title": "Exploit-DB",
     "url": "https://www.exploit-db.com/",
     "description": "The Exploit Database - Exploits, Shellcode, 0days, Remote Exploits, Local Exploits, Web Apps, Vulnerability Reports, Security Articles, Tutorials and more.",
@@ -5477,7 +5477,7 @@
     "likes": 0
   },
   {
-    "id": 433,
+    "id": 432,
     "title": "Exploiting the xmlrpc.php on all WordPress versions",
     "url": "https://nitesculucian.github.io/2019/07/01/exploiting-the-xmlrpc-php-on-all-wordpress-versions/",
     "description": "Vulnerability database and security advisories",
@@ -5489,7 +5489,7 @@
     "likes": 0
   },
   {
-    "id": 434,
+    "id": 433,
     "title": "Rapid7 - Vulnerability & Exploit Database",
     "url": "https://www.rapid7.com/db/",
     "description": "Rapid7's Exploit DB is a repository of vetted computer software exploits and exploitable vulnerabilities. Search over 140k vulnerabilities.",
@@ -5501,7 +5501,7 @@
     "likes": 0
   },
   {
-    "id": 435,
+    "id": 434,
     "title": "Vulnerability Database 🛡",
     "url": "https://vuldb.com/",
     "description": "Number one vulnerability management and threat intelligence platform documenting and explaining vulnerabilities since 1970.",
@@ -5513,7 +5513,7 @@
     "likes": 0
   },
   {
-    "id": 436,
+    "id": 435,
     "title": "Interactive PHP webshell - GitHub",
     "url": "https://gist.github.com/mrpapercut/9e4f511e74fdf3796d0abcc4de182b65",
     "description": "Open source code repository and collaboration platform",
@@ -5525,7 +5525,7 @@
     "likes": 0
   },
   {
-    "id": 437,
+    "id": 436,
     "title": "PentestMonkey - PHP Reverse Shell",
     "url": "https://github.com/pentestmonkey/php-reverse-shell/blob/master/php-reverse-shell.php",
     "description": "Open source code repository and collaboration platform",
@@ -5537,7 +5537,7 @@
     "likes": 0
   },
   {
-    "id": 438,
+    "id": 437,
     "title": "PentestMonkey - Reverse Shell Cheat Sheet",
     "url": "https://pentestmonkey.net/cheat-sheet/shells/reverse-shell-cheat-sheet",
     "description": "Web shell collection for penetration testing",
@@ -5549,7 +5549,7 @@
     "likes": 0
   },
   {
-    "id": 439,
+    "id": 438,
     "title": "Reverse Shell Cheat Sheet",
     "url": "https://highon.coffee/blog/reverse-shell-cheat-sheet/",
     "description": "Security research, tutorials, and technical articles",
@@ -5561,7 +5561,7 @@
     "likes": 0
   },
   {
-    "id": 440,
+    "id": 439,
     "title": "Reverse Shell Online Generator",
     "url": "https://www.revshells.com/",
     "description": "Online Reverse Shell generator with Local Storage functionality, URI & Base64 Encoding, MSFVenom Generator, and Raw Mode. Great for CTFs.",
@@ -5573,7 +5573,7 @@
     "likes": 0
   },
   {
-    "id": 441,
+    "id": 440,
     "title": "Simple-Backdoor-One-Liner.php · GitHub",
     "url": "https://gist.github.com/sente/4dbb2b7bdda2647ba80b",
     "description": "Open source code repository and collaboration platform",
@@ -5585,7 +5585,7 @@
     "likes": 0
   },
   {
-    "id": 442,
+    "id": 441,
     "title": "https://raw.githubusercontent.com/DragonJAR/Security-Wordlist/main/LFI-WordList-Linux",
     "url": "https://github.com/DragonJAR/Security-Wordlist/",
     "description": "Password and word lists for security testing",
@@ -5597,7 +5597,7 @@
     "likes": 0
   },
   {
-    "id": 443,
+    "id": 442,
     "title": "https://raw.githubusercontent.com/DragonJAR/Security-Wordlist/main/LFI-WordList-Windows",
     "url": "https://github.com/DragonJAR/Security-Wordlist/",
     "description": "Password and word lists for security testing",
@@ -5609,7 +5609,7 @@
     "likes": 0
   },
   {
-    "id": 444,
+    "id": 443,
     "title": "PayloadsAllTheThings/Reverse Shell Cheatsheet.md at master · swisskyrepo/PayloadsAllTheThings · GitHub",
     "url": "https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Methodology%20and%20Resources/Reverse%20Shell%20Cheatsheet.md",
     "description": "Open source code repository and collaboration platform",
@@ -5618,6 +5618,20 @@
     "tags": [],
     "lastUpdated": "2025-11-06T14:50:17.188Z",
     "verified": false,
+    "likes": 0
+  },
+  {
+    "id": 444,
+    "title": "SecLists",
+    "url": "https://github.com/danielmiessler/SecLists",
+    "description": "Collection of multiple types of lists used during security assessments, including usernames, passwords, and fuzzing payloads",
+    "category": "Wordlists",
+    "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+    "tags": [
+      "Tools"
+    ],
+    "lastUpdated": "2025-11-06T17:27:53.381Z",
+    "verified": true,
     "likes": 0
   },
   {
