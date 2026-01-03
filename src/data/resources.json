@@ -3171,6 +3171,20 @@
   },
   {
     "id": 253,
+    "title": "Cbtnuggets",
+    "url": "https://www.cbtnuggets.com/it-training-library/networking",
+    "description": "Cybersecurity tool and resource",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.cbtnuggets.com&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:20:47.199Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 254,
     "title": "Chapter 14. iptables firewall",
     "url": "http://linux-training.be/networking/ch14.html#:~:text=The%20filter%20table%20in%20iptables,(routed)%20through%20the%20system.",
     "description": "Network security and analysis tool",
@@ -3182,7 +3196,7 @@
     "likes": 0
   },
   {
-    "id": 254,
+    "id": 255,
     "title": "Check ALL open ports, scan open ports online free tool",
     "url": "http://ports.my-addr.com/check-all-open-ports-online.php",
     "description": "Free online tools for scan open ports without limit of ports count",
@@ -3194,7 +3208,147 @@
     "likes": 0
   },
   {
-    "id": 255,
+    "id": 256,
+    "title": "Cisco",
+    "url": "https://www.cisco.com/c/en/us/products/security/what-is-network-security.html",
+    "description": "Get an overview of the networking technologies and products that protect your network and data. These include firewalls and security for mobile devices and wireless LANs.",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.cisco.com&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:24:26.590Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 257,
+    "title": "Cisco",
+    "url": "https://www.cisco.com/c/en/us/solutions/small-business/resource-center/networking/networking-basics.html",
+    "description": "Networking basics like switches, routers, and wireless products help your business share applications, speed information access, and enhance customer service.",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.cisco.com&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:24:29.200Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 258,
+    "title": "Cisco",
+    "url": "https://www.cisco.com/c/en/us/solutions/enterprise-networks/what-is-enterprise-networking.html",
+    "description": "Cybersecurity tool and resource",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.cisco.com&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:24:31.171Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 259,
+    "title": "Cloudflare",
+    "url": "https://www.cloudflare.com/learning/ddos/what-is-a-ddos-attack",
+    "description": "Cybersecurity tool and resource",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.cloudflare.com&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:20:49.301Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 260,
+    "title": "Cloudflare",
+    "url": "https://www.cloudflare.com/learning/dns/what-is-dns",
+    "description": "Cybersecurity tool and resource",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.cloudflare.com&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:20:51.258Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 261,
+    "title": "Cloudflare",
+    "url": "https://www.cloudflare.com/learning/cdn/what-is-a-cdn",
+    "description": "A content delivery network is a distributed group of servers that caches content near end users. Learn how CDNs improve load times and reduce costs.",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.cloudflare.com&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:23:41.156Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 262,
+    "title": "Cloudflare",
+    "url": "https://www.cloudflare.com/learning/bots/what-is-a-bot",
+    "description": "Cybersecurity tool and resource",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.cloudflare.com&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:23:43.251Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 263,
+    "title": "Cloudflare",
+    "url": "https://www.cloudflare.com/learning/security/what-is-web-security",
+    "description": "Cybersecurity tool and resource",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.cloudflare.com&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:23:46.126Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 264,
+    "title": "Cloudflare",
+    "url": "https://www.cloudflare.com/learning/security/threats/what-is-a-web-application-firewall-waf",
+    "description": "Cybersecurity tool and resource",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.cloudflare.com&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:23:48.094Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 265,
+    "title": "Cloudflare",
+    "url": "https://www.cloudflare.com/learning/security/ddos/glossary/common-ddos-attack-vectors",
+    "description": "Cybersecurity tool and resource",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.cloudflare.com&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:23:50.041Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 266,
     "title": "Common Ports",
     "url": "https://web.mit.edu/rhel-doc/4/RH-DOCS/rhel-sg-en-4/ch-ports.html",
     "description": "Network security and analysis tool",
@@ -3206,7 +3360,371 @@
     "likes": 0
   },
   {
-    "id": 256,
+    "id": 267,
+    "title": "Geeksforgeeks",
+    "url": "https://www.geeksforgeeks.org/networking",
+    "description": "Cybersecurity tool and resource",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.geeksforgeeks.org&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:24:16.735Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 268,
+    "title": "Ibm",
+    "url": "https://www.ibm.com/docs/en/zos/2.3.0?topic=networking-overview",
+    "description": "Cybersecurity tool and resource",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.ibm.com&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:24:36.880Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 269,
+    "title": "Ibm",
+    "url": "https://www.ibm.com/docs/en/ssw_aix_71?topic=networking-overview",
+    "description": "Cybersecurity tool and resource",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.ibm.com&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:24:39.801Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 270,
+    "title": "Ibm",
+    "url": "https://www.ibm.com/docs/en/spectrum-conductor/2.4.0?topic=networking-overview",
+    "description": "Cybersecurity tool and resource",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.ibm.com&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:24:42.656Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 271,
+    "title": "Ibm",
+    "url": "https://www.ibm.com/docs/en/ibm-mq/9.2?topic=networking-overview",
+    "description": "Cybersecurity tool and resource",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.ibm.com&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:24:46.627Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 272,
+    "title": "Ibm",
+    "url": "https://www.ibm.com/docs/en/ibm-cloud-private/3.2.0?topic=networking-overview",
+    "description": "Cybersecurity tool and resource",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.ibm.com&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:24:49.353Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 273,
+    "title": "Ibm",
+    "url": "https://www.ibm.com/docs/en/ibm-integration-bus/10.0?topic=networking-overview",
+    "description": "Cybersecurity tool and resource",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.ibm.com&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:24:51.537Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 274,
+    "title": "Ibm",
+    "url": "https://www.ibm.com/docs/en/ibm-security-verify-access/10.0?topic=networking-overview",
+    "description": "Cybersecurity tool and resource",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.ibm.com&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:24:53.809Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 275,
+    "title": "Ibm",
+    "url": "https://www.ibm.com/docs/en/ibm-api-connect/2018.4?topic=networking-overview",
+    "description": "Cybersecurity tool and resource",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.ibm.com&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:24:55.987Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 276,
+    "title": "Ibm",
+    "url": "https://www.ibm.com/docs/en/ibm-app-connect/10.0?topic=networking-overview",
+    "description": "Cybersecurity tool and resource",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.ibm.com&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:24:58.235Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 277,
+    "title": "Ibm",
+    "url": "https://www.ibm.com/docs/en/ibm-aspera-high-speed-transfer-server/3.9?topic=networking-overview",
+    "description": "Cybersecurity tool and resource",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.ibm.com&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:25:00.407Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 278,
+    "title": "Ibm",
+    "url": "https://www.ibm.com/docs/en/ibm-cloud-identity-service/3.16?topic=networking-overview",
+    "description": "Cybersecurity tool and resource",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.ibm.com&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:25:02.611Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 279,
+    "title": "Ibm",
+    "url": "https://www.ibm.com/docs/en/ibm-cloud-private/3.1?topic=networking-overview",
+    "description": "Cybersecurity tool and resource",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.ibm.com&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:25:04.800Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 280,
+    "title": "Ibm",
+    "url": "https://www.ibm.com/docs/en/ibm-mq/9.1?topic=networking-overview",
+    "description": "Cybersecurity tool and resource",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.ibm.com&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:25:08.238Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 281,
+    "title": "Ibm",
+    "url": "https://www.ibm.com/docs/en/ibm-integration-bus/9.0?topic=networking-overview",
+    "description": "Cybersecurity tool and resource",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.ibm.com&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:25:10.575Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 282,
+    "title": "Ibm",
+    "url": "https://www.ibm.com/docs/en/ibm-security-verify-access/9.0?topic=networking-overview",
+    "description": "Cybersecurity tool and resource",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.ibm.com&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:25:12.860Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 283,
+    "title": "Ibm",
+    "url": "https://www.ibm.com/docs/en/ibm-api-connect/2018.3?topic=networking-overview",
+    "description": "Cybersecurity tool and resource",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.ibm.com&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:25:15.073Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 284,
+    "title": "Imperva",
+    "url": "https://www.imperva.com/learn/ddos/ddos-attack-vectors",
+    "description": "Cybersecurity tool and resource",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.imperva.com&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:23:54.323Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 285,
+    "title": "Imperva",
+    "url": "https://www.imperva.com/learn/ddos/ddos-protection-methods",
+    "description": "Cybersecurity tool and resource",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.imperva.com&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:23:57.565Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 286,
+    "title": "Imperva",
+    "url": "https://www.imperva.com/learn/ddos/types-of-ddos-attacks",
+    "description": "Cybersecurity tool and resource",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.imperva.com&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:24:00.327Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 287,
+    "title": "Imperva",
+    "url": "https://www.imperva.com/learn/ddos/ddos-attack-tools",
+    "description": "Cybersecurity tool and resource",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.imperva.com&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:24:03.607Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 288,
+    "title": "Imperva",
+    "url": "https://www.imperva.com/learn/ddos/ddos-mitigation-techniques",
+    "description": "Cybersecurity tool and resource",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.imperva.com&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:24:07.010Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 289,
+    "title": "Imperva",
+    "url": "https://www.imperva.com/learn/ddos/ddos-prevention-best-practices",
+    "description": "As you were browsing something about your browser made us think you were a bot. There are a few reasons this might happen:",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.imperva.com&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:24:08.723Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 290,
+    "title": "Imperva",
+    "url": "https://www.imperva.com/learn/ddos",
+    "description": "As you were browsing something about your browser made us think you were a bot. There are a few reasons this might happen:",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.imperva.com&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:24:10.614Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 291,
+    "title": "Juniper",
+    "url": "https://www.juniper.net/documentation/en_US/release-independent/junos/topics/concept/networking-overview.html",
+    "description": "Cybersecurity tool and resource",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.juniper.net&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:24:23.230Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 292,
+    "title": "Learnkogit",
+    "url": "https://www.learnkogit.com",
+    "description": "IT Training Platform by OmniCraft Services",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.learnkogit.com&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:24:13.548Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 293,
     "title": "List of HTTP status codes - Wikipedia",
     "url": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes",
     "description": "Network security and analysis tool",
@@ -3218,7 +3736,63 @@
     "likes": 0
   },
   {
-    "id": 257,
+    "id": 294,
+    "title": "Networklessons",
+    "url": "https://www.networklessons.com",
+    "description": "Cybersecurity tool and resource",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.networklessons.com&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:20:44.564Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 295,
+    "title": "Packetlife",
+    "url": "https://packetlife.net",
+    "description": "Cybersecurity tool and resource",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=packetlife.net&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:20:36.732Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 296,
+    "title": "Practicalnetworking",
+    "url": "https://www.practicalnetworking.net",
+    "description": "Networking presented simply, practically, and applicably",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.practicalnetworking.net&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:20:40.404Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 297,
+    "title": "Redhat",
+    "url": "https://www.redhat.com/en/topics/networking/what-is-networkinging",
+    "description": "Cybersecurity tool and resource",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.redhat.com&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:24:33.517Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 298,
     "title": "Subnet Calculator - NetworkCalc",
     "url": "https://networkcalc.com/subnet-calculator",
     "description": "Use this online subnet calculator to quickly calculate the network details for an IP address or CIDR range. We also have a REST API for use in your projects!",
@@ -3230,7 +3804,7 @@
     "likes": 0
   },
   {
-    "id": 258,
+    "id": 299,
     "title": "Top 1,000 TCP and UDP ports (nmap default)",
     "url": "https://nullsec.us/top-1-000-tcp-and-udp-ports-nmap-default/",
     "description": "Update: 28 Jan 2025\n\nWelcome Hack The Box crowd! Thank you for all the traffic, and be sure to check out https://nullsec.us/history-of-nmap-top-ports/\n\n\nSome quick notes on what nmap scans by default, the commands below will give you the ranges scanned, and there's also some lists suitable for",
@@ -3242,7 +3816,21 @@
     "likes": 0
   },
   {
-    "id": 259,
+    "id": 300,
+    "title": "Tutorialspoint",
+    "url": "https://www.tutorialspoint.com/computer_networking/index.htm",
+    "description": "Cybersecurity tool and resource",
+    "category": "Networking",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.tutorialspoint.com&sz=64",
+    "tags": [
+      "Networking"
+    ],
+    "lastUpdated": "2026-01-03T17:24:19.806Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 301,
     "title": "Athena OS | Athena OS",
     "url": "https://athenaos.org/",
     "description": "Get started learning and hacking with Athena OS.",
@@ -3254,7 +3842,7 @@
     "likes": 0
   },
   {
-    "id": 260,
+    "id": 302,
     "title": "Athena OS Website",
     "url": "https://athenaos.org/",
     "description": "Get started learning and hacking with Athena OS.",
@@ -3266,7 +3854,7 @@
     "likes": 0
   },
   {
-    "id": 261,
+    "id": 303,
     "title": "BlackArch Linux",
     "url": "https://blackarch.org/",
     "description": "BlackArch Linux is a lightweight expansion to Arch Linux for penetration testers.",
@@ -3281,7 +3869,7 @@
     "likes": 0
   },
   {
-    "id": 262,
+    "id": 304,
     "title": "Kali",
     "url": "https://kali.org",
     "description": "Penetration testing and security auditing Linux distribution with pre-installed tools",
@@ -3295,7 +3883,7 @@
     "likes": 0
   },
   {
-    "id": 263,
+    "id": 305,
     "title": "Kali Linux",
     "url": "https://www.kali.org/",
     "description": "Penetration testing and security auditing Linux distribution with pre-installed tools",
@@ -3307,7 +3895,7 @@
     "likes": 0
   },
   {
-    "id": 264,
+    "id": 306,
     "title": "Parrot OS",
     "url": "https://www.parrotsec.org/",
     "description": "Security-focused operating system for penetration testing, forensics, and privacy",
@@ -3322,7 +3910,7 @@
     "likes": 0
   },
   {
-    "id": 265,
+    "id": 307,
     "title": "Parrotsec",
     "url": "https://parrotsec.org",
     "description": "Security-focused operating system for penetration testing, forensics, and privacy",
@@ -3336,7 +3924,7 @@
     "likes": 0
   },
   {
-    "id": 266,
+    "id": 308,
     "title": "Project Source",
     "url": "https://github.com/Athena-OS",
     "description": "Open source code repository and collaboration platform",
@@ -3348,7 +3936,7 @@
     "likes": 0
   },
   {
-    "id": 267,
+    "id": 309,
     "title": "Qubes OS",
     "url": "https://www.qubes-os.org/",
     "description": "Security-oriented operating system using compartmentalization",
@@ -3362,7 +3950,7 @@
     "likes": 0
   },
   {
-    "id": 268,
+    "id": 310,
     "title": "Tails",
     "url": "https://tails.boum.org/",
     "description": "Privacy-focused live operating system for anonymity",
@@ -3376,7 +3964,7 @@
     "likes": 0
   },
   {
-    "id": 269,
+    "id": 311,
     "title": "WSL - Microsoft Apps",
     "url": "https://apps.microsoft.com/detail/9n1m7q4f1kqf?hl=en-us&gl=US",
     "description": "Dive into a new Pentesting Experience!\n\nAthena OS is an Arch-derived Linux distribution designed for penetration testing, bug-bounty hunting and InfoSec students. The distribution provides a way to connect directly to some of the e-learning hacking resources, such as Hack The Box, Offensive Security, PWNX and InfoSec certifications, and it provides integration with the Hack The Box hacking platform and connections to InfoSec communities. Athena OS also introduces InfoSec roles (e.g. Cracker Specialist, Red Teamer, Web Pentester or OSINT Specialist) based on user preferences, so the user's system is populated with relevant tools only.\n\nUse Win-KeX to immerse in the Athena OS Desktop experience!\n\nRetrieve your Hack The Box App Token from Hack The Box website in your user profile. Run \"htb-toolkit -k reset\" to set your Hack The Box App Token and start to hack!\n\nNote: Athena OS for Microsoft Store requires Windows Subsystem for Linux (WSL) to function. Please ensure WSL is installed and enabled before running Athena OS.\n\nLearn, practice and enjoy with any hacking tool!",
@@ -3388,7 +3976,7 @@
     "likes": 0
   },
   {
-    "id": 270,
+    "id": 312,
     "title": "AsINT_Collection - start.me",
     "url": "https://start.me/p/b5Aow7/asint_collection",
     "description": "Open source intelligence gathering and reconnaissance tool",
@@ -3400,7 +3988,7 @@
     "likes": 0
   },
   {
-    "id": 271,
+    "id": 313,
     "title": "Bellingcat OpenStreetMap Search | Bellingcat's Online Investigation Toolkit",
     "url": "https://bellingcat.gitbook.io/toolkit/more/all-tools/openstreetmap-search-tool",
     "description": "Open source intelligence gathering and reconnaissance tool",
@@ -3412,7 +4000,7 @@
     "likes": 0
   },
   {
-    "id": 272,
+    "id": 314,
     "title": "Best remote OSINT employees for hire in Kenya in Sep 2025 | Himalayas",
     "url": "https://himalayas.app/talent/countries/kenya/osint?utm_source=chatgpt.com",
     "description": "Open source intelligence gathering and reconnaissance tool",
@@ -3424,7 +4012,7 @@
     "likes": 0
   },
   {
-    "id": 273,
+    "id": 315,
     "title": "Censys - Certificates",
     "url": "https://search.censys.io/certificates",
     "description": "Internet-wide scanning and analysis platform for security research",
@@ -3436,7 +4024,7 @@
     "likes": 0
   },
   {
-    "id": 274,
+    "id": 316,
     "title": "Censys - Hosts",
     "url": "https://censys.io/ipv4",
     "description": "Internet-wide scanning and analysis platform for security research",
@@ -3448,7 +4036,7 @@
     "likes": 0
   },
   {
-    "id": 275,
+    "id": 317,
     "title": "Central Ops - Free online network tools - traceroute, nslookup, dig, whois lookup, ping - IPv6",
     "url": "https://centralops.net/co/",
     "description": "Domain registration and DNS information lookup service",
@@ -3460,7 +4048,7 @@
     "likes": 0
   },
   {
-    "id": 276,
+    "id": 318,
     "title": "CheckUser",
     "url": "https://checkuser.org/",
     "description": "CheckUser allows you to check username and domain availability across 70+ popular social network sites.",
@@ -3474,7 +4062,7 @@
     "likes": 0
   },
   {
-    "id": 277,
+    "id": 319,
     "title": "Cisco Talos Intelligence Group - Comprehensive Threat Intelligence",
     "url": "https://talosintelligence.com/",
     "description": "Open source intelligence gathering and reconnaissance tool",
@@ -3486,7 +4074,7 @@
     "likes": 0
   },
   {
-    "id": 278,
+    "id": 320,
     "title": "cloudcommunity/AI-Tools: A curated list of artificial intelligence (AI) tools.",
     "url": "https://github.com/cloudcommunity/AI-Tools",
     "description": "Open source code repository and collaboration platform",
@@ -3498,7 +4086,7 @@
     "likes": 0
   },
   {
-    "id": 279,
+    "id": 321,
     "title": "commandergirl's suggestions - start.me",
     "url": "https://start.me/p/1kJKR9/commandergirl-s-suggestions?locale=en",
     "description": "Open source intelligence gathering and reconnaissance tool",
@@ -3510,7 +4098,7 @@
     "likes": 0
   },
   {
-    "id": 280,
+    "id": 322,
     "title": "crt.sh - Certificate Search",
     "url": "https://crt.sh/",
     "description": "Open source intelligence gathering and reconnaissance tool",
@@ -3522,7 +4110,7 @@
     "likes": 0
   },
   {
-    "id": 281,
+    "id": 323,
     "title": "Cybdetective",
     "url": "https://cybdetective.com/",
     "description": "Cyber Detective website",
@@ -3536,7 +4124,7 @@
     "likes": 0
   },
   {
-    "id": 282,
+    "id": 324,
     "title": "d﻿ark.fai﻿l: Which darknet sites are online?",
     "url": "http://darkfailllnkf4vf.onion/",
     "description": "Open source intelligence gathering and reconnaissance tool",
@@ -3548,7 +4136,7 @@
     "likes": 0
   },
   {
-    "id": 283,
+    "id": 325,
     "title": "darkfeed.io - DeepWeb intelligence Feed",
     "url": "https://darkfeed.io/",
     "description": "Open source intelligence gathering and reconnaissance tool",
@@ -3560,7 +4148,7 @@
     "likes": 0
   },
   {
-    "id": 284,
+    "id": 326,
     "title": "DataSurgeon",
     "url": "https://github.com/Drew-Alleman/DataSurgeon",
     "description": "Extract various sensitive information including emails, phone numbers, hashes, credit cards, URLs",
@@ -3575,7 +4163,7 @@
     "likes": 0
   },
   {
-    "id": 285,
+    "id": 327,
     "title": "de🔸digger find public files in Google Drive",
     "url": "https://www.dedigger.com/#gsc.tab=0",
     "description": "Open source intelligence gathering and reconnaissance tool",
@@ -3587,7 +4175,7 @@
     "likes": 0
   },
   {
-    "id": 286,
+    "id": 328,
     "title": "domain.glass - Domain DNS Record and WHOIS Information",
     "url": "https://domain.glass/",
     "description": "Domain registration and DNS information lookup service",
@@ -3599,7 +4187,7 @@
     "likes": 0
   },
   {
-    "id": 287,
+    "id": 329,
     "title": "Epieos",
     "url": "https://epieos.com/",
     "description": "Analyze and investigate email addresses",
@@ -3613,7 +4201,7 @@
     "likes": 0
   },
   {
-    "id": 288,
+    "id": 330,
     "title": "Face Comparison",
     "url": "https://facecomparison.toolpie.com/",
     "description": "Upload two photos to compare face similarity online in real time, and the AI model is free to detect, recognition accuracy rate exceeds 99%.",
@@ -3628,7 +4216,7 @@
     "likes": 0
   },
   {
-    "id": 289,
+    "id": 331,
     "title": "FaceCheckID",
     "url": "https://facecheck.id/",
     "description": "Reverse image lookup specialized in facial recognition",
@@ -3643,7 +4231,7 @@
     "likes": 0
   },
   {
-    "id": 290,
+    "id": 332,
     "title": "Github",
     "url": "https://github.com/smicallef/spiderfoot",
     "description": "SpiderFoot automates OSINT for threat intelligence and mapping your attack surface. - smicallef/spiderfoot",
@@ -3657,7 +4245,7 @@
     "likes": 0
   },
   {
-    "id": 291,
+    "id": 333,
     "title": "GitHub - fastfire/deepdarkCTI: Collection of Cyber Threat Intelligence sources from the deep and dark web",
     "url": "https://github.com/fastfire/deepdarkCTI",
     "description": "Open source code repository and collaboration platform",
@@ -3669,7 +4257,7 @@
     "likes": 0
   },
   {
-    "id": 292,
+    "id": 334,
     "title": "Google Lens",
     "url": "https://lens.google.com/",
     "description": "AI-powered tool to analyze and extract information from images",
@@ -3684,7 +4272,7 @@
     "likes": 0
   },
   {
-    "id": 293,
+    "id": 335,
     "title": "h4t3p1ckl3s/FBI-tools: 🕵️ OSINT Tools for gathering information and actions forensics 🕵️",
     "url": "https://github.com/h4t3p1ckl3s/FBI-tools",
     "description": "Open source code repository and collaboration platform",
@@ -3696,7 +4284,7 @@
     "likes": 0
   },
   {
-    "id": 294,
+    "id": 336,
     "title": "Holehe",
     "url": "https://github.com/megadose/holehe",
     "description": "Discover accounts linked to email addresses across various platforms",
@@ -3711,7 +4299,7 @@
     "likes": 0
   },
   {
-    "id": 295,
+    "id": 337,
     "title": "Home | Bellingcat's Online Investigation Toolkit",
     "url": "https://bellingcat.gitbook.io/toolkit",
     "description": "Open source intelligence gathering and reconnaissance tool",
@@ -3723,7 +4311,7 @@
     "likes": 0
   },
   {
-    "id": 296,
+    "id": 338,
     "title": "Hunter (Email Hunter) - Find email addresses in seconds",
     "url": "https://hunter.io/",
     "description": "Open source intelligence gathering and reconnaissance tool",
@@ -3735,7 +4323,7 @@
     "likes": 0
   },
   {
-    "id": 297,
+    "id": 339,
     "title": "ICANN Lookup",
     "url": "https://lookup.icann.org/en",
     "description": "Open source intelligence gathering and reconnaissance tool",
@@ -3747,7 +4335,7 @@
     "likes": 0
   },
   {
-    "id": 298,
+    "id": 340,
     "title": "Intelligence X",
     "url": "https://intelx.io/",
     "description": "Search engine and data archive for OSINT investigations",
@@ -3759,7 +4347,7 @@
     "likes": 0
   },
   {
-    "id": 299,
+    "id": 341,
     "title": "Inteltechniques",
     "url": "https://inteltechniques.com",
     "description": "Open source intelligence gathering and reconnaissance tool",
@@ -3773,7 +4361,7 @@
     "likes": 0
   },
   {
-    "id": 300,
+    "id": 342,
     "title": "IntelTechniques",
     "url": "https://inteltechniques.com/",
     "description": "Search engine tailored for OSINT investigations across multiple data types",
@@ -3787,7 +4375,7 @@
     "likes": 0
   },
   {
-    "id": 301,
+    "id": 343,
     "title": "Introduction to OSINT - My OSINT Training (MOT)",
     "url": "https://www.myosint.training/courses/take/introduction-to-osint/lessons/44933398-what-is-osint",
     "description": "Open source intelligence gathering and reconnaissance tool",
@@ -3799,7 +4387,7 @@
     "likes": 0
   },
   {
-    "id": 302,
+    "id": 344,
     "title": "LeakCheck",
     "url": "https://leakcheck.io/",
     "description": "Search over 7.5B breached entries for emails, usernames, and other data",
@@ -3814,7 +4402,7 @@
     "likes": 0
   },
   {
-    "id": 303,
+    "id": 345,
     "title": "LensoAI",
     "url": "https://lenso.ai/",
     "description": "Lenso.ai - Search for places, people, duplicates and more with AI-powered reverse image search",
@@ -3829,7 +4417,7 @@
     "likes": 0
   },
   {
-    "id": 304,
+    "id": 346,
     "title": "LinaYorda/OSINTko: OSINTk.o is a customized Kali Linux-based ISO image with pre-installed packages and scripts",
     "url": "https://github.com/LinaYorda/OSINTko",
     "description": "Open source code repository and collaboration platform",
@@ -3841,7 +4429,7 @@
     "likes": 0
   },
   {
-    "id": 305,
+    "id": 347,
     "title": "Maigret",
     "url": "https://github.com/soxoj/maigret",
     "description": "Collect detailed information on individuals using their username",
@@ -3856,7 +4444,7 @@
     "likes": 0
   },
   {
-    "id": 306,
+    "id": 348,
     "title": "Maltego",
     "url": "https://maltego.com",
     "description": "Interactive data mining tool for link analysis and intelligence gathering",
@@ -3870,7 +4458,7 @@
     "likes": 0
   },
   {
-    "id": 307,
+    "id": 349,
     "title": "Mitaka",
     "url": "https://github.com/ninoseki/mitaka",
     "description": "Browser extension that makes OSINT search & scan easier",
@@ -3885,7 +4473,7 @@
     "likes": 0
   },
   {
-    "id": 308,
+    "id": 350,
     "title": "MX Lookup Tool - Check your DNS MX Records online - MxToolbox",
     "url": "https://mxtoolbox.com/",
     "description": "Open source intelligence gathering and reconnaissance tool",
@@ -3897,7 +4485,7 @@
     "likes": 0
   },
   {
-    "id": 309,
+    "id": 351,
     "title": "My OSINT Training's Tools",
     "url": "https://tools.myosint.training/",
     "description": "Open source intelligence gathering and reconnaissance tool",
@@ -3909,7 +4497,7 @@
     "likes": 0
   },
   {
-    "id": 310,
+    "id": 352,
     "title": "Nixintel Open Source Intelligence & Investigations Geolocation: At The Retail Park",
     "url": "https://nixintel.info/osint/geolocation-at-the-retail-park/",
     "description": "Open source intelligence gathering and reconnaissance tool",
@@ -3921,7 +4509,7 @@
     "likes": 0
   },
   {
-    "id": 311,
+    "id": 353,
     "title": "NS.tools: Check DNS domain or IP, test DNS lookup",
     "url": "https://ns.tools/",
     "description": "Open source intelligence gathering and reconnaissance tool",
@@ -3933,7 +4521,7 @@
     "likes": 0
   },
   {
-    "id": 312,
+    "id": 354,
     "title": "Onion Search Engine",
     "url": "http://kn3hl4xwon63tc6hpjrwza2npb7d4w5yhbzq7jjewpfzyhsd65tm6dad.onion/",
     "description": "Open source intelligence gathering and reconnaissance tool",
@@ -3945,7 +4533,7 @@
     "likes": 0
   },
   {
-    "id": 313,
+    "id": 355,
     "title": "ONYPHE - Cyber Defense Search Engine",
     "url": "https://www.onyphe.io/",
     "description": "Open source intelligence gathering and reconnaissance tool",
@@ -3957,7 +4545,7 @@
     "likes": 0
   },
   {
-    "id": 314,
+    "id": 356,
     "title": "Open Source Surveillance",
     "url": "https://osint.os-surveillance.io/#/geolocate-photo",
     "description": "Open source intelligence gathering and reconnaissance tool",
@@ -3969,7 +4557,7 @@
     "likes": 0
   },
   {
-    "id": 315,
+    "id": 357,
     "title": "Osint",
     "url": "https://osint.rocks",
     "description": "Open source intelligence gathering and reconnaissance tool",
@@ -3983,7 +4571,7 @@
     "likes": 0
   },
   {
-    "id": 316,
+    "id": 358,
     "title": "OSINT Analysis – Sofia Santos | OSINT Analysis & Exercises",
     "url": "https://gralhix.com/category/osint/osint-analysis/",
     "description": "Open source intelligence gathering and reconnaissance tool",
@@ -3995,7 +4583,7 @@
     "likes": 0
   },
   {
-    "id": 317,
+    "id": 359,
     "title": "OSINT Framework",
     "url": "https://osintframework.com/",
     "description": "Collection of OSINT tools and resources organized by category",
@@ -4007,7 +4595,7 @@
     "likes": 0
   },
   {
-    "id": 318,
+    "id": 360,
     "title": "osint.rocks",
     "url": "https://osint.rocks/",
     "description": "Resource for locating and investigating individuals",
@@ -4021,7 +4609,7 @@
     "likes": 0
   },
   {
-    "id": 319,
+    "id": 361,
     "title": "Osintframework",
     "url": "https://osintframework.com",
     "description": "Collection of OSINT tools and resources organized by category",
@@ -4035,7 +4623,7 @@
     "likes": 0
   },
   {
-    "id": 320,
+    "id": 362,
     "title": "OsintLabs",
     "url": "https://osintlabs.net/",
     "description": "Tools and sites useful for OSINT investigations",
@@ -4049,7 +4637,7 @@
     "likes": 0
   },
   {
-    "id": 321,
+    "id": 363,
     "title": "Pim Eyes",
     "url": "https://pimeyes.com/",
     "description": "PimEyes is an advanced face recognition search engine, a reverse image search tool, and a photo search mechanism used to find which websites publish your photos online.",
@@ -4064,7 +4652,7 @@
     "likes": 0
   },
   {
-    "id": 322,
+    "id": 364,
     "title": "Pulsedive - Threat Intelligence",
     "url": "https://pulsedive.com/",
     "description": "Open source intelligence gathering and reconnaissance tool",
@@ -4076,7 +4664,7 @@
     "likes": 0
   },
   {
-    "id": 323,
+    "id": 365,
     "title": "Ransomware Group Sites",
     "url": "http://ransomwr3tsydeii4q43vazm7wofla5ujdajquitomtd47cxjtfgwyyd.onion/",
     "description": "Open source intelligence gathering and reconnaissance tool",
@@ -4088,7 +4676,7 @@
     "likes": 0
   },
   {
-    "id": 324,
+    "id": 366,
     "title": "Sherlock",
     "url": "https://github.com/sherlock-project/sherlock",
     "description": "Search for usernames across social media and other websites",
@@ -4103,7 +4691,7 @@
     "likes": 0
   },
   {
-    "id": 325,
+    "id": 367,
     "title": "Shodan",
     "url": "https://shodan.io/",
     "description": "Search engine for Internet-connected devices and servers",
@@ -4115,7 +4703,7 @@
     "likes": 0
   },
   {
-    "id": 326,
+    "id": 368,
     "title": "Social Catfish",
     "url": "https://socialcatfish.com/",
     "description": "Find people using names, images, or other details",
@@ -4129,7 +4717,7 @@
     "likes": 0
   },
   {
-    "id": 327,
+    "id": 369,
     "title": "The OSINT Rack",
     "url": "https://www.theosintrack.com/",
     "description": "Curated list of open-source intelligence tools across various categories",
@@ -4143,7 +4731,7 @@
     "likes": 0
   },
   {
-    "id": 328,
+    "id": 370,
     "title": "theHarvester",
     "url": "https://github.com/laramies/theHarvester",
     "description": "E-mails, subdomains and names Harvester - OSINT tool",
@@ -4158,7 +4746,7 @@
     "likes": 0
   },
   {
-    "id": 329,
+    "id": 371,
     "title": "TinEye Reverse Image Search",
     "url": "https://tineye.com/",
     "description": "Open source intelligence gathering and reconnaissance tool",
@@ -4170,7 +4758,7 @@
     "likes": 0
   },
   {
-    "id": 330,
+    "id": 372,
     "title": "Torch : The Tor Search Engine",
     "url": "http://torchdeedp3i2jigzjdmfpn5ttjhthh5wbmda2rr3jvqjg5p77c54dqd.onion/",
     "description": "Open source intelligence gathering and reconnaissance tool",
@@ -4182,7 +4770,7 @@
     "likes": 0
   },
   {
-    "id": 331,
+    "id": 373,
     "title": "UserSearch",
     "url": "https://usersearch.org/",
     "description": "Search by username or email on 600+ social networks & dating sites like Instagram, Tinder, Snapchat, Match & Facebook.  Instant results, with no signup.",
@@ -4196,7 +4784,7 @@
     "likes": 0
   },
   {
-    "id": 332,
+    "id": 374,
     "title": "Whatsmyname",
     "url": "https://whatsmyname.app",
     "description": "Open source intelligence gathering and reconnaissance tool",
@@ -4210,7 +4798,7 @@
     "likes": 0
   },
   {
-    "id": 333,
+    "id": 375,
     "title": "WhatsMyName",
     "url": "https://whatsmyname.app/",
     "description": "Check username availability across multiple platforms",
@@ -4224,7 +4812,7 @@
     "likes": 0
   },
   {
-    "id": 334,
+    "id": 376,
     "title": "Whois.com - Domain Names & Identity for Everyone",
     "url": "https://www.whois.com/",
     "description": "Domain registration and DNS information lookup service",
@@ -4236,7 +4824,7 @@
     "likes": 0
   },
   {
-    "id": 335,
+    "id": 377,
     "title": "Yandex Images: search for images online or search by image",
     "url": "https://yandex.com/images/",
     "description": "Open source intelligence gathering and reconnaissance tool",
@@ -4248,7 +4836,7 @@
     "likes": 0
   },
   {
-    "id": 336,
+    "id": 378,
     "title": "ZoomEye - Cyberspace surveying and mapping, network security, vulnerability analysis, dynamic surveying and mapping, Zhong Kui's eye, spatiotemporal surveying and mapping, cyberspace surveying and Mapping - zoomeye ('Zhong Kui's eye') cyberspace search engine",
     "url": "https://www.zoomeye.org/",
     "description": "Open source intelligence gathering and reconnaissance tool",
@@ -4260,7 +4848,7 @@
     "likes": 0
   },
   {
-    "id": 337,
+    "id": 379,
     "title": "ZorexEye - The Hacker's Search Engine",
     "url": "http://zorexeye.com/",
     "description": "Open source intelligence gathering and reconnaissance tool",
@@ -4272,7 +4860,7 @@
     "likes": 0
   },
   {
-    "id": 338,
+    "id": 380,
     "title": "Amass",
     "url": "https://github.com/owasp-amass/amass",
     "description": "In-depth attack surface mapping and asset discovery tool",
@@ -4288,7 +4876,7 @@
     "likes": 0
   },
   {
-    "id": 339,
+    "id": 381,
     "title": "Burp Suite",
     "url": "https://portswigger.net/burp",
     "description": "Powerful integrated platform for web application security testing",
@@ -4303,7 +4891,7 @@
     "likes": 0
   },
   {
-    "id": 340,
+    "id": 382,
     "title": "Ettercap",
     "url": "https://www.ettercap-project.org/",
     "description": "Comprehensive suite for man-in-the-middle attacks on LANs",
@@ -4318,7 +4906,7 @@
     "likes": 0
   },
   {
-    "id": 341,
+    "id": 383,
     "title": "Ffuf",
     "url": "https://github.com/ffuf/ffuf",
     "description": "Fast web fuzzer for discovering hidden files, directories, and resources",
@@ -4334,7 +4922,7 @@
     "likes": 0
   },
   {
-    "id": 342,
+    "id": 384,
     "title": "Github",
     "url": "https://github.com/commixproject/commix",
     "description": "Open source pentesting tool and resource repository",
@@ -4348,7 +4936,7 @@
     "likes": 0
   },
   {
-    "id": 343,
+    "id": 385,
     "title": "Gobuster",
     "url": "https://github.com/OJ/gobuster",
     "description": "Fast web fuzzing tool for discovering hidden directories and files",
@@ -4364,7 +4952,7 @@
     "likes": 0
   },
   {
-    "id": 344,
+    "id": 386,
     "title": "Gobuster",
     "url": "https://gobuster.io",
     "description": "Penetration testing tools and security assessment resources",
@@ -4378,7 +4966,7 @@
     "likes": 0
   },
   {
-    "id": 345,
+    "id": 387,
     "title": "Masscan",
     "url": "https://github.com/robertdavidgraham/masscan",
     "description": "TCP port scanner, spews SYN packets asynchronously, scanning entire Internet in under 5 minutes. - robertdavidgraham/masscan",
@@ -4394,7 +4982,7 @@
     "likes": 0
   },
   {
-    "id": 346,
+    "id": 388,
     "title": "Netcat",
     "url": "http://netcat.sourceforge.net/",
     "description": "Networking utility for reading and writing data across networks",
@@ -4409,7 +4997,7 @@
     "likes": 0
   },
   {
-    "id": 347,
+    "id": 389,
     "title": "Nikto",
     "url": "https://github.com/sullo/nikto",
     "description": "Web server scanner for vulnerabilities and misconfigurations",
@@ -4425,7 +5013,7 @@
     "likes": 0
   },
   {
-    "id": 348,
+    "id": 390,
     "title": "Nmap",
     "url": "https://nmap.org/",
     "description": "Network scanning utility for security auditing and network discovery",
@@ -4440,7 +5028,7 @@
     "likes": 0
   },
   {
-    "id": 349,
+    "id": 391,
     "title": "Nuclei",
     "url": "https://github.com/projectdiscovery/nuclei",
     "description": "Fast and customizable vulnerability scanner based on templates",
@@ -4456,7 +5044,7 @@
     "likes": 0
   },
   {
-    "id": 350,
+    "id": 392,
     "title": "OWASP ZAP",
     "url": "https://www.zaproxy.org/",
     "description": "Integrated penetration testing tool for identifying vulnerabilities in web applications",
@@ -4471,7 +5059,7 @@
     "likes": 0
   },
   {
-    "id": 351,
+    "id": 393,
     "title": "Responder",
     "url": "https://github.com/lgandx/Responder",
     "description": "Tool for poisoning network traffic and conducting MITM attacks",
@@ -4487,7 +5075,7 @@
     "likes": 0
   },
   {
-    "id": 352,
+    "id": 394,
     "title": "RustScan",
     "url": "https://github.com/RustScan/RustScan",
     "description": "🤖 The Modern Port Scanner 🤖. Contribute to bee-san/RustScan development by creating an account on GitHub.",
@@ -4503,7 +5091,7 @@
     "likes": 0
   },
   {
-    "id": 353,
+    "id": 395,
     "title": "SQLMap",
     "url": "https://github.com/sqlmapproject/sqlmap",
     "description": "Automatic SQL injection and database takeover tool - sqlmapproject/sqlmap",
@@ -4519,7 +5107,7 @@
     "likes": 0
   },
   {
-    "id": 354,
+    "id": 396,
     "title": "Subfinder",
     "url": "https://github.com/projectdiscovery/subfinder",
     "description": "Subdomain discovery tool that returns valid subdomains for websites",
@@ -4535,7 +5123,7 @@
     "likes": 0
   },
   {
-    "id": 355,
+    "id": 397,
     "title": "Wireshark",
     "url": "https://www.wireshark.org/",
     "description": "Network protocol analyzer for troubleshooting, analysis, and security investigations",
@@ -4551,7 +5139,7 @@
     "likes": 0
   },
   {
-    "id": 356,
+    "id": 398,
     "title": "WPScan",
     "url": "https://github.com/wpscanteam/wpscan",
     "description": "WPScan WordPress security scanner. Written for security professionals and blog maintainers to test the security of their WordPress websites. Contact us via contact@wpscan.com - wpscanteam/wpscan",
@@ -4567,7 +5155,7 @@
     "likes": 0
   },
   {
-    "id": 357,
+    "id": 399,
     "title": "Roadmap",
     "url": "https://roadmap.sh/cybersecurity",
     "description": "Cybersecurity tool and resource",
@@ -4581,7 +5169,7 @@
     "likes": 0
   },
   {
-    "id": 358,
+    "id": 400,
     "title": "Roadmap",
     "url": "https://roadmap.sh/frontend",
     "description": "Step by step guide to becoming a modern frontend developer in 2025",
@@ -4595,7 +5183,7 @@
     "likes": 0
   },
   {
-    "id": 359,
+    "id": 401,
     "title": "10. Scanning a System — Greenbone Security Manager (GSM) 6 documentation",
     "url": "https://docs.greenbone.net/GSM-Manual/gos-6/en/scanning.html#vulnerabilitymanagement-create-target",
     "description": "Security testing and penetration testing toolkit",
@@ -4607,7 +5195,7 @@
     "likes": 0
   },
   {
-    "id": 360,
+    "id": 402,
     "title": "4qrcode - QR Code image reader",
     "url": "https://4qrcode.com/scan-qr-code.php",
     "description": "Free online QR Code scanner from images with webcam or from photo (QR scanner, QR Code reader from image online, QR Code scanner online, how to scan a qr code)",
@@ -4619,7 +5207,7 @@
     "likes": 0
   },
   {
-    "id": 361,
+    "id": 403,
     "title": "A Great Vim Cheat Sheet",
     "url": "https://vimsheet.com/",
     "description": "A Great Vim Cheat Sheet",
@@ -4631,7 +5219,7 @@
     "likes": 0
   },
   {
-    "id": 362,
+    "id": 404,
     "title": "AttackerKB",
     "url": "https://attackerkb.com/",
     "description": "Not all vulns are created equal.",
@@ -4643,7 +5231,7 @@
     "likes": 0
   },
   {
-    "id": 363,
+    "id": 405,
     "title": "AutoRegex: Convert from English to RegEx with Natural Language Processing",
     "url": "https://www.autoregex.xyz/",
     "description": "Security testing and penetration testing toolkit",
@@ -4655,7 +5243,7 @@
     "likes": 0
   },
   {
-    "id": 364,
+    "id": 406,
     "title": "Best hacking books for aspiring hackers - Real life hacking scenarios",
     "url": "https://www.sparcflow.com/best-hacking-books/",
     "description": "My best hacking books of the \"hack the planet\" series, feature real life hacking scenarios and custom built tools to hack any company...",
@@ -4667,7 +5255,7 @@
     "likes": 0
   },
   {
-    "id": 365,
+    "id": 407,
     "title": "Burpsuite",
     "url": "https://burpsuite.net",
     "description": "Web application security testing toolkit with scanner, proxy, and exploitation tools",
@@ -4681,7 +5269,7 @@
     "likes": 0
   },
   {
-    "id": 366,
+    "id": 408,
     "title": "CCN Gate 1",
     "url": "https://checker2.visatk.com/card/ccn1/",
     "description": "Security testing and penetration testing toolkit",
@@ -4693,7 +5281,7 @@
     "likes": 0
   },
   {
-    "id": 367,
+    "id": 409,
     "title": "Code Search | Grep by Vercel",
     "url": "https://grep.app/search",
     "description": "Effortlessly search for code, files, and paths across a million GitHub repositories.",
@@ -4705,7 +5293,7 @@
     "likes": 0
   },
   {
-    "id": 368,
+    "id": 410,
     "title": "CoinBlockerLists - Search",
     "url": "https://malware-research.org/coinblockerlists/",
     "description": "If you know something, share it. If you learn something, learn more. When you really know your stuff, teach it!",
@@ -4717,7 +5305,7 @@
     "likes": 0
   },
   {
-    "id": 369,
+    "id": 411,
     "title": "CyberChef",
     "url": "https://gchq.github.io/CyberChef/",
     "description": "Web app for encryption, encoding, compression and data analysis - the Cyber Swiss Army Knife",
@@ -4729,7 +5317,7 @@
     "likes": 0
   },
   {
-    "id": 370,
+    "id": 412,
     "title": "Darknet Markets Tips",
     "url": "https://hackforums.net/showthread.php?tid=5986598",
     "description": "Security testing and penetration testing toolkit",
@@ -4741,7 +5329,7 @@
     "likes": 0
   },
   {
-    "id": 371,
+    "id": 413,
     "title": "Diff Checker - Compare the difference between images",
     "url": "https://www.diffchecker.com/image-compare/",
     "description": "Compare images (jpg, png, webp, gif, heic, etc.) to find differences with Diffchecker online for free! Use our desktop app for offline, private diffs.",
@@ -4753,7 +5341,7 @@
     "likes": 0
   },
   {
-    "id": 372,
+    "id": 414,
     "title": "Docker Hub Images",
     "url": "https://hub.docker.com/u/athenaos",
     "description": "Discover Docker images from athenaos. Visit their profile and explore images they maintain.",
@@ -4765,7 +5353,7 @@
     "likes": 0
   },
   {
-    "id": 373,
+    "id": 415,
     "title": "File Inclusion/Path traversal - HackTricks",
     "url": "https://book.hacktricks.xyz/pentesting-web/file-inclusion#top-25-parameters",
     "description": "This URL is invalid, sorry. Please use the navigation bar or search to continue.",
@@ -4777,7 +5365,7 @@
     "likes": 0
   },
   {
-    "id": 374,
+    "id": 416,
     "title": "Get-CIMInstance - PowerShell - SS64.com",
     "url": "https://ss64.com/ps/get-ciminstance.html",
     "description": "Security testing and penetration testing toolkit",
@@ -4789,7 +5377,7 @@
     "likes": 0
   },
   {
-    "id": 375,
+    "id": 417,
     "title": "Github",
     "url": "https://github.com/OWASP/wstg",
     "description": "Comprehensive guide to testing web application security - OWASP Web Security Testing Guide",
@@ -4803,7 +5391,7 @@
     "likes": 0
   },
   {
-    "id": 376,
+    "id": 418,
     "title": "Google Hacking DB",
     "url": "https://www.exploit-db.com/google-hacking-database",
     "description": "The GHDB is an index of search queries (we call them dorks) used to find publicly available information, intended for pentesters and security researchers.",
@@ -4815,7 +5403,7 @@
     "likes": 0
   },
   {
-    "id": 377,
+    "id": 419,
     "title": "GrayhatWarfare - Public Buckets",
     "url": "https://buckets.grayhatwarfare.com/",
     "description": "Security testing and penetration testing toolkit",
@@ -4827,7 +5415,7 @@
     "likes": 0
   },
   {
-    "id": 378,
+    "id": 420,
     "title": "GreyNoise Visualizer",
     "url": "https://www.greynoise.io/viz/",
     "description": "At GreyNoise, we collect and analyze untargeted, widespread, and opportunistic scan and attack activity that reaches every server directly connected to the Internet.",
@@ -4839,7 +5427,7 @@
     "likes": 0
   },
   {
-    "id": 379,
+    "id": 421,
     "title": "GTFOBins",
     "url": "https://gtfobins.github.io/",
     "description": "Security testing and penetration testing toolkit",
@@ -4851,7 +5439,7 @@
     "likes": 0
   },
   {
-    "id": 380,
+    "id": 422,
     "title": "Hacking Multifactor Authentication | Wiley",
     "url": "https://www.wiley.com/en-us/Hacking+Multifactor+Authentication-p-9781119650799",
     "description": "<p><b>Protect your organization from scandalously easy-to-hack MFA security &ldquo;solutions&rdquo;</b>&nbsp;</p>  <p>Multi-Factor Authentication (MFA) is&nbsp;spreading like wildfire across digital environments.&nbsp;However, hundreds of millions of dollars have been stolen from MFA-protected online accounts.&nbsp;How?&nbsp;Most&nbsp;people&nbsp;who use&nbsp;multifactor authentication (MFA)&nbsp;have been told that&nbsp;it&nbsp;is far less hackable&nbsp;than other types of authentication, or even&nbsp;that it is&nbsp;unhackable. You might be&nbsp;shocked to learn&nbsp;that&nbsp;all MFA solutions are&nbsp;actually&nbsp;<i>easy</i>&nbsp;to hack.&nbsp;That&rsquo;s right: there is no&nbsp;perfectly&nbsp;safe MFA solution.&nbsp;In fact, most can be hacked at least&nbsp;five&nbsp;different ways.&nbsp;<i>Hacking Multifactor Authentication</i>&nbsp;will&nbsp;show you&nbsp;how MFA works behind the scenes and how poorly&nbsp;linked&nbsp;multi-step&nbsp;authentication steps allows&nbsp;MFA to be hacked and compromised.&nbsp;</p>  <p>This&nbsp;book covers&nbsp;over&nbsp;two&nbsp;dozen&nbsp;ways&nbsp;that&nbsp;various MFA solutions can be hacked, including the methods (and defenses) common to all MFA solutions.&nbsp;You&rsquo;ll learn about the&nbsp;various types of MFA solutions, their strengthens and weaknesses, and&nbsp;how&nbsp;to pick the best, most defensible MFA solution for&nbsp;your (or your customers') needs.&nbsp;Finally, this book reveals&nbsp;a simple method&nbsp;for&nbsp;quickly evaluating&nbsp;your existing MFA&nbsp;solutions.&nbsp;If&nbsp;using&nbsp;or developing a secure MFA solution&nbsp;is important to you, you need this book.&nbsp;</p>  <ul>  <li>Learn how different types of multifactor authentication work behind the scenes</li>  <li>See how&nbsp;easy it is to hack MFA security solutions&mdash;no matter how secure they seem</li>  <li>Identify the strengths and weaknesses in your (or your&nbsp;customers&rsquo;) existing MFA security&nbsp;and how to mitigate</li>  </ul>  Author&nbsp;Roger Grimes is an internationally known security expert whose work&nbsp;on hacking MFA has generated significant buzz in the security world. Read this book to learn&nbsp;what decisions and preparations&nbsp;your&nbsp;organization needs&nbsp;to take to&nbsp;prevent losses from MFA hacking.",
@@ -4863,7 +5451,7 @@
     "likes": 0
   },
   {
-    "id": 381,
+    "id": 423,
     "title": "Have I Been Emotet",
     "url": "https://www.haveibeenemotet.com/",
     "description": "Search your email address on Emotet malspam database",
@@ -4875,7 +5463,7 @@
     "likes": 0
   },
   {
-    "id": 382,
+    "id": 424,
     "title": "Helpful free tools and resources.",
     "url": "https://hackforums.net/showthread.php?tid=6088637",
     "description": "Security testing and penetration testing toolkit",
@@ -4887,7 +5475,7 @@
     "likes": 0
   },
   {
-    "id": 383,
+    "id": 425,
     "title": "HTTP Ping | Networking Toolbox",
     "url": "https://networking-toolbox.as93.net/diagnostics/network/http-ping",
     "description": "Measure HTTP/HTTPS response latency with statistical analysis (median, p95) without raw ICMP",
@@ -4899,7 +5487,7 @@
     "likes": 0
   },
   {
-    "id": 384,
+    "id": 426,
     "title": "i2OCR - Free Online OCR",
     "url": "https://www.i2ocr.com/",
     "description": "i2OCR is a free online tool utilizing advanced artificial intelligence for optical character recognition (OCR). This tool enables the extraction of text from images, allowing users to subsequently edit, format, index, search, or translate the extracted content. i2OCR offers versatility in saving recognized text across various formats including plain text, Word documents, HTML, and PDF. Notably, it supports over 100 languages for recognition, facilitates multi-column document analysis, permits unlimited usage without requiring registration, and is entirely free of charge.",
@@ -4911,7 +5499,7 @@
     "likes": 0
   },
   {
-    "id": 385,
+    "id": 427,
     "title": "Insecam - World biggest online cameras directory",
     "url": "http://insecam.org/",
     "description": "Insecam.com - the world biggest directory of online cameras. Watch live street, traffic, parking, office, road, beach, earth online webcams.\n.",
@@ -4923,7 +5511,7 @@
     "likes": 0
   },
   {
-    "id": 386,
+    "id": 428,
     "title": "Interact.sh | Web Client",
     "url": "https://app.interactsh.com/",
     "description": "Security testing and penetration testing toolkit",
@@ -4935,7 +5523,7 @@
     "likes": 0
   },
   {
-    "id": 387,
+    "id": 429,
     "title": "JS NICE: Statistical renaming, Type inference and Deobfuscation",
     "url": "http://www.jsnice.org/",
     "description": "JS NICE | Software Reliability Lab in ETH",
@@ -4947,7 +5535,7 @@
     "likes": 0
   },
   {
-    "id": 388,
+    "id": 430,
     "title": "jwt.io - JSON Web Tokens",
     "url": "https://jwt.io/",
     "description": "JSON Web Token (JWT) is a compact URL-safe means of representing claims to be transferred between two parties. The claims in a JWT are encoded as a JSON object that is digitally signed using JSON Web Signature (JWS).",
@@ -4959,7 +5547,7 @@
     "likes": 0
   },
   {
-    "id": 389,
+    "id": 431,
     "title": "Kali NetHunter",
     "url": "https://www.kali.org/kali-nethunter/",
     "description": "Penetration testing and security auditing Linux distribution with pre-installed tools",
@@ -4971,7 +5559,7 @@
     "likes": 0
   },
   {
-    "id": 390,
+    "id": 432,
     "title": "Kali Tools",
     "url": "https://www.kali.org/tools/",
     "description": "Penetration testing and security auditing Linux distribution with pre-installed tools",
@@ -4983,7 +5571,7 @@
     "likes": 0
   },
   {
-    "id": 391,
+    "id": 433,
     "title": "KE1.be / CC Checker 4",
     "url": "https://ke1.be/en/checker4/",
     "description": "Security testing and penetration testing toolkit",
@@ -4995,7 +5583,7 @@
     "likes": 0
   },
   {
-    "id": 392,
+    "id": 434,
     "title": "KMimeMagic",
     "url": "https://opensource.apple.com/source/file/file-23/file/magic/magic.mime",
     "description": "Security testing and penetration testing toolkit",
@@ -5007,7 +5595,7 @@
     "likes": 0
   },
   {
-    "id": 393,
+    "id": 435,
     "title": "List of file signatures - Wikipedia",
     "url": "https://en.wikipedia.org/wiki/List_of_file_signatures",
     "description": "Security testing and penetration testing toolkit",
@@ -5019,7 +5607,7 @@
     "likes": 0
   },
   {
-    "id": 394,
+    "id": 436,
     "title": "LOLBAS",
     "url": "https://lolbas-project.github.io/#",
     "description": "Security testing and penetration testing toolkit",
@@ -5031,7 +5619,7 @@
     "likes": 0
   },
   {
-    "id": 395,
+    "id": 437,
     "title": "Maltiverse",
     "url": "https://maltiverse.com/search",
     "description": "Security testing and penetration testing toolkit",
@@ -5043,7 +5631,7 @@
     "likes": 0
   },
   {
-    "id": 396,
+    "id": 438,
     "title": "mandiant/flare-vm: A collection of software installations scripts for Windows systems that allows you to easily setup and maintain a reverse engineering environment on a VM.",
     "url": "https://github.com/mandiant/flare-vm",
     "description": "Open source code repository and collaboration platform",
@@ -5055,7 +5643,7 @@
     "likes": 0
   },
   {
-    "id": 397,
+    "id": 439,
     "title": "Metasploit",
     "url": "https://metasploit.com",
     "description": "Penetration testing framework for discovering, exploiting, and validating vulnerabilities",
@@ -5069,7 +5657,7 @@
     "likes": 0
   },
   {
-    "id": 398,
+    "id": 440,
     "title": "Metasploit anonymous question",
     "url": "https://hackforums.net/showthread.php?tid=6128538",
     "description": "Penetration testing framework for finding and exploiting vulnerabilities",
@@ -5081,7 +5669,7 @@
     "likes": 0
   },
   {
-    "id": 399,
+    "id": 441,
     "title": "NerdyData.com - Search The Web's Source Code for Technologies - NerdyData",
     "url": "https://www.nerdydata.com/",
     "description": "Search Engine For Source Code. Find websites using technology, HTML, Javascript, CSS Tags.",
@@ -5093,7 +5681,7 @@
     "likes": 0
   },
   {
-    "id": 400,
+    "id": 442,
     "title": "Nessus Report Downloader script",
     "url": "https://raw.githubusercontent.com/eelsivart/nessus-report-downloader/master/nessus6-report-downloader.rb",
     "description": "Security testing and penetration testing toolkit",
@@ -5105,7 +5693,7 @@
     "likes": 0
   },
   {
-    "id": 401,
+    "id": 443,
     "title": "netograph.io ~ mapping the deep structure of the web.",
     "url": "https://netograph.io/",
     "description": "Netograph captures detailed, low-level snapshots of the web.",
@@ -5117,7 +5705,7 @@
     "likes": 0
   },
   {
-    "id": 402,
+    "id": 444,
     "title": "Nmap",
     "url": "https://nmap.org",
     "description": "Network scanning utility for security auditing and network discovery",
@@ -5131,7 +5719,7 @@
     "likes": 0
   },
   {
-    "id": 403,
+    "id": 445,
     "title": "NMAP - Default NSE Category",
     "url": "https://nmap.org/nsedoc/categories/default.html",
     "description": "Network scanning utility for security auditing and network discovery",
@@ -5143,7 +5731,7 @@
     "likes": 0
   },
   {
-    "id": 404,
+    "id": 446,
     "title": "pingb.in",
     "url": "http://pingb.in/",
     "description": "Security testing and penetration testing toolkit",
@@ -5155,7 +5743,7 @@
     "likes": 0
   },
   {
-    "id": 405,
+    "id": 447,
     "title": "Pipl - Identity Information for Investigation and Research",
     "url": "https://pipl.com/",
     "description": "Pipl is a provider of identity solutions. We aim to provide the best identity information to organizations in order to ensure that trustworthy people can be trusted.",
@@ -5167,7 +5755,7 @@
     "likes": 0
   },
   {
-    "id": 406,
+    "id": 448,
     "title": "Plugins (Nessus)",
     "url": "https://docs.tenable.com/nessus/Content/Plugins.htm",
     "description": "Security testing and penetration testing toolkit",
@@ -5179,7 +5767,7 @@
     "likes": 0
   },
   {
-    "id": 407,
+    "id": 449,
     "title": "Plugins | Tenable®",
     "url": "https://www.tenable.com/plugins",
     "description": "Tenable Research has published 288091 plugins, covering 110748 CVE IDs and 30933 Bugtraq IDs.",
@@ -5191,7 +5779,7 @@
     "likes": 0
   },
   {
-    "id": 408,
+    "id": 450,
     "title": "PyTorch - Documentation",
     "url": "https://pytorch.org/docs/stable/index.html",
     "description": "PyTorch is an optimized tensor library for deep learning using GPUs and CPUs.",
@@ -5203,7 +5791,7 @@
     "likes": 0
   },
   {
-    "id": 409,
+    "id": 451,
     "title": "Radio Frequency National Site Archive",
     "url": "https://www.rfnsa.com.au/2154006/detail",
     "description": "Security testing and penetration testing toolkit",
@@ -5215,7 +5803,7 @@
     "likes": 0
   },
   {
-    "id": 410,
+    "id": 452,
     "title": "Rapid7 Open Data",
     "url": "https://opendata.rapid7.com/",
     "description": "Offering researchers and partners access to data from Project Sonar, which conducts internet-wide surveys to gain insights into global exposure to common vulnerabilities.",
@@ -5227,7 +5815,7 @@
     "likes": 0
   },
   {
-    "id": 411,
+    "id": 453,
     "title": "Scamalytics",
     "url": "https://scamalytics.com/",
     "description": "Scamalytics IP address fraud risk lookup. Check IP addresses on our website or use our API. Check for proxies and fraud profile.",
@@ -5239,7 +5827,7 @@
     "likes": 0
   },
   {
-    "id": 412,
+    "id": 454,
     "title": "Scan and Policy Templates (Nessus)",
     "url": "https://docs.tenable.com/nessus/Content/ScanAndPolicyTemplates.htm",
     "description": "Security testing and penetration testing toolkit",
@@ -5251,7 +5839,7 @@
     "likes": 0
   },
   {
-    "id": 413,
+    "id": 455,
     "title": "Scanning a System — Greenbone Security Manager (GSM) 6 documentation",
     "url": "https://docs.greenbone.net/GSM-Manual/gos-6/en/scanning.html",
     "description": "Security testing and penetration testing toolkit",
@@ -5263,7 +5851,7 @@
     "likes": 0
   },
   {
-    "id": 414,
+    "id": 456,
     "title": "Secure-Cookie",
     "url": "https://secure-cookie.io/",
     "description": "Intentionally vulnerable web apps to learn and improve your web security skills.",
@@ -5275,7 +5863,7 @@
     "likes": 0
   },
   {
-    "id": 415,
+    "id": 457,
     "title": "SQL Injection Cheat Sheet | pentestmonkey",
     "url": "https://pentestmonkey.net/cheat-sheet/sql-injection/oracle-sql-injection-cheat-sheet",
     "description": "Security testing and penetration testing toolkit",
@@ -5287,7 +5875,7 @@
     "likes": 0
   },
   {
-    "id": 416,
+    "id": 458,
     "title": "Stegsolve - aldeid",
     "url": "https://www.aldeid.com/wiki/Stegsolve",
     "description": "Security testing and penetration testing toolkit",
@@ -5299,7 +5887,7 @@
     "likes": 0
   },
   {
-    "id": 417,
+    "id": 459,
     "title": "Telegram: Contact @hacker_resources",
     "url": "https://t.me/hacker_resources",
     "description": "Security testing and penetration testing toolkit",
@@ -5311,7 +5899,7 @@
     "likes": 0
   },
   {
-    "id": 418,
+    "id": 460,
     "title": "The Top 60 Rat Open Source Projects",
     "url": "https://awesomeopensource.com/projects/rat",
     "description": "Open source projects categorized as Rat",
@@ -5323,7 +5911,7 @@
     "likes": 0
   },
   {
-    "id": 419,
+    "id": 461,
     "title": "Tmux Cheat Sheet & Quick Reference",
     "url": "https://tmuxcheatsheet.com/",
     "description": "Master tmux with the comprehensive cheat sheet: session management, examples, installation guide and more for the ultimate terminal multiplexer.",
@@ -5335,7 +5923,7 @@
     "likes": 0
   },
   {
-    "id": 420,
+    "id": 462,
     "title": "Unswirl Image | CAS Cybersecurity",
     "url": "https://cas-cyber.gitbook.io/cas-cybersecurity/forensic-exercises/image-forensics/unswirl-image",
     "description": "Imagine you get an Image like this which contains a text. But the image is digitaly distored and you should find a way to made it readable.\nI’ve tried to solve a particular challenge of a CTF Game and the final flag was masked like this 😎",
@@ -5347,7 +5935,7 @@
     "likes": 0
   },
   {
-    "id": 421,
+    "id": 463,
     "title": "ViewDNS.info - Your one source for DNS related tools!",
     "url": "https://viewdns.info/",
     "description": "Find all sites hosted on a given server.",
@@ -5359,7 +5947,7 @@
     "likes": 0
   },
   {
-    "id": 422,
+    "id": 464,
     "title": "Vigilante.pw ‐ The Breached Database Directory",
     "url": "https://vigilante.pw/",
     "description": "Have you been compromised? DeHashed provides free deep-web scans and protection against credential leaks. A modern personal asset search engine\n      created for security analysts, journalists, security companies, and everyday people to help secure accounts and provide insight on compromised assets.\n      Free breach alerts & breach notifications.",
@@ -5371,7 +5959,7 @@
     "likes": 0
   },
   {
-    "id": 423,
+    "id": 465,
     "title": "villager · PyPI",
     "url": "https://pypi.org/project/villager/",
     "description": "This was an experimental technology project",
@@ -5383,7 +5971,7 @@
     "likes": 0
   },
   {
-    "id": 424,
+    "id": 466,
     "title": "Wappalyzer - Find out what websites are built with",
     "url": "https://www.wappalyzer.com/",
     "description": "Find out the technology stack of any website. Create lists of websites and contacts by the technologies they use.",
@@ -5395,7 +5983,7 @@
     "likes": 0
   },
   {
-    "id": 425,
+    "id": 467,
     "title": "WiGLE: Wireless Network Mapping",
     "url": "https://www.wigle.net/",
     "description": "Maps and database of 802.11 wireless networks, with statistics, submitted by wardrivers, netstumblers, and net huggers.",
@@ -5407,7 +5995,7 @@
     "likes": 0
   },
   {
-    "id": 426,
+    "id": 468,
     "title": "Wireshark",
     "url": "https://www.wireshark.org",
     "description": "Network protocol analyzer for troubleshooting, analysis, and security investigations",
@@ -5421,7 +6009,7 @@
     "likes": 0
   },
   {
-    "id": 427,
+    "id": 469,
     "title": "xResolver • Dashboard",
     "url": "https://xresolver.com/index",
     "description": "Welcome to xResolver - Your #1 Gamertag Resolver for Xbox & PlayStation along with many other tools.",
@@ -5433,7 +6021,7 @@
     "likes": 0
   },
   {
-    "id": 428,
+    "id": 470,
     "title": "XSS Hunter",
     "url": "https://xsshunter.com/",
     "description": "Security testing and penetration testing toolkit",
@@ -5445,7 +6033,7 @@
     "likes": 0
   },
   {
-    "id": 429,
+    "id": 471,
     "title": "Common Vulnerability Scoring System SIG",
     "url": "https://www.first.org/cvss/",
     "description": "Vulnerability database and security advisories",
@@ -5457,7 +6045,7 @@
     "likes": 0
   },
   {
-    "id": 430,
+    "id": 472,
     "title": "Common Vulnerability Scoring System Version 3.1 Calculator",
     "url": "https://www.first.org/cvss/calculator/3.1",
     "description": "Vulnerability database and security advisories",
@@ -5469,7 +6057,7 @@
     "likes": 0
   },
   {
-    "id": 431,
+    "id": 473,
     "title": "CWE - Common Weakness Enumeration",
     "url": "https://cwe.mitre.org/",
     "description": "Common Weakness Enumeration (CWE) is a list of software and hardware weaknesses.",
@@ -5481,7 +6069,7 @@
     "likes": 0
   },
   {
-    "id": 432,
+    "id": 474,
     "title": "Exploit Database - Exploits for Penetration Testers, Researchers, and Ethical Hackers",
     "url": "https://www.exploit-db.com/",
     "description": "The Exploit Database - Exploits, Shellcode, 0days, Remote Exploits, Local Exploits, Web Apps, Vulnerability Reports, Security Articles, Tutorials and more.",
@@ -5493,7 +6081,7 @@
     "likes": 0
   },
   {
-    "id": 433,
+    "id": 475,
     "title": "Exploit-DB",
     "url": "https://www.exploit-db.com/",
     "description": "The Exploit Database - Exploits, Shellcode, 0days, Remote Exploits, Local Exploits, Web Apps, Vulnerability Reports, Security Articles, Tutorials and more.",
@@ -5505,7 +6093,7 @@
     "likes": 0
   },
   {
-    "id": 434,
+    "id": 476,
     "title": "Exploiting the xmlrpc.php on all WordPress versions",
     "url": "https://nitesculucian.github.io/2019/07/01/exploiting-the-xmlrpc-php-on-all-wordpress-versions/",
     "description": "Vulnerability database and security advisories",
@@ -5517,7 +6105,7 @@
     "likes": 0
   },
   {
-    "id": 435,
+    "id": 477,
     "title": "Rapid7 - Vulnerability & Exploit Database",
     "url": "https://www.rapid7.com/db/",
     "description": "Rapid7's Exploit DB is a repository of vetted computer software exploits and exploitable vulnerabilities. Search over 140k vulnerabilities.",
@@ -5529,7 +6117,7 @@
     "likes": 0
   },
   {
-    "id": 436,
+    "id": 478,
     "title": "Vulnerability Database 🛡",
     "url": "https://vuldb.com/",
     "description": "Number one vulnerability management and threat intelligence platform documenting and explaining vulnerabilities since 1970.",
@@ -5541,7 +6129,7 @@
     "likes": 0
   },
   {
-    "id": 437,
+    "id": 479,
     "title": "Interactive PHP webshell - GitHub",
     "url": "https://gist.github.com/mrpapercut/9e4f511e74fdf3796d0abcc4de182b65",
     "description": "Open source code repository and collaboration platform",
@@ -5553,7 +6141,7 @@
     "likes": 0
   },
   {
-    "id": 438,
+    "id": 480,
     "title": "PentestMonkey - PHP Reverse Shell",
     "url": "https://github.com/pentestmonkey/php-reverse-shell/blob/master/php-reverse-shell.php",
     "description": "Open source code repository and collaboration platform",
@@ -5565,7 +6153,7 @@
     "likes": 0
   },
   {
-    "id": 439,
+    "id": 481,
     "title": "PentestMonkey - Reverse Shell Cheat Sheet",
     "url": "https://pentestmonkey.net/cheat-sheet/shells/reverse-shell-cheat-sheet",
     "description": "Web shell collection for penetration testing",
@@ -5577,7 +6165,7 @@
     "likes": 0
   },
   {
-    "id": 440,
+    "id": 482,
     "title": "Reverse Shell Cheat Sheet",
     "url": "https://highon.coffee/blog/reverse-shell-cheat-sheet/",
     "description": "Security research, tutorials, and technical articles",
@@ -5589,7 +6177,7 @@
     "likes": 0
   },
   {
-    "id": 441,
+    "id": 483,
     "title": "Reverse Shell Online Generator",
     "url": "https://www.revshells.com/",
     "description": "Online Reverse Shell generator with Local Storage functionality, URI & Base64 Encoding, MSFVenom Generator, and Raw Mode. Great for CTFs.",
@@ -5601,7 +6189,7 @@
     "likes": 0
   },
   {
-    "id": 442,
+    "id": 484,
     "title": "Simple-Backdoor-One-Liner.php · GitHub",
     "url": "https://gist.github.com/sente/4dbb2b7bdda2647ba80b",
     "description": "Open source code repository and collaboration platform",
@@ -5613,7 +6201,7 @@
     "likes": 0
   },
   {
-    "id": 443,
+    "id": 485,
     "title": "https://raw.githubusercontent.com/DragonJAR/Security-Wordlist/main/LFI-WordList-Linux",
     "url": "https://github.com/DragonJAR/Security-Wordlist/",
     "description": "A wordlist repository with human-curated and reviewed content. - DragonJAR/Security-Wordlist",
@@ -5625,7 +6213,7 @@
     "likes": 0
   },
   {
-    "id": 444,
+    "id": 486,
     "title": "https://raw.githubusercontent.com/DragonJAR/Security-Wordlist/main/LFI-WordList-Windows",
     "url": "https://github.com/DragonJAR/Security-Wordlist/",
     "description": "A wordlist repository with human-curated and reviewed content. - DragonJAR/Security-Wordlist",
@@ -5637,7 +6225,7 @@
     "likes": 0
   },
   {
-    "id": 445,
+    "id": 487,
     "title": "PayloadsAllTheThings/Reverse Shell Cheatsheet.md at master · swisskyrepo/PayloadsAllTheThings · GitHub",
     "url": "https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Methodology%20and%20Resources/Reverse%20Shell%20Cheatsheet.md",
     "description": "Open source code repository and collaboration platform",
@@ -5649,7 +6237,7 @@
     "likes": 0
   },
   {
-    "id": 446,
+    "id": 488,
     "title": "SecLists",
     "url": "https://github.com/danielmiessler/SecLists",
     "description": "Collection of multiple types of lists used during security assessments, including usernames, passwords, and fuzzing payloads",
@@ -5663,7 +6251,7 @@
     "likes": 0
   },
   {
-    "id": 447,
+    "id": 489,
     "title": "HackerSploit",
     "url": "https://www.youtube.com/@HackerSploit",
     "description": "In-depth tutorials on ethical hacking and pentesting",
@@ -5678,7 +6266,7 @@
     "likes": 0
   },
   {
-    "id": 448,
+    "id": 490,
     "title": "IppSec",
     "url": "https://www.youtube.com/@ippsec",
     "description": "Walkthroughs of Capture The Flag challenges and pentesting",
@@ -5693,7 +6281,7 @@
     "likes": 0
   },
   {
-    "id": 449,
+    "id": 491,
     "title": "IppSec - YouTube",
     "url": "https://www.youtube.com/channel/UCa6eh7gCkpPo5XXUDfygQQA",
     "description": "Video Search: https://ippsec.rocks",
@@ -5705,7 +6293,7 @@
     "likes": 0
   },
   {
-    "id": 450,
+    "id": 492,
     "title": "John Hammond",
     "url": "https://www.youtube.com/@_JohnHammond",
     "description": "Cybersecurity content including CTF solutions, malware analysis, and programming tutorials",
@@ -5720,7 +6308,7 @@
     "likes": 0
   },
   {
-    "id": 451,
+    "id": 493,
     "title": "LiveOverflow",
     "url": "https://www.youtube.com/@LiveOverflow",
     "description": "just a wannabe hacker... making videos about various IT security topics and participating in hacking competitions.\n\n-=[ ❤️ Support me ]=-\n\nPatreon per Video: https://www.patreon.com/join/liveoverflow\nYouTube Membership per Month: https://www.youtube.com/channel/UClcE-kVhqyiHCcjYwcpfj9w/join\n\n-=[ 📄 Imprint ]=-\n\nSecurity Flag GmbH\nMühlenstraße 8a\n14167 Berlin\nGermany",
@@ -5735,7 +6323,7 @@
     "likes": 0
   },
   {
-    "id": 452,
+    "id": 494,
     "title": "LiveOverflow - YouTube",
     "url": "https://www.youtube.com/channel/UClcE-kVhqyiHCcjYwcpfj9w",
     "description": "just a wannabe hacker... making videos about various IT security topics and participating in hacking competitions.\n\n-=[ ❤️ Support me ]=-\n\nPatreon per Video: https://www.patreon.com/join/liveoverflow\nYouTube Membership per Month: https://www.youtube.com/channel/UClcE-kVhqyiHCcjYwcpfj9w/join\n\n-=[ 📄 Imprint ]=-\n\nSecurity Flag GmbH\nMühlenstraße 8a\n14167 Berlin\nGermany",
@@ -5747,7 +6335,7 @@
     "likes": 0
   },
   {
-    "id": 453,
+    "id": 495,
     "title": "NetworkChuck",
     "url": "https://www.youtube.com/@NetworkChuck",
     "description": "IT and cybersecurity training videos covering networking, hacking, and certifications",
@@ -5762,7 +6350,7 @@
     "likes": 0
   },
   {
-    "id": 454,
+    "id": 496,
     "title": "S4vitar",
     "url": "https://www.youtube.com/@S4vitar",
     "description": "Cybersecurity and ethical hacking channel (Spanish)",
@@ -5777,7 +6365,7 @@
     "likes": 0
   },
   {
-    "id": 455,
+    "id": 497,
     "title": "STÖK - YouTube",
     "url": "https://www.youtube.com/channel/UCQN2DsjnYH60SFBIA6IkNwg",
     "description": "HACKERS GONNA HACK\nCREATORS GONNA CREATE\n\nSupport my work:\nJoin me on Patreon! https://www.patreon.com/stokfredrik \n\nstokfredrik.com\ntwitter.com/stokfredrik\ninstagram.com/stokfredrik",
@@ -5789,7 +6377,7 @@
     "likes": 0
   },
   {
-    "id": 456,
+    "id": 498,
     "title": "The Cyber Mentor",
     "url": "https://www.youtube.com/@TCMSecurityAcademy",
     "description": "Practical ethical hacking and penetration testing courses",
@@ -5804,7 +6392,7 @@
     "likes": 0
   },
   {
-    "id": 457,
+    "id": 499,
     "title": "VbScrub - YouTube",
     "url": "https://www.youtube.com/channel/UCpoyhjwNIWZmsiKNKpsMAQQ",
     "description": "IT security and software development tutorials, and the occasional Hack The Box machine",
@@ -5816,7 +6404,7 @@
     "likes": 0
   },
   {
-    "id": 458,
+    "id": 500,
     "title": "Youtube",
     "url": "https://youtube.com/@NetworkChuck",
     "description": "IT and cybersecurity training videos covering networking, hacking, and certifications",
@@ -5830,7 +6418,7 @@
     "likes": 0
   },
   {
-    "id": 459,
+    "id": 501,
     "title": "Youtube",
     "url": "https://youtube.com/@TCMSecurityAcademy",
     "description": "Practical ethical hacking and penetration testing courses",
@@ -5844,7 +6432,7 @@
     "likes": 0
   },
   {
-    "id": 460,
+    "id": 502,
     "title": "Youtube",
     "url": "https://youtube.com/@_JohnHammond",
     "description": "Cybersecurity content including CTF solutions, malware analysis, and programming tutorials",
