@@ -8,7 +8,7 @@ const resourcesFile = path.join(__dirname, '../data/resources.json');
 
 // Manually curated descriptions for key resources
 const manualDescriptions = {
-  'havocsec.me': 'Cybersecurity blog featuring penetration testing guides, vulnerability research, CTF writeups, and offensive security tutorials',
+  'havocsec.dev': 'Cybersecurity blog featuring penetration testing guides, vulnerability research, CTF writeups, and offensive security tutorials',
   'krebsonsecurity.com': 'In-depth security news and investigation, covering data breaches, cybercrime, and online fraud',
   'portswigger.net/research': 'Cutting-edge web security research from the creators of Burp Suite, featuring novel attack techniques',
   'hackingarticles.in': 'Comprehensive penetration testing tutorials, CTF walkthroughs, and practical hacking guides',

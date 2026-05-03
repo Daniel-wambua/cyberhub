@@ -4,7 +4,7 @@
 # The system will automatically fetch metadata and update resources.json
 
 Blogs:
-  - https://havocsec.me
+  - https://havocsec.dev
   - https://andwati.xyz
   - https://portswigger.net/research
   - https://krebsonsecurity.com
@@ -13,6 +13,14 @@ Blogs:
   - https://unit42.paloaltonetworks.com
   - https://thehackernews.com
   - https://threatpost.com
+  - https://www.darkreading.com
+  - https://securityintelligence.com
+  - https://www.f-secure.com/en/consulting/our-thinking
+  - https://blog.rapid7.com
+  - https://www.mandiant.com/resources/blog
+  - https://www.crowdstrike.com/blog
+  - https://research.checkpoint.com
+  - https://blog.checkpoint.com
 
 Pentesting:
   - https://github.com/owasp-amass/amass
@@ -21,6 +29,12 @@ Pentesting:
   - https://github.com/sherlock-project/sherlock
   - https://github.com/commixproject/commix
   - https://gobuster.io
+  - https://github.com/aquasecurity/trivy
+  - https://github.com/carlospolop/PEASS-ng
+  - https://github.com/dhondta/awesome-python-security
+  - https://github.com/projectdiscovery/httpx
+  - https://github.com/projectdiscovery/katana
+  - https://github.com/0xInfection/Awesome-Wafbypass
 
 OSINT:
   - https://osintframework.com
@@ -29,11 +43,51 @@ OSINT:
   - https://whatsmyname.app
   - https://github.com/smicallef/spiderfoot
   - https://maltego.com
+  - https://github.com/lanl/pyxDamerauLevenshtein
+  - https://github.com/davidcraftstudio/linkedinscraper
+  - https://github.com/twintproject/twint
+  - https://github.com/Th3Shadowbroker/Shodan-Plugin
+  - https://www.shodan.io
+  - https://hunter.io
+  - https://www.full-contact.com
+  - https://github.com/guelfoweb/knock
 
 CTFs:
   - https://hackthebox.com
   - https://tryhackme.com
   - https://picoctf.org
+  - https://ctftime.org
+  - https://ctf.offsec.com
+  - https://pwnable.kr
+  - https://www.youtube.com/@IppSec
+  - https://github.com/sigploit/sigploit
+  - https://github.com/ctfs/write-ups
+  - https://ctflearn.com
+  - https://exploit.education
+  - https://www.pwnme.me
+  - https://ringzer0ctf.com
+  - https://www.iodsecurity.io
+  - https://ctfs.github.io
+  - https://github.com/F0rb1dd3n/Centos-7-Hardening
+  - https://www.rootme.org
+  - https://www.hacker101.com
+
+"CTF Writeups & Learning":
+  - https://github.com/ctfs/write-ups
+  - https://ctf101.org
+  - https://github.com/DownUnderCTF/Challenges_2021_Public
+  - https://github.com/skysider/Star-Ctf
+  - https://github.com/balsn/ctf_writeup
+  - https://github.com/BlueCat7/CTF_writeups
+  - https://github.com/b01lers/b01lers-CTF-Writeups
+  - https://github.com/xss/ctf
+  - https://github.com/VulnHub/ctf-writeups
+  - https://github.com/Ectario/CTF-Writeups
+  - https://github.com/W1zzardH4ck/CTF-Writeups
+  - https://github.com/leorutkis/ctf-writeups
+  - https://github.com/Cosecant/CTFWriteups
+  - https://github.com/Cr4sh/CTF-Writeups
+  - https://ctfduringctf.github.io
 
 Tools:
   - https://github.com/projectdiscovery/subfinder
@@ -43,15 +97,29 @@ Tools:
   - https://github.com/OWASP/wstg
   - https://metasploit.com
   - https://burpsuite.net
+  - https://github.com/zaproxy/zaproxy
+  - https://github.com/wpscanteam/wpscan
+  - https://github.com/X1r0z/ActiveRecon
+  - https://github.com/projectdiscovery/naabu
+  - https://github.com/projectdiscovery/dnsx
+  - https://github.com/TheHackerDev/race-the-web
+  - https://hashpump.github.io
 
 Labs:
   - https://portswigger.net/web-security
   - https://pentesterlab.com
+  - https://www.vulnhub.com
+  - https://owasp.org/www-project-webgoat
+  - https://owasp.org/www-project-juice-shop
 
 "Malware Analysis":
   - https://any.run
   - https://hybrid-analysis.com
   - https://virustotal.com
+  - https://www.stratosphereips.org
+  - https://triage.c3x.de
+  - https://app.intezer.com
+  - https://www.meta-defender.com
 
 Learning:
   - https://overthewire.org
@@ -60,6 +128,10 @@ Learning:
   - https://pwn.college
   - https://www.cybrary.it
   - https://www.offensive-security.com/courses-and-certifications
+  - https://www.sans.org/cyber-aces
+  - https://www.securecodewarrior.com
+  - https://www.educative.io/courses/secure-coding
+  - https://owasp.org/www-project-secure-coding-practices-quick-reference-guide
 
 "Bug Bounty":
   - https://hackerone.com
@@ -70,14 +142,28 @@ YouTube:
   - https://youtube.com/@NetworkChuck
   - https://youtube.com/@TCMSecurityAcademy
   - https://youtube.com/@_JohnHammond
+  - https://youtube.com/@IppSec
+  - https://youtube.com/@ViperSec
+  - https://youtube.com/@LiveOverflow
+  - https://youtube.com/@stacksmashing
+  - https://youtube.com/@GeraldAuger
+  - https://youtube.com/@Nahamsec
+  - https://youtube.com/@ZeroDayInitiative
 
 Hardware:
   - https://flipperzero.one
   - https://shop.hak5.org/products/usb-rubber-ducky
+  - https://shop.hak5.org/products/usb-armory
+  - https://www.yubico.com
+  - https://www.sigrok.org
+  - https://github.com/evilsocket/bettercap
 
 Cryptography:
   - https://gchq.github.io/CyberChef
   - https://crackstation.net
+  - https://github.com/RustCrypto
+  - https://tls.ulfheim.net
+  - https://www.crypto101.io
 
 "Operating Systems":
   - https://kali.org
@@ -90,6 +176,7 @@ Cryptography:
   - https://roadmap.sh/cybersecurity
   - https://roadmap.sh/frontend
   - https://roadmap.sh
+
 "Networking":
   - https://packetlife.net
   - https://www.practicalnetworking.net
@@ -102,34 +189,163 @@ Cryptography:
   - https://www.cloudflare.com/learning/security/what-is-web-security
   - https://www.cloudflare.com/learning/security/threats/what-is-a-web-application-firewall-waf
   - https://www.cloudflare.com/learning/security/ddos/glossary/common-ddos-attack-vectors
-  - https://www.imperva.com/learn/ddos/ddos-attack-vectors
-  - https://www.imperva.com/learn/ddos/ddos-protection-methods
-  - https://www.imperva.com/learn/ddos/types-of-ddos-attacks
-  - https://www.imperva.com/learn/ddos/ddos-attack-tools
-  - https://www.imperva.com/learn/ddos/ddos-mitigation-techniques
-  - https://www.imperva.com/learn/ddos/ddos-prevention-best-practices
   - https://www.imperva.com/learn/ddos
-  - https://www.learnkogit.com
   - https://www.geeksforgeeks.org/networking
   - https://www.tutorialspoint.com/computer_networking/index.htm
-  - https://www.juniper.net/documentation/en_US/release-independent/junos/topics/concept/networking-overview.html
   - https://www.cisco.com/c/en/us/products/security/what-is-network-security.html
-  - https://www.cisco.com/c/en/us/solutions/small-business/resource-center/networking/networking-basics.html
-  - https://www.cisco.com/c/en/us/solutions/enterprise-networks/what-is-enterprise-networking.html
-  - https://www.redhat.com/en/topics/networking/what-is-networkinging
-  - https://www.ibm.com/docs/en/zos/2.3.0?topic=networking-overview
-  - https://www.ibm.com/docs/en/ssw_aix_71?topic=networking-overview
-  - https://www.ibm.com/docs/en/spectrum-conductor/2.4.0?topic=networking-overview
-  - https://www.ibm.com/docs/en/ibm-mq/9.2?topic=networking-overview
-  - https://www.ibm.com/docs/en/ibm-cloud-private/3.2.0?topic=networking-overview
-  - https://www.ibm.com/docs/en/ibm-integration-bus/10.0?topic=networking-overview
-  - https://www.ibm.com/docs/en/ibm-security-verify-access/10.0?topic=networking-overview
-  - https://www.ibm.com/docs/en/ibm-api-connect/2018.4?topic=networking-overview
-  - https://www.ibm.com/docs/en/ibm-app-connect/10.0?topic=networking-overview
-  - https://www.ibm.com/docs/en/ibm-aspera-high-speed-transfer-server/3.9?topic=networking-overview
-  - https://www.ibm.com/docs/en/ibm-cloud-identity-service/3.16?topic=networking-overview
-  - https://www.ibm.com/docs/en/ibm-cloud-private/3.1?topic=networking-overview
-  - https://www.ibm.com/docs/en/ibm-mq/9.1?topic=networking-overview
-  - https://www.ibm.com/docs/en/ibm-integration-bus/9.0?topic=networking-overview
-  - https://www.ibm.com/docs/en/ibm-security-verify-access/9.0?topic=networking-overview
-  - https://www.ibm.com/docs/en/ibm-api-connect/2018.3?topic=networking-overview
+
+"Vulnerability Databases":
+  - https://nvd.nist.gov
+  - https://cve.mitre.org
+  - https://www.cvedetails.com
+  - https://vulners.com
+  - https://www.exploit-db.com
+  - https://packetstormsecurity.com
+  - https://github.com/projectdiscovery/nuclei-templates
+
+"Security Frameworks":
+  - https://nist.gov/cybersecurity
+  - https://owasp.org
+  - https://www.cisecurity.org
+  - https://www.isecom.org
+  - https://www.iso.org/isoiec-27001-information-security-management.html
+  - https://www.nist.gov/publications/nist-cybersecurity-framework
+  - https://attack.mitre.org
+
+"Red Team":
+  - https://github.com/mgeeky/Stracciatella
+  - https://github.com/BC-SECURITY/Empire
+  - https://github.com/fortra/impacket
+  - https://github.com/BloodHoundAD/BloodHound
+  - https://github.com/SharpCollection/SharpCollection
+  - https://github.com/SpecterOps/Ghostpack-CompiledBinaries
+  - https://github.com/Flangvik/SharpCollection
+  - https://github.com/OutDefenseAlliance/ODAlliance-Toolbox
+  - https://github.com/PowerShellEmpire/Empire
+
+"Blue Team":
+  - https://github.com/aquasecurity/trivy
+  - https://github.com/defensivedepth/wazuh
+  - https://wazuh.com
+  - https://www.ossec.net
+  - https://github.com/elastic/detection-rules
+  - https://github.com/SigmaHQ/sigma
+  - https://github.com/Neo23x0/sigma-rules
+
+"Threat Intelligence":
+  - https://threatstream.com
+  - https://www.anomali.com
+  - https://exchange.xforce.ibmcloud.com
+  - https://otx.alienvault.com
+  - https://www.abuse.ch
+  - https://www.virustotal.com/gui/home/upload
+  - https://misp-project.org
+
+"Cloud Security":
+  - https://aws.amazon.com/security
+  - https://azure.microsoft.com/en-us/products/security-center
+  - https://www.cisecurity.org/benchmark/amazon-web-services
+  - https://www.cisecurity.org/benchmark/google-cloud-platform
+  - https://github.com/aquasecurity/trivy
+  - https://github.com/projectdiscovery/cloud-enum
+
+"Container Security":
+  - https://www.docker.com/products/docker-security
+  - https://kubernetes.io/docs/concepts/security
+  - https://github.com/aquasecurity/trivy
+  - https://github.com/aquasecurity/kube-bench
+  - https://github.com/aquasecurity/kube-hunter
+
+"Incident Response":
+  - https://www.incidentresponse.org
+  - https://github.com/morrissimo/incident-response
+  - https://github.com/Cyber-Mind-Research/IR-Toolkit
+  - https://github.com/tsale/IR-toolkit
+  - https://nvlpubs.nist.gov/nistpubs/specialpublications/nist.sp.800-61r2.pdf
+
+"API Security":
+  - https://owasp.org/www-project-api-security
+  - https://github.com/APIs-guru/openapi-security-audit
+  - https://github.com/kartikey541/GraphQL-API-Security
+
+"Reverse Engineering":
+  - https://www.ghidra-sre.org
+  - https://github.com/NationalSecurityAgency/ghidra
+  - https://www.radare.org
+  - https://www.hex-rays.com/products/ida
+  - https://capstone-engine.org
+  - https://www.binwalk.org
+
+"Exploit Development":
+  - https://www.exploit-db.com
+  - https://github.com/projectdiscovery/nuclei-templates
+  - https://github.com/swisskyrepo/PayloadsAllTheThings
+  - https://github.com/danielmiessler/PayloadAllTheThings
+  - https://gist.github.com/search?l=shellscript&q=exploit
+  - https://gtfobins.github.io
+
+"Wireless Security":
+  - https://www.aircrack-ng.org
+  - https://github.com/derv82/wifite2
+  - https://github.com/justmissile/wifi-cracking
+  - https://www.kismetwireless.net
+
+"Password Security":
+  - https://crackstation.net
+  - https://www.owasp.org/index.php/Password_Storage_Cheat_Sheet
+  - https://github.com/hashicorp/go-password-validator
+  - https://github.com/lanl/pyxDamerauLevenshtein
+
+"Web Security":
+  - https://portswigger.net/web-security
+  - https://owasp.org/www-project-top-ten
+  - https://www.owasp.org/index.php/OWASP_Top_10_Proactive_Controls
+  - https://github.com/swisskyrepo/PayloadsAllTheThings
+
+"DevSecOps":
+  - https://www.devsecops.org
+  - https://github.com/aquasecurity/trivy
+  - https://github.com/bridgecrewio/checkov
+  - https://github.com/aquasecurity/tfsec
+  - https://github.com/aquasecurity/kube-bench
+
+"Social Engineering":
+  - https://www.social-engineer.org
+  - https://www.social-engineer.org/resources
+  - https://github.com/kgretzky/evilginx2
+  - https://github.com/UndeadSec/SocialFish
+
+"Compliance":
+  - https://gdpr-info.eu
+  - https://www.pcisecuritystandards.org
+  - https://hipaasecurity.com
+  - https://www.nist.gov/cyberframework
+
+"Cybersecurity Books & PDFs":
+  - https://github.com/6d7a/awesome-cybersecurity-blueteam-red
+  - https://github.com/0x4D31/awesome-security-talks
+  - https://github.com/enaqx/awesome-pentest
+  - https://github.com/sbilly/awesome-security
+  - https://github.com/Hack-with-Github/Awesome-Hacking
+  - https://libgen.is
+  - https://b-ok.cc
+  - https://z-lib.org
+  - https://github.com/Mohalim97/Cybersecurity_Books
+  - https://github.com/rootkiter/Cybersecurity-And-Hacking-Books
+  - https://github.com/AlisamirMC/Cybersecurity-and-Ethical-Hacking-Books-Free-Download
+  - https://github.com/maldevel/awesome-bugbounty-tools
+  - https://github.com/secwiki/wiki
+  - https://archive.org/details/books
+  - https://github.com/lanl/pyxDamerauLevenshtein
+
+"CTF Tools & Utilities":
+  - https://github.com/Ganapati/RsaCtfTool
+  - https://github.com/tintinweb/smart-contract-ctf
+  - https://github.com/DownUnderCTF/Challenges_2024_Public
+  - https://github.com/CyDefUnicorn/CTF-Defense-Toolkit
+  - https://github.com/JohnHammond/ctf-katana
+  - https://github.com/staaldraad/2019-BSidesSF-CTF
+  - https://github.com/DiceGuesser/CTF-Guide
+  - https://github.com/mzfr/ctf-solutions
+  - https://github.com/sahuang/awesome-ctf
+  - https://github.com/tehw0lf/ctf-toolkit
