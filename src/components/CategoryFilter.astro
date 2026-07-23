@@ -6,30 +6,23 @@ interface Props {
 const { categories } = Astro.props;
 ---
 
-<div class="w-full overflow-x-auto">
-  <div class="flex items-center gap-3 min-w-max pb-4">
-    <button 
-      data-category="all"
-      class="category-btn btn-secondary active whitespace-nowrap"
-    >
+<div class="w-full overflow-x-auto scrollbar-hide">
+  <div class="flex items-center gap-2 min-w-max pb-1">
+    <button data-category="all" class="category-btn active">
       All
     </button>
-    
-    <button 
-      id="favorites-filter"
-      class="category-btn btn-secondary whitespace-nowrap flex items-center gap-2"
-    >
-      <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+
+    <button id="favorites-filter" class="category-btn flex items-center gap-1.5">
+      <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24">
         <path d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" />
       </svg>
       Favorites
     </button>
-    
+
+    <span class="w-px h-5 bg-dark-border mx-1"></span>
+
     {categories.map(category => (
-      <button 
-        data-category={category}
-        class="category-btn btn-secondary whitespace-nowrap"
-      >
+      <button data-category={category} class="category-btn">
         {category}
       </button>
     ))}
@@ -37,36 +30,40 @@ const { categories } = Astro.props;
 </div>
 
 <style>
-  .category-btn.active {
-    @apply bg-cyber-blue text-dark-bg;
+  .scrollbar-hide::-webkit-scrollbar { display: none; }
+  .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+
+  .category-btn {
+    @apply whitespace-nowrap px-3.5 py-1.5 rounded-lg text-sm font-medium bg-dark-raised border border-dark-border text-text-secondary transition-all duration-150;
   }
+  .category-btn:hover {
+    @apply text-text-primary border-dark-hover;
+  }
+  .category-btn.active {
+    @apply text-dark-bg border-transparent font-semibold;
+    background: linear-gradient(135deg, #00d9ff 0%, #06b6d4 100%);
+  }
+
+  :global(html.light) .category-btn { @apply bg-white border-gray-200 text-gray-600; }
+  :global(html.light) .category-btn:hover { @apply text-gray-900 border-gray-300; }
 </style>
 
 <script>
   const categoryButtons = document.querySelectorAll('.category-btn');
   const favoritesBtn = document.getElementById('favorites-filter');
-  
+
   categoryButtons.forEach(button => {
     button.addEventListener('click', () => {
-      // Remove active class from all buttons
       categoryButtons.forEach(btn => btn.classList.remove('active'));
-      
-      // Add active class to clicked button
       button.classList.add('active');
-      
-      // Dispatch custom event for category change
       const category = (button as HTMLElement).dataset.category;
-      const event = new CustomEvent('categoryChange', { detail: category });
-      window.dispatchEvent(event);
+      window.dispatchEvent(new CustomEvent('categoryChange', { detail: category }));
     });
   });
-  
-  // Favorites filter
+
   favoritesBtn?.addEventListener('click', () => {
     categoryButtons.forEach(btn => btn.classList.remove('active'));
     favoritesBtn.classList.add('active');
-    
-    const event = new CustomEvent('categoryChange', { detail: 'favorites' });
-    window.dispatchEvent(event);
+    window.dispatchEvent(new CustomEvent('categoryChange', { detail: 'favorites' }));
   });
 </script>

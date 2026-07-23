@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://cyberhub.vercel.app/sitemap.xml
+Sitemap: https://cyberhub.havocsec.dev/sitemap.xml

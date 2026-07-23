@@ -8,183 +8,142 @@ interface Props {
   favicon?: string;
   tags?: string[];
   lastUpdated?: string;
+  verified?: boolean;
+  featured?: boolean;
 }
 
-const { id, title, url, description, category, favicon, tags = [], lastUpdated } = Astro.props;
+const { id, title, url, description, category, favicon, tags = [], verified, featured } = Astro.props;
 
 const categoryColors: Record<string, string> = {
-  'CTFs': 'bg-cyber-blue/20 text-cyber-blue',
-  'Labs': 'bg-cyber-green/20 text-cyber-green',
-  'Learning': 'bg-purple-500/20 text-purple-400',
-  'Tools': 'bg-yellow-500/20 text-yellow-400',
-  'Blogs': 'bg-pink-500/20 text-pink-400',
-  'OSINT': 'bg-orange-500/20 text-orange-400',
-  'AI Tools': 'bg-cyber-purple/20 text-cyber-purple',
-  'Platforms': 'bg-blue-500/20 text-blue-400',
-  'Pentesting': 'bg-red-500/20 text-red-400',
-  'Malware Analysis': 'bg-purple-600/20 text-purple-500',
-  'Bug Bounty': 'bg-green-500/20 text-green-400',
-  'YouTube': 'bg-red-600/20 text-red-500',
+  'CTFs':             'bg-cyber-blue/10 text-cyber-blue border border-cyber-blue/20',
+  'Labs':             'bg-emerald-500/10 text-emerald-400 border border-emerald-500/20',
+  'Learning':         'bg-violet-500/10 text-violet-400 border border-violet-500/20',
+  'Tools':            'bg-amber-500/10 text-amber-400 border border-amber-500/20',
+  'Blogs':            'bg-pink-500/10 text-pink-400 border border-pink-500/20',
+  'OSINT':            'bg-orange-500/10 text-orange-400 border border-orange-500/20',
+  'AI Tools':         'bg-cyber-purple/10 text-violet-400 border border-cyber-purple/20',
+  'Platforms':        'bg-blue-500/10 text-blue-400 border border-blue-500/20',
+  'Pentesting':       'bg-red-500/10 text-red-400 border border-red-500/20',
+  'Malware Analysis': 'bg-fuchsia-500/10 text-fuchsia-400 border border-fuchsia-500/20',
+  'Bug Bounty':       'bg-green-500/10 text-green-400 border border-green-500/20',
+  'YouTube':          'bg-red-600/10 text-red-500 border border-red-600/20',
 };
+const categoryColor = categoryColors[category] || 'bg-gray-500/10 text-gray-400 border border-gray-500/20';
 
-const categoryColor = categoryColors[category] || 'bg-gray-500/20 text-gray-400';
-
-// Extract domain for cleaner display
 function getDomain(urlString: string) {
-  try {
-    const url = new URL(urlString);
-    return url.hostname.replace('www.', '');
-  } catch {
-    return urlString;
-  }
+  try { return new URL(urlString).hostname.replace('www.', ''); }
+  catch { return urlString; }
 }
-
 const domain = getDomain(url);
+const initial = title.trim().charAt(0).toUpperCase();
 ---
 
-<div class="resource-card card group animate-slide-up relative" data-id={id}>
-  <!-- Header with favicon and title -->
-  <div class="flex items-start gap-3 mb-3">
-    {favicon && (
-      <img 
-        src={favicon} 
-        alt={`${title} favicon`} 
-        class="w-10 h-10 rounded flex-shrink-0 object-cover favicon-img"
-        loading="lazy"
-        onerror="this.parentElement.removeChild(this)"
-      />
-    )}
-    
+<article class="resource-card card group relative flex flex-col animate-slide-up" data-id={id}>
+  {featured && (
+    <span class="absolute -top-px -right-px chip bg-cyber-blue/15 text-cyber-blue border border-cyber-blue/30 rounded-tr-xl rounded-bl-lg rounded-tl-none rounded-br-none">
+      <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.958a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.368 2.446a1 1 0 00-.363 1.118l1.287 3.957c.3.922-.755 1.688-1.54 1.118l-3.367-2.446a1 1 0 00-1.175 0l-3.368 2.446c-.784.57-1.838-.196-1.539-1.118l1.287-3.957a1 1 0 00-.363-1.118L2.98 9.385c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.287-3.958z"/></svg>
+      Featured
+    </span>
+  )}
+
+  <!-- Header -->
+  <div class="flex items-start gap-3">
+    <div class="favicon-wrap w-11 h-11 rounded-lg flex-shrink-0 flex items-center justify-center bg-dark-raised border border-dark-border overflow-hidden">
+      {favicon ? (
+        <img
+          src={favicon}
+          alt=""
+          class="w-full h-full object-cover favicon-img"
+          loading="lazy"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+        />
+      ) : null}
+      <span class="favicon-fallback w-full h-full items-center justify-center text-lg font-bold gradient-text" style={favicon ? 'display:none' : 'display:flex'}>{initial}</span>
+    </div>
+
     <div class="flex-1 min-w-0">
-      <h3 class="text-lg font-semibold text-white mb-1 line-clamp-2 group-hover:text-cyber-blue transition-colors">
-        {title}
+      <h3 class="text-base font-semibold text-text-primary leading-snug line-clamp-2 group-hover:text-cyber-blue transition-colors">
+        <a href={url} target="_blank" rel="noopener noreferrer" class="stretched-link">{title}</a>
       </h3>
-      <div class="flex items-center gap-2">
-        <span class={`inline-block px-2 py-0.5 text-xs rounded-full font-medium ${categoryColor}`}>
-          {category}
-        </span>
-        <span class="text-xs text-gray-500">{domain}</span>
-        <button 
-          class="favorite-btn ml-auto p-1 hover:scale-110 transition-transform"
-          data-resource-id={id}
-          aria-label="Bookmark this resource"
-        >
-          <svg xmlns="http://www.w3.org/2000/svg" class="star-icon w-4 h-4 text-gray-500 hover:text-yellow-400 transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" />
-          </svg>
-        </button>
-      </div>
+      <p class="text-xs text-text-muted font-mono mt-1 truncate">{domain}</p>
     </div>
+
+    <button
+      class="favorite-btn relative z-10 p-1.5 -m-1 rounded-lg hover:bg-dark-hover transition-colors flex-shrink-0"
+      data-resource-id={id}
+      aria-label="Bookmark this resource"
+    >
+      <svg class="star-icon w-4 h-4 text-text-muted transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" />
+      </svg>
+    </button>
   </div>
-  
-  <!-- Collapsible content -->
-  <div class="collapsible-content">
-    <p class="text-gray-400 text-sm mb-4">
-      {description || 'No description available'}
-    </p>
-    
-    {tags && tags.length > 0 && (
-      <div class="flex flex-wrap gap-2 mb-4">
-        {tags.map(tag => (
-          <span class="px-2 py-1 text-xs bg-dark-hover text-gray-300 rounded">
-            {tag}
-          </span>
-        ))}
-      </div>
+
+  <!-- Description -->
+  <p class="text-sm text-text-secondary leading-relaxed mt-3 line-clamp-3 flex-1">
+    {description || 'No description available.'}
+  </p>
+
+  <!-- Footer -->
+  <div class="flex items-center gap-2 mt-4 pt-3 border-t border-dark-border">
+    <span class={`chip ${categoryColor}`}>{category}</span>
+    {verified && (
+      <span class="chip bg-emerald-500/10 text-emerald-400 border border-emerald-500/20" title="Verified resource">
+        <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812z" clip-rule="evenodd" /></svg>
+        Verified
+      </span>
     )}
-    
-    <div class="flex items-center justify-between mt-auto pt-4 border-t border-dark-border">
-      <a 
-        href={url}
-        target="_blank"
-        rel="noopener noreferrer"
-        class="btn-primary text-sm flex items-center gap-2"
-      >
-        Visit Site
-        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-        </svg>
-      </a>
-      
-      {lastUpdated && (
-        <span class="text-xs text-gray-500">
-          {new Date(lastUpdated).toLocaleDateString()}
-        </span>
-      )}
-    </div>
+    <svg class="w-4 h-4 ml-auto text-text-muted group-hover:text-cyber-blue group-hover:translate-x-0.5 transition-all" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+    </svg>
   </div>
-</div>
+</article>
 
 <style>
-  .resource-card {
-    position: relative;
-    overflow: hidden;
-  }
-  
-  .collapsible-content {
-    max-height: 0;
-    overflow: hidden;
-    opacity: 0;
-    transition: max-height 0.4s ease-out, opacity 0.3s ease-out;
+  .resource-card { min-height: 190px; }
+
+  /* Make the whole card clickable via the title link */
+  .stretched-link::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 1;
   }
 
-  .resource-card:hover .collapsible-content {
-    max-height: 500px;
-    opacity: 1;
-    transition: max-height 0.4s ease-in, opacity 0.3s ease-in;
-  }
-
-  .favicon-img {
-    filter: none !important;
-    opacity: 1 !important;
-  }
-  
   .favorite-btn.favorited .star-icon {
-    fill: #facc15;
-    stroke: #facc15;
+    fill: #f59e0b;
+    stroke: #f59e0b;
   }
+  .favorite-btn:hover .star-icon { color: #f59e0b; }
 </style>
 
 <script>
-  // Favorites functionality
   function initFavorites() {
     const favoriteButtons = document.querySelectorAll('.favorite-btn');
     const favorites: Record<string, boolean> = JSON.parse(localStorage.getItem('favorites') || '{}');
 
     favoriteButtons.forEach(btn => {
       const resourceId = btn.getAttribute('data-resource-id');
-      if (resourceId && favorites[resourceId]) {
-        btn.classList.add('favorited');
-      }
+      if (resourceId && favorites[resourceId]) btn.classList.add('favorited');
 
       btn.addEventListener('click', (e) => {
+        e.preventDefault();
         e.stopPropagation();
         const id = btn.getAttribute('data-resource-id');
-        
-        if (id) {
-          if (favorites[id]) {
-            delete favorites[id];
-            btn.classList.remove('favorited');
-          } else {
-            favorites[id] = true;
-            btn.classList.add('favorited');
-          }
-          localStorage.setItem('favorites', JSON.stringify(favorites));
-          
-          // Dispatch event for filter to update
-          document.dispatchEvent(new CustomEvent('favoritesChanged'));
+        if (!id) return;
+        if (favorites[id]) {
+          delete favorites[id];
+          btn.classList.remove('favorited');
+        } else {
+          favorites[id] = true;
+          btn.classList.add('favorited');
         }
+        localStorage.setItem('favorites', JSON.stringify(favorites));
+        document.dispatchEvent(new CustomEvent('favoritesChanged'));
       });
     });
   }
-  
-  // Initialize on page load
-  document.addEventListener('DOMContentLoaded', () => {
-    initFavorites();
-  });
 
-  // Re-initialize after search/filter updates
-  document.addEventListener('searchComplete', () => {
-    initFavorites();
-  });
+  document.addEventListener('DOMContentLoaded', initFavorites);
+  document.addEventListener('searchComplete', initFavorites);
 </script>

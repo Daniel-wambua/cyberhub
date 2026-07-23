@@ -1,6 +1,7 @@
 ---
 import '../../styles/global.css';
 import resources from '../../data/resources.json';
+import ThemeToggle from '../../components/ThemeToggle.astro';
 
 export async function getStaticPaths() {
   return resources.map((resource) => ({
@@ -11,35 +12,54 @@ export async function getStaticPaths() {
 
 const { resource } = Astro.props;
 const { id, title, url, description, category, tags, favicon, verified, lastUpdated } = resource;
+
+function getDomain(urlString: string) {
+  try { return new URL(urlString).hostname.replace('www.', ''); }
+  catch { return urlString; }
+}
+const domain = getDomain(url);
 ---
 
 <!DOCTYPE html>
 <html lang="en" class="dark">
 <head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FDKYW3KLD4"></script>
+  <script is:inline>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-FDKYW3KLD4');
+  </script>
+
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  
-  <!-- Primary Meta Tags -->
-  <title>{title} - CyberHub Resource</title>
+
+  <title>{title} — CyberHub</title>
   <meta name="title" content={`${title} - CyberHub Resource`} />
   <meta name="description" content={description || `${title} - Curated cybersecurity resource from CyberHub`} />
-  
-  <!-- Open Graph / Facebook -->
+
   <meta property="og:type" content="website" />
-  <meta property="og:url" content={`https://cyberhub.vercel.app/resource/${id}`} />
+  <meta property="og:url" content={`https://cyberhub.havocsec.dev/resource/${id}`} />
   <meta property="og:title" content={`${title} - CyberHub`} />
   <meta property="og:description" content={description || `${title} - Curated cybersecurity resource`} />
   {favicon && <meta property="og:image" content={favicon} />}
-  
-  <!-- Twitter -->
+
   <meta property="twitter:card" content="summary" />
-  <meta property="twitter:url" content={`https://cyberhub.vercel.app/resource/${id}`} />
+  <meta property="twitter:url" content={`https://cyberhub.havocsec.dev/resource/${id}`} />
   <meta property="twitter:title" content={`${title} - CyberHub`} />
   <meta property="twitter:description" content={description || `${title} - Curated cybersecurity resource`} />
-  
+
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  
-  <!-- JSON-LD Structured Data -->
+
+  <script is:inline>
+    (function () {
+      const t = localStorage.getItem('theme') || 'dark';
+      document.documentElement.classList.remove('dark', 'light');
+      document.documentElement.classList.add(t);
+    })();
+  </script>
+
   <script type="application/ld+json" set:html={JSON.stringify({
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
@@ -48,92 +68,97 @@ const { id, title, url, description, category, tags, favicon, verified, lastUpda
     "url": url,
     "category": category,
     "applicationCategory": "SecurityApplication",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "USD"
-    }
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
   })} />
-  
 </head>
-<body class="bg-dark-bg text-gray-100 min-h-screen">
-  <div class="container mx-auto px-4 py-12 max-w-4xl">
-    <!-- Back Button -->
-    <a href="/" class="inline-flex items-center gap-2 text-cyber-blue hover:text-cyber-green transition-colors mb-8">
-      <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+<body class="min-h-screen">
+  <!-- Header -->
+  <header class="surface sticky top-0 z-40 border-b">
+    <div class="container mx-auto px-4">
+      <div class="flex items-center justify-between h-16">
+        <a href="/" class="flex items-center gap-2.5 group">
+          <svg class="w-7 h-7 text-cyber-blue" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zM12 11.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/>
+          </svg>
+          <span class="text-lg font-extrabold tracking-tight">Cyber<span class="gradient-text">Hub</span></span>
+        </a>
+        <ThemeToggle />
+      </div>
+    </div>
+  </header>
+
+  <main class="container mx-auto px-4 py-10 max-w-3xl">
+    <!-- Back link -->
+    <a href="/" class="inline-flex items-center gap-2 text-sm text-text-secondary hover:text-cyber-blue transition-colors mb-8 group">
+      <svg class="w-4 h-4 group-hover:-translate-x-0.5 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
       </svg>
-      Back to CyberHub
+      Back to all resources
     </a>
-    
-    <!-- Resource Card -->
-    <div class="bg-dark-card border border-dark-border rounded-lg p-8">
-      <div class="flex items-start gap-4 mb-6">
-        {favicon && (
-          <img 
-            src={favicon} 
-            alt={`${title} favicon`}
-            class="w-16 h-16 rounded"
-          />
-        )}
-        <div class="flex-1">
-          <h1 class="text-3xl font-bold text-white mb-2">{title}</h1>
+
+    <!-- Resource Detail Card -->
+    <article class="card p-8">
+      <div class="flex items-start gap-5 mb-6">
+        <div class="w-16 h-16 rounded-xl flex-shrink-0 flex items-center justify-center bg-dark-raised border border-dark-border overflow-hidden">
+          {favicon ? (
+            <img src={favicon} alt="" class="w-full h-full object-cover" />
+          ) : (
+            <span class="text-2xl font-bold gradient-text">{title.charAt(0)}</span>
+          )}
+        </div>
+        <div class="flex-1 min-w-0">
+          <h1 class="text-2xl md:text-3xl font-extrabold text-text-primary leading-tight mb-2">{title}</h1>
           <div class="flex items-center gap-3 flex-wrap">
-            <span class="px-3 py-1 text-sm rounded-full bg-cyber-blue/20 text-cyber-blue">
-              {category}
-            </span>
+            <span class="chip bg-cyber-blue/10 text-cyber-blue border border-cyber-blue/20">{category}</span>
             {verified && (
-              <span class="px-3 py-1 text-sm rounded-full bg-green-500/20 text-green-400 flex items-center gap-1">
-                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-                  <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
-                </svg>
+              <span class="chip bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
+                <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812z" clip-rule="evenodd" /></svg>
                 Verified
               </span>
             )}
+            <span class="text-xs text-text-muted font-mono">{domain}</span>
           </div>
         </div>
       </div>
-      
+
       {description && (
         <div class="mb-6">
-          <h2 class="text-lg font-semibold text-white mb-2">Description</h2>
-          <p class="text-gray-400 leading-relaxed">{description}</p>
+          <h2 class="text-xs font-semibold text-text-muted uppercase tracking-wider mb-2">Description</h2>
+          <p class="text-text-secondary leading-relaxed">{description}</p>
         </div>
       )}
-      
+
       {tags && tags.length > 0 && (
         <div class="mb-6">
-          <h2 class="text-lg font-semibold text-white mb-2">Tags</h2>
+          <h2 class="text-xs font-semibold text-text-muted uppercase tracking-wider mb-2">Tags</h2>
           <div class="flex flex-wrap gap-2">
-            {tags.map(tag => (
-              <span class="px-3 py-1 text-sm bg-dark-hover text-gray-300 rounded">
-                {tag}
-              </span>
+            {tags.map((tag: string) => (
+              <span class="chip bg-dark-raised border border-dark-border text-text-secondary">{tag}</span>
             ))}
           </div>
         </div>
       )}
-      
+
       <div class="flex items-center justify-between pt-6 border-t border-dark-border">
-        <a 
+        <a
           href={url}
           target="_blank"
           rel="noopener noreferrer"
           class="btn-primary flex items-center gap-2"
         >
           Visit Resource
-          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
           </svg>
         </a>
-        
+
         {lastUpdated && (
-          <span class="text-sm text-gray-500">
-            Updated: {new Date(lastUpdated).toLocaleDateString()}
+          <span class="text-xs text-text-muted">
+            Updated {new Date(lastUpdated).toLocaleDateString()}
           </span>
         )}
       </div>
-    </div>
-  </div>
+    </article>
+  </main>
 </body>
 </html>

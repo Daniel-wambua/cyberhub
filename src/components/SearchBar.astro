@@ -2,51 +2,70 @@
 // SearchBar Component
 ---
 
-<div class="relative w-full max-w-2xl mx-auto">
-  <div class="relative">
+<div class="relative w-full">
+  <div class="relative flex items-center">
+    <svg
+      class="h-4 w-4 absolute left-3.5 top-1/2 -translate-y-1/2 text-text-muted pointer-events-none transition-colors peer-focus:text-cyber-blue"
+      fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"
+    >
+      <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+    </svg>
     <input
       type="text"
       id="searchInput"
-      placeholder="Search resources by title, description, or category..."
-      class="input pl-12"
+      placeholder="Search 700+ resources…"
+      class="peer input pl-9 pr-20 py-2 text-sm"
+      autocomplete="off"
+      spellcheck="false"
     />
-    <svg 
-      xmlns="http://www.w3.org/2000/svg" 
-      class="h-6 w-6 absolute left-4 top-1/2 -translate-y-1/2 text-gray-500" 
-      fill="none" 
-      viewBox="0 0 24 24" 
-      stroke="currentColor"
-    >
-      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
-    </svg>
+    <div class="absolute right-3 flex items-center gap-1.5 pointer-events-none">
+      <span id="searchClear" class="hidden pointer-events-auto cursor-pointer p-0.5 rounded hover:bg-dark-hover transition-colors">
+        <svg class="w-3.5 h-3.5 text-text-muted" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </span>
+      <kbd class="hidden md:flex items-center px-1.5 py-0.5 text-[10px] font-mono text-text-muted bg-dark-raised border border-dark-border rounded leading-none">/</kbd>
+    </div>
   </div>
-  
-  <div id="searchResults" class="mt-2 text-sm text-gray-400 text-center"></div>
 </div>
 
 <script>
   const searchInput = document.getElementById('searchInput') as HTMLInputElement;
-  const searchResults = document.getElementById('searchResults');
-  
-  if (searchInput) {
-    searchInput.addEventListener('input', (e) => {
-      const searchTerm = (e.target as HTMLInputElement).value.toLowerCase().trim();
-      
-      // Dispatch custom event for search
-      const event = new CustomEvent('search', { detail: searchTerm });
-      window.dispatchEvent(event);
-    });
+  const searchClear = document.getElementById('searchClear');
+
+  function updateClear() {
+    if (searchClear) {
+      searchClear.classList.toggle('hidden', !searchInput?.value);
+    }
   }
-  
-  // Listen for result updates
-  window.addEventListener('searchResults', ((e: CustomEvent) => {
-    if (searchResults) {
-      const count = e.detail;
-      if (count === null) {
-        searchResults.textContent = '';
-      } else {
-        searchResults.textContent = `Found ${count} result${count !== 1 ? 's' : ''}`;
+
+  searchInput?.addEventListener('input', (e) => {
+    const term = (e.target as HTMLInputElement).value.toLowerCase().trim();
+    window.dispatchEvent(new CustomEvent('search', { detail: term }));
+    updateClear();
+  });
+
+  searchClear?.addEventListener('click', () => {
+    if (searchInput) {
+      searchInput.value = '';
+      window.dispatchEvent(new CustomEvent('search', { detail: '' }));
+      updateClear();
+      searchInput.focus();
+    }
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === '/' && document.activeElement !== searchInput) {
+      e.preventDefault();
+      searchInput?.focus();
+    }
+    if (e.key === 'Escape' && document.activeElement === searchInput) {
+      if (searchInput) {
+        searchInput.value = '';
+        window.dispatchEvent(new CustomEvent('search', { detail: '' }));
+        updateClear();
+        searchInput.blur();
       }
     }
-  }) as EventListener);
+  });
 </script>

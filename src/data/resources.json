@@ -79,7 +79,7 @@
     "id": 7,
     "title": "GamsGo&ChatGPT - GamsGo",
     "url": "https://www.gamsgo.com/gamsai",
-    "description": "Try GPT-4.1, Gemini Pro, and Claude AI chatbots for free on Rita. No sign-up needed—get smart, instant answers from the world’s top AI models in one place.",
+    "description": "Try GPT-4.1, Gemini Pro, and Claude AI chatbots for free on Rita. No sign-up needed\u2014get smart, instant answers from the world\u2019s top AI models in one place.",
     "category": "AI Tools",
     "favicon": "https://www.google.com/s2/favicons?domain=www.gamsgo.com&sz=64",
     "tags": [],
@@ -221,7 +221,7 @@
     "id": 18,
     "title": "Blog",
     "url": "https://blog.rapid7.com",
-    "description": "Rapid7’s cybersecurity experts break down the latest vulnerabilities, exploits, and attacks. Detect threats faster with trusted news, insights & threat intel.",
+    "description": "Rapid7\u2019s cybersecurity experts break down the latest vulnerabilities, exploits, and attacks. Detect threats faster with trusted news, insights & threat intel.",
     "category": "Blogs",
     "favicon": "https://www.google.com/s2/favicons?domain=blog.rapid7.com&sz=64",
     "tags": [
@@ -321,7 +321,7 @@
   },
   {
     "id": 26,
-    "title": "Cybersecurity – The Latina Tech",
+    "title": "Cybersecurity \u2013 The Latina Tech",
     "url": "https://thelatinatech.com/category/cybersecurity/",
     "description": "Posts about Cybersecurity written by The Latina Tech",
     "category": "Blogs",
@@ -594,7 +594,7 @@
   },
   {
     "id": 47,
-    "title": "Recon Everything. Bug Bounty Hunting Tip #1- Always read… | by SACHIN GROVER | InfoSec Write-ups",
+    "title": "Recon Everything. Bug Bounty Hunting Tip #1- Always read\u2026 | by SACHIN GROVER | InfoSec Write-ups",
     "url": "https://infosecwriteups.com/recon-everything-48aafbb8987",
     "description": "Detailed solutions and explanations for security challenges",
     "category": "Blogs",
@@ -837,7 +837,7 @@
   },
   {
     "id": 65,
-    "title": "BugBounty.jp - バグバウンティ・プラットフォーム",
+    "title": "BugBounty.jp - \u30d0\u30b0\u30d0\u30a6\u30f3\u30c6\u30a3\u30fb\u30d7\u30e9\u30c3\u30c8\u30d5\u30a9\u30fc\u30e0",
     "url": "https://bugbounty.jp/",
     "description": "Bug bounty program and vulnerability disclosure platform",
     "category": "Bug Bounty",
@@ -939,7 +939,7 @@
     "id": 73,
     "title": "HackerOne Code of Conduct | Hacker101",
     "url": "https://www.hacker101.com/resources/articles/code_of_conduct",
-    "description": "Hacker101 is a free class for web security. Whether you’re a programmer with an interest in bug bounties or a seasoned security professional, Hacker101 has something to teach you.",
+    "description": "Hacker101 is a free class for web security. Whether you\u2019re a programmer with an interest in bug bounties or a seasoned security professional, Hacker101 has something to teach you.",
     "category": "Bug Bounty",
     "favicon": "https://www.google.com/s2/favicons?domain=www.hacker101.com&sz=64",
     "tags": [],
@@ -1155,7 +1155,7 @@
     "id": 90,
     "title": "Gdpr Info",
     "url": "https://gdpr-info.eu",
-    "description": "The official PDF of the Regulation (EU) 2016/679 – known as GDPR – its recitals & key issues as a neatly arranged website.",
+    "description": "The official PDF of the Regulation (EU) 2016/679 \u2013 known as GDPR \u2013 its recitals & key issues as a neatly arranged website.",
     "category": "Compliance",
     "favicon": "https://www.google.com/s2/favicons?domain=gdpr-info.eu&sz=64",
     "tags": [
@@ -1321,7 +1321,7 @@
   },
   {
     "id": 102,
-    "title": "DeHashed — #FreeThePassword",
+    "title": "DeHashed \u2014 #FreeThePassword",
     "url": "https://dehashed.com/",
     "description": "Have you been compromised? DeHashed provides free deep-web scans and protection against credential leaks. A modern personal asset search engine\n      created for security analysts, journalists, security companies, and everyday people to help secure accounts and provide insight on compromised assets.\n      Free breach alerts & breach notifications.",
     "category": "Cryptography",
@@ -1361,7 +1361,7 @@
     "id": 105,
     "title": "Generate All Hashes - MD5, SHA1, SHA3, CRC32 - Online - Browserling Web Developer Tools",
     "url": "https://www.browserling.com/tools/all-hashes",
-    "description": "Useful, free online tool that computes all possible hashes of strings and text. No ads, nonsense, or garbage, just all hashes. Press a button – get the result.",
+    "description": "Useful, free online tool that computes all possible hashes of strings and text. No ads, nonsense, or garbage, just all hashes. Press a button \u2013 get the result.",
     "category": "Cryptography",
     "favicon": "https://www.google.com/s2/favicons?domain=www.browserling.com&sz=64",
     "tags": [],
@@ -1573,9 +1573,9 @@
   },
   {
     "id": 122,
-    "title": "Vigenère Cipher Online",
+    "title": "Vigen\u00e8re Cipher Online",
     "url": "https://cryptii.com/pipes/vigenere-cipher",
-    "description": "Method of encrypting alphabetic text by using a series of interwoven Caesar ciphers based on the letters of a keyword. Though the 'chiffre indéchiffrable' is easy to understand and implement, for three centuries it resisted all attempts to break it.",
+    "description": "Method of encrypting alphabetic text by using a series of interwoven Caesar ciphers based on the letters of a keyword. Though the 'chiffre ind\u00e9chiffrable' is easy to understand and implement, for three centuries it resisted all attempts to break it.",
     "category": "Cryptography",
     "favicon": "https://www.google.com/s2/favicons?domain=cryptii.com&sz=64",
     "tags": [],
@@ -1931,7 +1931,7 @@
   },
   {
     "id": 148,
-    "title": "About pwntools — pwntools 5.0.0dev documentation",
+    "title": "About pwntools \u2014 pwntools 5.0.0dev documentation",
     "url": "https://docs.pwntools.com/en/latest/about.html",
     "description": "Capture The Flag challenges and cybersecurity competitions",
     "category": "CTFs",
@@ -1957,7 +1957,7 @@
     "id": 150,
     "title": "BlackHat MEA Qualification CTF 2025",
     "url": "https://flagyard.com/events/18db1658-bae2-4b1c-9ec7-0a851b5df275",
-    "description": "Flagyard is an online platform that offers hands-on cybersecurity training, including various types of capture-the-flag challenges to develop players’ hacking skills in a gamified environment that is both practical and accessible anytime and anywhere.",
+    "description": "Flagyard is an online platform that offers hands-on cybersecurity training, including various types of capture-the-flag challenges to develop players\u2019 hacking skills in a gamified environment that is both practical and accessible anytime and anywhere.",
     "category": "CTFs",
     "favicon": "https://www.google.com/s2/favicons?domain=flagyard.com&sz=64",
     "tags": [],
@@ -2205,7 +2205,7 @@
     "id": 169,
     "title": "Hacker101",
     "url": "https://www.hacker101.com",
-    "description": "Hacker101 is a free class for web security. Whether you’re a programmer with an interest in bug bounties or a seasoned security professional, Hacker101 has something to teach you.",
+    "description": "Hacker101 is a free class for web security. Whether you\u2019re a programmer with an interest in bug bounties or a seasoned security professional, Hacker101 has something to teach you.",
     "category": "CTFs",
     "favicon": "https://www.google.com/s2/favicons?domain=www.hacker101.com&sz=64",
     "tags": [
@@ -2359,7 +2359,7 @@
     "id": 180,
     "title": "PWNX",
     "url": "https://pwnx.io/",
-    "description": "Combine real-world threat simulations with advanced digital twin technology to secure your most critical operations. Our platform merges the latest cybersecurity insights with immersive, hands-on scenarios, ensuring your team is equipped to anticipate and neutralize evolving threats protecting your organization’s future in an ever-changing digital landscape.A virtual training ground for cybersecurity can help an organization",
+    "description": "Combine real-world threat simulations with advanced digital twin technology to secure your most critical operations. Our platform merges the latest cybersecurity insights with immersive, hands-on scenarios, ensuring your team is equipped to anticipate and neutralize evolving threats protecting your organization\u2019s future in an ever-changing digital landscape.A virtual training ground for cybersecurity can help an organization",
     "category": "CTFs",
     "favicon": "https://www.google.com/s2/favicons?domain=pwnx.io&sz=64",
     "tags": [],
@@ -3052,7 +3052,7 @@
   },
   {
     "id": 234,
-    "title": "PayloadsAllTheThings/Bind Shell Cheatsheet.md at master · swisskyrepo/PayloadsAllTheThings · GitHub",
+    "title": "PayloadsAllTheThings/Bind Shell Cheatsheet.md at master \u00b7 swisskyrepo/PayloadsAllTheThings \u00b7 GitHub",
     "url": "https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Methodology%20and%20Resources/Bind%20Shell%20Cheatsheet.md",
     "description": "Open source code repository and collaboration platform",
     "category": "GitHub Repos",
@@ -3240,7 +3240,7 @@
     "id": 249,
     "title": "Hak5 - Hacking Tools & Media",
     "url": "https://hak5.org/",
-    "description": "Hak5 — industry leading hacker tools & award winning hacking shows for red teams, pentesters, cyber security students and IT professionals. Creators of the WiFi Pineapple, USB Rubber Ducky & more. Home to an inclusive information security community. Established in 2005.",
+    "description": "Hak5 \u2014 industry leading hacker tools & award winning hacking shows for red teams, pentesters, cyber security students and IT professionals. Creators of the WiFi Pineapple, USB Rubber Ducky & more. Home to an inclusive information security community. Established in 2005.",
     "category": "Hardware",
     "favicon": "https://www.google.com/s2/favicons?domain=hak5.org&sz=64",
     "tags": [],
@@ -3320,7 +3320,7 @@
     "id": 255,
     "title": "WiFi Pineapple",
     "url": "https://shop.hak5.org/products/wifi-pineapple",
-    "description": "The industry standard WiFi pentest platform has evolved. Equip your red team with the WiFi Pineapple® Mark VII. Newly refined. Enterprise ready.",
+    "description": "The industry standard WiFi pentest platform has evolved. Equip your red team with the WiFi Pineapple\u00ae Mark VII. Newly refined. Enterprise ready.",
     "category": "Hardware",
     "favicon": "https://www.google.com/s2/favicons?domain=shop.hak5.org&sz=64",
     "tags": [
@@ -3405,7 +3405,7 @@
     "id": 261,
     "title": "Nvlpubs",
     "url": "https://nvlpubs.nist.gov/nistpubs/specialpublications/nist.sp.800-61r2.pdf",
-    "description": "b�H\u0012CE�\u0018!ƈEb�X!V�u*�o\u0011�b��#��_�1~Z]ϊ\u000b⊸!~\u0017w�\u0003�D�)^�w�&�t���\u000f\u0011%\u000b��+)\u0007�ڢ��z�x�O��ب\u0016kv��(`�\u0018E��Fi��Q�\b1j\u0019�F\u0003����hmD\u001b�8�C�����k\fV}M����ߎD�#�D<�\"\u001ek!\u001e� \u001e�\u0010��Ǻ��z�����\u0006�ǆ��F��ƈ�&�Ǧ��f��\b�cs�c\u000b�cK�c+�ck�c$�\n�1",
+    "description": "b\ufffdH\u0012CE\ufffd\u0018!\u0188Eb\ufffdX!V\ufffdu*\ufffdo\u0011\ufffdb\ufffd\ufffd#\ufffd\ufffd_\ufffd1~Z]\u03ca\u000b\u22b8!~\u0017w\ufffd\u0003\ufffdD\ufffd)^\ufffdw\ufffd&\ufffdt\ufffd\ufffd\ufffd\u000f\u0011%\u000b\ufffd\ufffd+)\u0007\ufffd\u06a2\ufffd\ufffdz\ufffdx\ufffdO\ufffd\ufffd\u0628\u0016kv\ufffd\ufffd(`\ufffd\u0018E\ufffd\ufffdFi\ufffd\ufffdQ\ufffd\b1j\u0019\ufffdF\u0003\ufffd\ufffd\ufffd\ufffdhmD\u001b\ufffd8\ufffdC\ufffd\ufffd\ufffd\ufffd\ufffdk\fV}M\ufffd\ufffd\ufffd\ufffd\u07ceD\ufffd#\ufffdD<\ufffd\"\u001ek!\u001e\ufffd \u001e\ufffd\u0010\ufffd\ufffd\u01fa\ufffd\ufffdz\ufffd\ufffd\ufffd\ufffd\ufffd\u0006\ufffd\u01c6\ufffd\ufffdF\ufffd\ufffd\u0188\ufffd&\ufffd\u01e6\ufffd\ufffdf\ufffd\ufffd\b\ufffdcs\ufffdc\u000b\ufffdcK\ufffdc+\ufffdck\ufffdc$\ufffd\n\ufffd1",
     "category": "Incident Response",
     "favicon": "https://www.google.com/s2/favicons?domain=nvlpubs.nist.gov&sz=64",
     "tags": [
@@ -3549,7 +3549,7 @@
   },
   {
     "id": 273,
-    "title": "Regulex：JavaScript Regular Expression Visualizer",
+    "title": "Regulex\uff1aJavaScript Regular Expression Visualizer",
     "url": "https://jex.im/regulex/#!flags=&re=%5E(%5Ba-zA-Z0-9_.-%5D)%2B%40((%5Ba-zA-Z0-9-%5D)%2B.)%2B(%5Ba-zA-Z0-9%5D%7B2%2C4%7D)%2B%24",
     "description": "JavaScript security tools and resources",
     "category": "JavaScript",
@@ -4107,7 +4107,7 @@
   },
   {
     "id": 318,
-    "title": "MITRE ATT&CK®",
+    "title": "MITRE ATT&CK\u00ae",
     "url": "https://attack.mitre.org/",
     "description": "Educational resources and training materials for cybersecurity",
     "category": "Learning",
@@ -4287,7 +4287,7 @@
   },
   {
     "id": 332,
-    "title": "UTW – Under the Wire… PowerShell Training for the People",
+    "title": "UTW \u2013 Under the Wire\u2026 PowerShell Training for the People",
     "url": "https://underthewire.tech/",
     "description": "Cybersecurity tool and resource",
     "category": "Linux",
@@ -4669,7 +4669,7 @@
   },
   {
     "id": 360,
-    "title": "Chapter 14. iptables firewall",
+    "title": "Chapter\u00a014.\u00a0iptables firewall",
     "url": "http://linux-training.be/networking/ch14.html#:~:text=The%20filter%20table%20in%20iptables,(routed)%20through%20the%20system.",
     "description": "Network security and analysis tool",
     "category": "Networking",
@@ -5609,7 +5609,7 @@
   },
   {
     "id": 430,
-    "title": "d﻿ark.fai﻿l: Which darknet sites are online?",
+    "title": "d\ufeffark.fai\ufeffl: Which darknet sites are online?",
     "url": "http://darkfailllnkf4vf.onion/",
     "description": "Open source intelligence gathering and reconnaissance tool",
     "category": "OSINT",
@@ -5648,7 +5648,7 @@
   },
   {
     "id": 433,
-    "title": "de🔸digger find public files in Google Drive",
+    "title": "de\ud83d\udd38digger find public files in Google Drive",
     "url": "https://www.dedigger.com/#gsc.tab=0",
     "description": "Open source intelligence gathering and reconnaissance tool",
     "category": "OSINT",
@@ -5841,7 +5841,7 @@
   },
   {
     "id": 447,
-    "title": "h4t3p1ckl3s/FBI-tools: 🕵️ OSINT Tools for gathering information and actions forensics 🕵️",
+    "title": "h4t3p1ckl3s/FBI-tools: \ud83d\udd75\ufe0f OSINT Tools for gathering information and actions forensics \ud83d\udd75\ufe0f",
     "url": "https://github.com/h4t3p1ckl3s/FBI-tools",
     "description": "Open source code repository and collaboration platform",
     "category": "OSINT",
@@ -6140,7 +6140,7 @@
   },
   {
     "id": 470,
-    "title": "OSINT Analysis – Sofia Santos | OSINT Analysis & Exercises",
+    "title": "OSINT Analysis \u2013 Sofia Santos | OSINT Analysis & Exercises",
     "url": "https://gralhix.com/category/osint/osint-analysis/",
     "description": "Open source intelligence gathering and reconnaissance tool",
     "category": "OSINT",
@@ -6758,7 +6758,7 @@
     "id": 514,
     "title": "RustScan",
     "url": "https://github.com/RustScan/RustScan",
-    "description": "🤖 The Modern Port Scanner 🤖. Contribute to bee-san/RustScan development by creating an account on GitHub.",
+    "description": "\ud83e\udd16 The Modern Port Scanner \ud83e\udd16. Contribute to bee-san/RustScan development by creating an account on GitHub.",
     "category": "Pentesting",
     "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
     "tags": [
@@ -7284,7 +7284,7 @@
   },
   {
     "id": 551,
-    "title": "10. Scanning a System — Greenbone Security Manager (GSM) 6 documentation",
+    "title": "10. Scanning a System \u2014 Greenbone Security Manager (GSM) 6 documentation",
     "url": "https://docs.greenbone.net/GSM-Manual/gos-6/en/scanning.html#vulnerabilitymanagement-create-target",
     "description": "Security testing and penetration testing toolkit",
     "category": "Tools",
@@ -7952,7 +7952,7 @@
   },
   {
     "id": 605,
-    "title": "Plugins | Tenable®",
+    "title": "Plugins | Tenable\u00ae",
     "url": "https://www.tenable.com/plugins",
     "description": "Tenable Research has published 288091 plugins, covering 110748 CVE IDs and 30933 Bugtraq IDs.",
     "category": "Tools",
@@ -8024,7 +8024,7 @@
   },
   {
     "id": 611,
-    "title": "Scanning a System — Greenbone Security Manager (GSM) 6 documentation",
+    "title": "Scanning a System \u2014 Greenbone Security Manager (GSM) 6 documentation",
     "url": "https://docs.greenbone.net/GSM-Manual/gos-6/en/scanning.html",
     "description": "Security testing and penetration testing toolkit",
     "category": "Tools",
@@ -8110,7 +8110,7 @@
     "id": 618,
     "title": "Unswirl Image | CAS Cybersecurity",
     "url": "https://cas-cyber.gitbook.io/cas-cybersecurity/forensic-exercises/image-forensics/unswirl-image",
-    "description": "Imagine you get an Image like this which contains a text. But the image is digitaly distored and you should find a way to made it readable.\nI’ve tried to solve a particular challenge of a CTF Game and the final flag was masked like this 😎",
+    "description": "Imagine you get an Image like this which contains a text. But the image is digitaly distored and you should find a way to made it readable.\nI\u2019ve tried to solve a particular challenge of a CTF Game and the final flag was masked like this \ud83d\ude0e",
     "category": "Tools",
     "favicon": "https://www.google.com/s2/favicons?domain=cas-cyber.gitbook.io&sz=64",
     "tags": [],
@@ -8132,7 +8132,7 @@
   },
   {
     "id": 620,
-    "title": "Vigilante.pw ‐ The Breached Database Directory",
+    "title": "Vigilante.pw \u2010 The Breached Database Directory",
     "url": "https://vigilante.pw/",
     "description": "Have you been compromised? DeHashed provides free deep-web scans and protection against credential leaks. A modern personal asset search engine\n      created for security analysts, journalists, security companies, and everyday people to help secure accounts and provide insight on compromised assets.\n      Free breach alerts & breach notifications.",
     "category": "Tools",
@@ -8144,7 +8144,7 @@
   },
   {
     "id": 621,
-    "title": "villager · PyPI",
+    "title": "villager \u00b7 PyPI",
     "url": "https://pypi.org/project/villager/",
     "description": "This was an experimental technology project",
     "category": "Tools",
@@ -8194,7 +8194,7 @@
   },
   {
     "id": 625,
-    "title": "xResolver • Dashboard",
+    "title": "xResolver \u2022 Dashboard",
     "url": "https://xresolver.com/index",
     "description": "Welcome to xResolver - Your #1 Gamertag Resolver for Xbox & PlayStation along with many other tools.",
     "category": "Tools",
@@ -8302,7 +8302,7 @@
   },
   {
     "id": 634,
-    "title": "Vulnerability Database 🛡",
+    "title": "Vulnerability Database \ud83d\udee1",
     "url": "https://vuldb.com/",
     "description": "Number one vulnerability management and threat intelligence platform documenting and explaining vulnerabilities since 1970.",
     "category": "Vulnerabilities",
@@ -8486,7 +8486,7 @@
   },
   {
     "id": 648,
-    "title": "Simple-Backdoor-One-Liner.php · GitHub",
+    "title": "Simple-Backdoor-One-Liner.php \u00b7 GitHub",
     "url": "https://gist.github.com/sente/4dbb2b7bdda2647ba80b",
     "description": "Open source code repository and collaboration platform",
     "category": "Web Shells",
@@ -8578,7 +8578,7 @@
   },
   {
     "id": 655,
-    "title": "PayloadsAllTheThings/Reverse Shell Cheatsheet.md at master · swisskyrepo/PayloadsAllTheThings · GitHub",
+    "title": "PayloadsAllTheThings/Reverse Shell Cheatsheet.md at master \u00b7 swisskyrepo/PayloadsAllTheThings \u00b7 GitHub",
     "url": "https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Methodology%20and%20Resources/Reverse%20Shell%20Cheatsheet.md",
     "description": "Open source code repository and collaboration platform",
     "category": "Wordlists",
@@ -8663,7 +8663,7 @@
     "id": 661,
     "title": "LiveOverflow",
     "url": "https://www.youtube.com/@LiveOverflow",
-    "description": "just a wannabe hacker... making videos about various IT security topics and participating in hacking competitions.\n\n-=[ ❤️ Support me ]=-\n\nPatreon per Video: https://www.patreon.com/join/liveoverflow\nYouTube Membership per Month: https://www.youtube.com/channel/UClcE-kVhqyiHCcjYwcpfj9w/join\n\n-=[ 📄 Imprint ]=-\n\nSecurity Flag GmbH\nMühlenstraße 8a\n14167 Berlin\nGermany",
+    "description": "just a wannabe hacker... making videos about various IT security topics and participating in hacking competitions.\n\n-=[ \u2764\ufe0f Support me ]=-\n\nPatreon per Video: https://www.patreon.com/join/liveoverflow\nYouTube Membership per Month: https://www.youtube.com/channel/UClcE-kVhqyiHCcjYwcpfj9w/join\n\n-=[ \ud83d\udcc4 Imprint ]=-\n\nSecurity Flag GmbH\nM\u00fchlenstra\u00dfe 8a\n14167 Berlin\nGermany",
     "category": "YouTube",
     "favicon": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=64",
     "tags": [
@@ -8678,7 +8678,7 @@
     "id": 662,
     "title": "LiveOverflow - YouTube",
     "url": "https://www.youtube.com/channel/UClcE-kVhqyiHCcjYwcpfj9w",
-    "description": "just a wannabe hacker... making videos about various IT security topics and participating in hacking competitions.\n\n-=[ ❤️ Support me ]=-\n\nPatreon per Video: https://www.patreon.com/join/liveoverflow\nYouTube Membership per Month: https://www.youtube.com/channel/UClcE-kVhqyiHCcjYwcpfj9w/join\n\n-=[ 📄 Imprint ]=-\n\nSecurity Flag GmbH\nMühlenstraße 8a\n14167 Berlin\nGermany",
+    "description": "just a wannabe hacker... making videos about various IT security topics and participating in hacking competitions.\n\n-=[ \u2764\ufe0f Support me ]=-\n\nPatreon per Video: https://www.patreon.com/join/liveoverflow\nYouTube Membership per Month: https://www.youtube.com/channel/UClcE-kVhqyiHCcjYwcpfj9w/join\n\n-=[ \ud83d\udcc4 Imprint ]=-\n\nSecurity Flag GmbH\nM\u00fchlenstra\u00dfe 8a\n14167 Berlin\nGermany",
     "category": "YouTube",
     "favicon": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=64",
     "tags": [],
@@ -8718,7 +8718,7 @@
   },
   {
     "id": 665,
-    "title": "STÖK - YouTube",
+    "title": "ST\u00d6K - YouTube",
     "url": "https://www.youtube.com/channel/UCQN2DsjnYH60SFBIA6IkNwg",
     "description": "HACKERS GONNA HACK\nCREATORS GONNA CREATE\n\nSupport my work:\nJoin me on Patreon! https://www.patreon.com/stokfredrik \n\nstokfredrik.com\ntwitter.com/stokfredrik\ninstagram.com/stokfredrik",
     "category": "YouTube",
@@ -8857,13 +8857,428 @@
     "id": 675,
     "title": "Youtube",
     "url": "https://youtube.com/@ZeroDayInitiative",
-    "description": "Trend Zero Day Initiative™ (ZDI) is a program designed to reward security researchers for reporting vulnerabilities through coordinated disclosure.",
+    "description": "Trend Zero Day Initiative\u2122 (ZDI) is a program designed to reward security researchers for reporting vulnerabilities through coordinated disclosure.",
     "category": "YouTube",
     "favicon": "https://www.google.com/s2/favicons?domain=youtube.com&sz=64",
     "tags": [
       "YouTube"
     ],
     "lastUpdated": "2026-05-03T14:14:23.573Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 677,
+    "title": "Sliver C2",
+    "url": "https://github.com/BishopFox/sliver",
+    "description": "Open-source cross-platform adversary emulation/red team framework with support for multiple protocols.",
+    "category": "Red Team",
+    "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+    "tags": [
+      "C2",
+      "red team",
+      "adversary emulation"
+    ],
+    "lastUpdated": "2026-07-23T00:00:00.000Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 678,
+    "title": "BloodHound CE",
+    "url": "https://github.com/SpecterOps/BloodHound",
+    "description": "Active Directory and Azure attack path mapping tool. Community Edition with graph-based analysis of AD relationships.",
+    "category": "Red Team",
+    "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+    "tags": [
+      "Active Directory",
+      "attack path",
+      "graph"
+    ],
+    "lastUpdated": "2026-07-23T00:00:00.000Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 679,
+    "title": "Velociraptor",
+    "url": "https://docs.velociraptor.app/",
+    "description": "Advanced digital forensics and incident response (DFIR) tool for endpoint visibility, collection, and monitoring.",
+    "category": "Incident Response",
+    "favicon": "https://www.google.com/s2/favicons?domain=docs.velociraptor.app&sz=64",
+    "tags": [
+      "DFIR",
+      "forensics",
+      "endpoint"
+    ],
+    "lastUpdated": "2026-07-23T00:00:00.000Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 681,
+    "title": "ScoutSuite",
+    "url": "https://github.com/nccgroup/ScoutSuite",
+    "description": "Multi-cloud security auditing tool for AWS, Azure, GCP, Alibaba Cloud, and Oracle Cloud Infrastructure.",
+    "category": "Cloud Security",
+    "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+    "tags": [
+      "cloud",
+      "auditing",
+      "multi-cloud"
+    ],
+    "lastUpdated": "2026-07-23T00:00:00.000Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 682,
+    "title": "Prowler",
+    "url": "https://github.com/prowler-cloud/prowler",
+    "description": "Open-source security tool for AWS, Azure, GCP, and Kubernetes to perform security assessments and compliance checks.",
+    "category": "Cloud Security",
+    "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+    "tags": [
+      "AWS",
+      "compliance",
+      "cloud security"
+    ],
+    "lastUpdated": "2026-07-23T00:00:00.000Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 684,
+    "title": "Semgrep",
+    "url": "https://semgrep.dev/",
+    "description": "Lightweight static analysis tool for finding bugs and enforcing code standards. Supports 30+ languages with custom rules.",
+    "category": "DevSecOps",
+    "favicon": "https://www.google.com/s2/favicons?domain=semgrep.dev&sz=64",
+    "tags": [
+      "SAST",
+      "static analysis",
+      "code review"
+    ],
+    "lastUpdated": "2026-07-23T00:00:00.000Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 685,
+    "title": "Snyk",
+    "url": "https://snyk.io/",
+    "description": "Developer security platform for finding and fixing vulnerabilities in code, dependencies, containers, and infrastructure.",
+    "category": "DevSecOps",
+    "favicon": "https://www.google.com/s2/favicons?domain=snyk.io&sz=64",
+    "tags": [
+      "SCA",
+      "dependencies",
+      "vulnerabilities"
+    ],
+    "lastUpdated": "2026-07-23T00:00:00.000Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 687,
+    "title": "TheHive",
+    "url": "https://thehive-project.org/",
+    "description": "Scalable open-source Security Incident Response Platform for SOC teams to collaborate and manage security incidents.",
+    "category": "Incident Response",
+    "favicon": "https://www.google.com/s2/favicons?domain=thehive-project.org&sz=64",
+    "tags": [
+      "SIRP",
+      "SOC",
+      "incident management"
+    ],
+    "lastUpdated": "2026-07-23T00:00:00.000Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 688,
+    "title": "MITRE ATT&CK Navigator",
+    "url": "https://mitre-attack.github.io/attack-navigator/",
+    "description": "Web-based tool for annotating and exploring MITRE ATT&CK matrices. Visualize coverage and threat actor techniques.",
+    "category": "Threat Intelligence",
+    "favicon": "https://www.google.com/s2/favicons?domain=mitre-attack.github.io&sz=64",
+    "tags": [
+      "ATT&CK",
+      "threat modeling",
+      "visualization"
+    ],
+    "lastUpdated": "2026-07-23T00:00:00.000Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 690,
+    "title": "Binary Ninja",
+    "url": "https://binary.ninja/",
+    "description": "Interactive disassembler, decompiler, and binary analysis platform with an extensive API for automation.",
+    "category": "Reverse Engineering",
+    "favicon": "https://www.google.com/s2/favicons?domain=binary.ninja&sz=64",
+    "tags": [
+      "disassembler",
+      "binary analysis"
+    ],
+    "lastUpdated": "2026-07-23T00:00:00.000Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 692,
+    "title": "Caldera",
+    "url": "https://caldera.mitre.org/",
+    "description": "MITRE-developed automated adversary emulation system built on the ATT&CK framework for red and blue teams.",
+    "category": "Red Team",
+    "favicon": "https://www.google.com/s2/favicons?domain=caldera.mitre.org&sz=64",
+    "tags": [
+      "adversary emulation",
+      "ATT&CK",
+      "automation"
+    ],
+    "lastUpdated": "2026-07-23T00:00:00.000Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 693,
+    "title": "Pacu",
+    "url": "https://github.com/RhinoSecurityLabs/pacu",
+    "description": "Open-source AWS exploitation framework for offensive security testing against cloud environments.",
+    "category": "Cloud Security",
+    "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+    "tags": [
+      "AWS",
+      "exploitation",
+      "cloud pentesting"
+    ],
+    "lastUpdated": "2026-07-23T00:00:00.000Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 694,
+    "title": "CloudGoat",
+    "url": "https://github.com/RhinoSecurityLabs/cloudgoat",
+    "description": "Vulnerable-by-design AWS deployment tool for learning cloud security by practicing real attack scenarios.",
+    "category": "Cloud Security",
+    "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+    "tags": [
+      "AWS",
+      "vulnerable lab",
+      "learning"
+    ],
+    "lastUpdated": "2026-07-23T00:00:00.000Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 695,
+    "title": "Falco",
+    "url": "https://falco.org/",
+    "description": "Cloud-native runtime security tool that detects threats in real-time using system calls for containers and hosts.",
+    "category": "Container Security",
+    "favicon": "https://www.google.com/s2/favicons?domain=falco.org&sz=64",
+    "tags": [
+      "runtime security",
+      "Kubernetes",
+      "detection"
+    ],
+    "lastUpdated": "2026-07-23T00:00:00.000Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 697,
+    "title": "Atomic Red Team",
+    "url": "https://github.com/redcanaryco/atomic-red-team",
+    "description": "Library of tests mapped to MITRE ATT&CK for testing detection capabilities. Small, portable detection tests.",
+    "category": "Red Team",
+    "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+    "tags": [
+      "ATT&CK",
+      "detection testing",
+      "purple team"
+    ],
+    "lastUpdated": "2026-07-23T00:00:00.000Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 700,
+    "title": "LetsDefend",
+    "url": "https://letsdefend.io/",
+    "description": "Blue team training platform with hands-on SOC analyst experience. Practice alert triage, incident response, and threat hunting.",
+    "category": "Blue Team",
+    "favicon": "https://www.google.com/s2/favicons?domain=letsdefend.io&sz=64",
+    "tags": [
+      "SOC",
+      "blue team training",
+      "hands-on"
+    ],
+    "lastUpdated": "2026-07-23T00:00:00.000Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 702,
+    "title": "PNPT Certification",
+    "url": "https://certifications.tcm-sec.com/pnpt/",
+    "description": "Practical Network Penetration Tester certification by TCM Security. Hands-on exam with real-world pentesting scenarios.",
+    "category": "Learning",
+    "favicon": "https://www.google.com/s2/favicons?domain=certifications.tcm-sec.com&sz=64",
+    "tags": [
+      "certification",
+      "pentesting",
+      "practical"
+    ],
+    "lastUpdated": "2026-07-23T00:00:00.000Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 704,
+    "title": "Censys",
+    "url": "https://search.censys.io/",
+    "description": "Internet-wide scanning platform providing visibility into hosts, certificates, and services exposed on the internet.",
+    "category": "OSINT",
+    "favicon": "https://www.google.com/s2/favicons?domain=search.censys.io&sz=64",
+    "tags": [
+      "internet scanning",
+      "asset discovery",
+      "certificates"
+    ],
+    "lastUpdated": "2026-07-23T00:00:00.000Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 705,
+    "title": "GreyNoise",
+    "url": "https://www.greynoise.io/",
+    "description": "Intelligence platform that analyzes internet-wide scan and attack traffic to separate threats from background noise.",
+    "category": "Threat Intelligence",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.greynoise.io&sz=64",
+    "tags": [
+      "threat intel",
+      "noise reduction",
+      "scanning"
+    ],
+    "lastUpdated": "2026-07-23T00:00:00.000Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 707,
+    "title": "Ligolo-ng",
+    "url": "https://github.com/nicocha30/ligolo-ng",
+    "description": "Advanced tunneling and pivoting tool using a TUN interface. Simple setup for complex network pivots during pentests.",
+    "category": "Pentesting",
+    "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+    "tags": [
+      "pivoting",
+      "tunneling",
+      "networking"
+    ],
+    "lastUpdated": "2026-07-23T00:00:00.000Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 708,
+    "title": "Caido",
+    "url": "https://caido.io/",
+    "description": "Lightweight web security auditing toolkit built in Rust. Modern alternative to Burp Suite with a clean UI.",
+    "category": "Web Security",
+    "favicon": "https://www.google.com/s2/favicons?domain=caido.io&sz=64",
+    "tags": [
+      "web proxy",
+      "Rust",
+      "web testing"
+    ],
+    "lastUpdated": "2026-07-23T00:00:00.000Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 709,
+    "title": "OSCP Prep - TJ Null List",
+    "url": "https://docs.google.com/spreadsheets/d/1dwSMIAPIam0PuRBkCiDI88pU3yzrqqHkDtBngUHNCw8/",
+    "description": "Curated list of HackTheBox and Proving Grounds machines similar to OSCP exam difficulty for practice.",
+    "category": "Learning",
+    "favicon": "https://www.google.com/s2/favicons?domain=docs.google.com&sz=64",
+    "tags": [
+      "OSCP",
+      "practice",
+      "HTB"
+    ],
+    "lastUpdated": "2026-07-23T00:00:00.000Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 710,
+    "title": "SecurityTrails",
+    "url": "https://securitytrails.com/",
+    "description": "Total internet inventory with historical DNS data, WHOIS lookups, and domain/IP intelligence for security research.",
+    "category": "OSINT",
+    "favicon": "https://www.google.com/s2/favicons?domain=securitytrails.com&sz=64",
+    "tags": [
+      "DNS",
+      "domain intel",
+      "historical data"
+    ],
+    "lastUpdated": "2026-07-23T00:00:00.000Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 711,
+    "title": "Infection Monkey",
+    "url": "https://www.akamai.com/infectionmonkey",
+    "description": "Open-source breach and attack simulation tool that tests network security by safely simulating real-world attack techniques.",
+    "category": "Red Team",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.akamai.com&sz=64",
+    "tags": [
+      "BAS",
+      "simulation",
+      "automated testing"
+    ],
+    "lastUpdated": "2026-07-23T00:00:00.000Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 712,
+    "title": "DeHashed",
+    "url": "https://www.dehashed.com/",
+    "description": "Data breach search engine allowing you to search for compromised credentials across billions of leaked records.",
+    "category": "OSINT",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.dehashed.com&sz=64",
+    "tags": [
+      "breach data",
+      "credentials",
+      "reconnaissance"
+    ],
+    "lastUpdated": "2026-07-23T00:00:00.000Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 713,
+    "title": "Kubescape",
+    "url": "https://kubescape.io/",
+    "description": "Kubernetes security platform for risk analysis, compliance, and misconfiguration scanning across clusters.",
+    "category": "Container Security",
+    "favicon": "https://www.google.com/s2/favicons?domain=kubescape.io&sz=64",
+    "tags": [
+      "Kubernetes",
+      "compliance",
+      "scanning"
+    ],
+    "lastUpdated": "2026-07-23T00:00:00.000Z",
     "verified": true,
     "likes": 0
   }

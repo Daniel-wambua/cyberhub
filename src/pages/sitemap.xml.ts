@@ -8,7 +8,7 @@ export const GET: APIRoute = async () => {
     const resourcesPath = path.join(process.cwd(), 'src/data/resources.json');
     const resources = JSON.parse(fs.readFileSync(resourcesPath, 'utf-8'));
     
-    const baseUrl = 'https://cyberhub.vercel.app';
+    const baseUrl = 'https://cyberhub.havocsec.dev';
     const currentDate = new Date().toISOString();
     
     // Generate sitemap XML
