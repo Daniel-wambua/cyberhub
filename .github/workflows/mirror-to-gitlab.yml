@@ -31,6 +31,6 @@ jobs:
           fi
           git remote add gitlab "https://oauth2:${GITLAB_TOKEN}@gitlab.com/richie-havoc/cyberhub.git"
           if [ "${GITHUB_REF_TYPE}" = "branch" ]; then
-            git push --force gitlab HEAD:main
+            git push gitlab HEAD:main
           fi
-          git push --force gitlab --tags
+          git push gitlab --tags

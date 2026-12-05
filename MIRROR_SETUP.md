@@ -7,7 +7,7 @@ GitHub is now the **primary repository**. GitLab is a read-only mirror so contri
 
 ## How it works
 
-`.github/workflows/mirror-to-gitlab.yml` runs on every push to `main` and on tags. It force-pushes `main` and all tags to GitLab.
+`.github/workflows/mirror-to-gitlab.yml` runs on every push to `main` and on tags. It pushes `main` and all tags to GitLab without force-pushing. The GitLab history is already merged as a parent of the GitHub history, so mirror pushes fast-forward through GitLab's protected `main`.
 
 `.gitlab-ci.yml` only validates the mirror (`npm run check-links -- --no-http` + `npm run build`); it no longer mirrors README files back to GitHub.
 
@@ -88,10 +88,13 @@ The GitHub Actions mirror pushes the same commit to GitLab automatically.
 - The `GITLAB_TOKEN` secret is missing, expired or lacks `write_repository`.
 
 **`pre-receive hook declined` / protected branch**
-- GitLab may protect `main` and block force pushes. In GitLab, open **Settings → Repository → Protected branches**, allow force push for the mirror account, or unprotect `main` for the initial mirror.
+- GitLab protects `main`, but normal fast-forward pushes are allowed for Maintainers/Developers. The mirror no longer force-pushes. Make sure the `GITLAB_TOKEN` belongs to a user with push access to `main`. Do not force-push; if GitLab has diverged, fix it in GitHub first.
+
+**GitLab has commits that GitHub does not**
+- The mirror fails instead of overwriting them. Merge those commits into GitHub, then push again. The histories are already unified by a merge commit; do not force-push.
 
 **GitLab is ahead of GitHub**
-- The mirror force-pushes GitHub `main` to GitLab. If the GitLab copy has commits you need, merge them into GitHub first; otherwise they will be overwritten by design.
+- The mirror fails fast because it will not overwrite GitLab-only commits. Merge them into GitHub first, then push. The histories are already unified, so a normal push will fast-forward.
 
 **Workflow does not run on forks**
 - The job is guarded with `if: github.repository == 'Daniel-wambua/cyberhub'` so forks do not push to the upstream mirror.
@@ -100,4 +103,4 @@ The GitHub Actions mirror pushes the same commit to GitLab automatically.
 
 - GitHub is the source of truth for code, data and issues.
 - GitLab CI still validates mirrored commits.
-- Do not edit files directly on GitLab; changes there will be overwritten by the next mirror push.
+- Do not edit files directly on GitLab; GitLab-only commits make the mirror fail until they are merged into GitHub.
