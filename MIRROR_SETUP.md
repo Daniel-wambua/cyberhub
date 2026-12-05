@@ -87,6 +87,9 @@ The GitHub Actions mirror pushes the same commit to GitLab automatically.
 **`remote: HTTP Basic: Access denied`**
 - The `GITLAB_TOKEN` secret is missing, expired or lacks `write_repository`.
 
+**`pre-receive hook declined` / protected branch**
+- GitLab may protect `main` and block force pushes. In GitLab, open **Settings → Repository → Protected branches**, allow force push for the mirror account, or unprotect `main` for the initial mirror.
+
 **GitLab is ahead of GitHub**
 - The mirror force-pushes GitHub `main` to GitLab. If the GitLab copy has commits you need, merge them into GitHub first; otherwise they will be overwritten by design.
 
