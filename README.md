@@ -5,7 +5,7 @@
 <br />
 <i>Built with Astro, featuring 738 curated resources with genuine descriptions</i>
 <br />
-<b>🌐 <a href="https://cyberhub.havocsec.dev">cyberhub.</a> | 📦 <a href="https://github.com/Daniel-wambua/cyberhub"><code>Resources</code></a></b> <br />
+<b><a href="https://cyberhub.havocsec.dev">cyberhub.</a> | <a href="https://github.com/Daniel-wambua/cyberhub"><code>Resources</code></a></b> <br />
 </p>
 
 <p align="center">
@@ -130,24 +130,24 @@ Or, to run the development server:
 
 ```mermaid
 flowchart LR
-    A1([🚀 Start<br><sup>Clone repo & install deps</sup>]) --> A2[✏️ Edit <code>src/data/resources.json</code><br><sub>Add your cybersecurity resources</sub>]
-    A2 --> A3[🔗 npm run check-links<br><sub>Validate schema and catch dead links</sub>]
+    A1([Start<br><sup>Clone repo & install deps</sup>]) --> A2[Edit <code>src/data/resources.json</code><br><sub>Add your cybersecurity resources</sub>]
+    A2 --> A3[npm run check-links<br><sub>Validate schema and catch dead links</sub>]
 
     %% PRODUCTION PATH
-    A3 --> PROD[🌐 Production Build]
-    PROD --> B1[📦 npm run build<br><sub>Generate 738 resource pages + site pages</sub>]
-    B1 --> B2[🚀 Deploy <code>./dist</code><br><sub>Upload to Vercel/Netlify/Pages</sub>]
-    B2 --> B3([✅ Live at your domain])
+    A3 --> PROD[Production Build]
+    PROD --> B1[npm run build<br><sub>Generate 738 resource pages + site pages</sub>]
+    B1 --> B2[Deploy <code>./dist</code><br><sub>Upload to Vercel/Netlify/Pages</sub>]
+    B2 --> B3([Live at your domain])
 
     %% DEVELOPMENT PATH
-    A3 --> DEV[💻 Development]
-    DEV --> C1[🧪 npm run dev<br><sub>Start dev server at <code>localhost:4321</code></sub>]
-    C1 --> C2([🔍 View & edit live in browser])
+    A3 --> DEV[Development]
+    DEV --> C1[npm run dev<br><sub>Start dev server at <code>localhost:4321</code></sub>]
+    C1 --> C2([View & edit live in browser])
     
     %% DESCRIPTION UPDATE
-    A3 --> DESC[📝 Update Descriptions]
-    DESC --> D1[🔍 npm run fetch-descriptions<br><sub>Fetch genuine descriptions</sub>]
-    D1 --> D2([✅ Descriptions updated in <code>resources.json</code>])
+    A3 --> DESC[Update Descriptions]
+    DESC --> D1[npm run fetch-descriptions<br><sub>Fetch genuine descriptions</sub>]
+    D1 --> D2([Descriptions updated in <code>resources.json</code>])
 ```
 
 ---
@@ -156,35 +156,35 @@ flowchart LR
 
 ## Features
 
-### 🌓 Dark/Light Mode
+### Dark/Light Mode
 Persistent theme toggle with smooth transitions and localStorage persistence.
 
-### ⭐ Favorites System
+### Favorites System
 Bookmark resources with localStorage persistence. Favorites are keyed by stable slugs, with automatic migration from older numeric IDs.
 
-### 🔎 Search, Sort & Quick Switcher
+### Search, Sort & Quick Switcher
 Tokenized search across titles, descriptions, categories, tags and URLs; A–Z / category / featured sorting; and a `Ctrl/Cmd+K` command palette.
 
-### 🧭 Learning Paths & Collections
+### Learning Paths & Collections
 `/start-here` groups curated resources into beginner-to-advanced paths and targeted collections such as Windows privilege escalation, detection engineering, cloud attack paths and homelab security.
 
-### 📊 Stats & Link Health
+### Stats & Link Health
 `/stats` shows category counts and the latest automated link-check report from `src/data/link-health.json`.
 
-### 📱 Mobile Friendly
+### Mobile Friendly
 Responsive design with mobile filter drawer, focus trap, Esc handling and touch-optimized controls.
 
-### 🎯 SEO Optimized
+### SEO Optimized
 Stable resource slugs, category landing pages, per-resource Open Graph/Twitter cards, canonical URLs, BreadcrumbList JSON-LD, RSS feed and JSON feed.
 
-### 📡 Feeds & API
+### Feeds & API
 - `/feed.xml` — RSS 2.0
 - `/resources.json` — full catalogue JSON
 
-### 📲 Installable PWA
+### Installable PWA
 Web app manifest, icons and an app-shell service worker with network-first navigation.
 
-### 🔒 Security Headers
+### Security Headers
 `vercel.json` sets HSTS, `X-Content-Type-Options`, `X-Frame-Options`, Referrer-Policy, Permissions-Policy and a report-only CSP.
 
 ---
@@ -211,10 +211,10 @@ Web app manifest, icons and an app-shell service worker with network-first navig
 
 ## Screenshot
 
-<h3 align="center">Desktop 🖥️</h3>
+<h3 align="center">Desktop</h3>
 <p align="center"><img width="650" src="https://raw.githubusercontent.com/Daniel-wambua/cyberhub/main/public/laptop.png" alt="Desktop View" /></p>
 
-<h3 align="center">Mobile 📱</h3>
+<h3 align="center">Mobile</h3>
 <p align="center"><img width="350" src="https://raw.githubusercontent.com/Daniel-wambua/cyberhub/main/public/mobile.jpg" alt="Mobile View" /></p>
 
 ---
