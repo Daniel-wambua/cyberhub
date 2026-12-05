@@ -21,11 +21,41 @@ GitHub is now the **primary repository**. GitLab is a read-only mirror so contri
 
 ### 2. Add it to GitHub Actions
 
-1. Open the GitHub repository → **Settings** → **Secrets and variables** → **Actions**.
-2. Add a repository secret named `GITLAB_TOKEN`.
-3. Paste the token.
+Fastest path with GitHub CLI:
+
+```bash
+gh secret set GITLAB_TOKEN --repo Daniel-wambua/cyberhub
+# paste the token when prompted
+```
+
+Or use the web UI: **Settings → Secrets and variables → Actions → New repository secret**, name it `GITLAB_TOKEN`, and paste the token.
 
 The workflow references `secrets.GITLAB_TOKEN`; never commit the token.
+
+### 3. Run the mirror immediately
+
+```bash
+gh workflow run mirror-to-gitlab.yml --repo Daniel-wambua/cyberhub
+gh run watch --repo Daniel-wambua/cyberhub
+```
+
+Then confirm the GitLab `main` commit matches GitHub:
+
+```bash
+git ls-remote https://github.com/Daniel-wambua/cyberhub.git refs/heads/main
+git ls-remote https://gitlab.com/richie-havoc/cyberhub.git refs/heads/main
+```
+
+### Option B: GitLab pull mirroring (no GitHub secret)
+
+If you prefer GitLab to pull from GitHub instead of GitHub pushing to GitLab:
+
+1. Create a GitHub fine-grained token with read access to `Daniel-wambua/cyberhub`.
+2. Open GitLab → `richie-havoc/cyberhub` → **Settings → Repository → Mirroring repositories**.
+3. Add `https://github.com/Daniel-wambua/cyberhub.git`, direction **Pull**, authentication method **Username and password**, username `Daniel-wambua`, password = the GitHub token.
+4. Save and trigger an update.
+
+Use one mechanism, not both. The GitHub Actions workflow is already in the repo; Option B is the fallback if you do not want to store a GitLab token in GitHub.
 
 ### 3. Point your local clone at GitHub
 
