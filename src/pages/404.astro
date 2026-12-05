@@ -1,0 +1,44 @@
+---
+import '../styles/global.css';
+import ThemeToggle from '../components/ThemeToggle.astro';
+import SiteMeta from '../components/SiteMeta.astro';
+import { SITE } from '../lib/site';
+---
+
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <SiteMeta />
+  <title>Page not found — CyberHub</title>
+  <meta name="robots" content="noindex" />
+  <link rel="canonical" href={`${SITE.url}/404`} />
+</head>
+<body class="min-h-screen">
+  <header class="surface sticky top-0 z-40 border-b">
+    <div class="container mx-auto px-4">
+      <div class="flex items-center justify-between h-16">
+        <a href="/" class="flex items-center gap-2.5 group">
+          <svg class="w-7 h-7 text-cyber-blue" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zM12 11.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/>
+          </svg>
+          <span class="text-lg font-extrabold tracking-tight">Cyber<span class="gradient-text">Hub</span></span>
+        </a>
+        <ThemeToggle />
+      </div>
+    </div>
+  </header>
+
+  <main class="container mx-auto px-4 py-24 max-w-2xl text-center">
+    <div class="text-7xl md:text-9xl font-extrabold gradient-text tabular-nums mb-4">404</div>
+    <h1 class="text-2xl md:text-3xl font-extrabold tracking-tight mb-3">That resource moved or never existed.</h1>
+    <p class="text-text-secondary leading-relaxed mb-8">
+      Try the search, browse a category, or tell us about the broken link so we can fix it.
+    </p>
+    <div class="flex flex-wrap items-center justify-center gap-3">
+      <a href="/" class="btn-primary">Back to all resources</a>
+      <a href="/start-here" class="btn-secondary">Start Here</a>
+      <a href="/submit" class="btn-secondary">Report a dead link</a>
+    </div>
+  </main>
+</body>
+</html>

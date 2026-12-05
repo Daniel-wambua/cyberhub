@@ -1,0 +1,48 @@
+name: Add a resource
+description: Suggest a working cybersecurity resource for the catalogue
+title: "[Resource] "
+labels: ["resource"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Resource URL
+      description: The canonical URL (no tracking parameters).
+      placeholder: https://example.com/
+    validations:
+      required: true
+
+  - type: input
+    id: category
+    attributes:
+      label: Category
+      description: The best-fit existing category (for example Pentesting, OSINT, Homelab, Blue Team, Learning).
+      placeholder: Homelab
+    validations:
+      required: true
+
+  - type: input
+    id: title
+    attributes:
+      label: Suggested title
+      description: Short, factual name — no marketing copy.
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Why is it useful?
+      description: One or two sentences explaining what it does and who it helps.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: The link works and is not a duplicate of an existing entry.
+          required: true
+        - label: It is a legitimate resource — no pirated content, credential dumps, doxxing or illegal material.
+          required: true

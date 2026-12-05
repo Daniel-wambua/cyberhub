@@ -1,0 +1,188 @@
+{
+  "lastChecked": "2026-12-05T13:07:23.321Z",
+  "total": 738,
+  "reachable": 738,
+  "blocked": [
+    {
+      "status": 403,
+      "url": "https://university.apisec.ai/library"
+    },
+    {
+      "status": 403,
+      "url": "https://www.darkreading.com"
+    },
+    {
+      "status": 403,
+      "url": "https://thehackernews.com"
+    },
+    {
+      "status": 403,
+      "url": "https://www.openbugbounty.org/"
+    },
+    {
+      "status": 403,
+      "url": "https://www.redstorm.io/program"
+    },
+    {
+      "status": 403,
+      "url": "https://www.kroll.com/en/services/cyber-risk/incident-response-litigation-support/kroll-artifact-parser-extractor-kape"
+    },
+    {
+      "status": 429,
+      "url": "https://shop.hak5.org/products/usb-rubber-ducky"
+    },
+    {
+      "status": 429,
+      "url": "https://shop.hak5.org/products/wifi-pineapple"
+    },
+    {
+      "status": 403,
+      "url": "https://docs.paperless-ngx.com/"
+    },
+    {
+      "status": 403,
+      "url": "https://javascript-minifier.com/"
+    },
+    {
+      "status": 403,
+      "url": "https://labex.io/learn/cybersecurity"
+    },
+    {
+      "status": 403,
+      "url": "https://book.hacktricks.xyz/linux-unix/linux-privilege-escalation-checklist"
+    },
+    {
+      "status": 403,
+      "url": "https://www.joesandbox.com/"
+    },
+    {
+      "status": 403,
+      "url": "https://www.myosint.training/courses/take/introduction-to-osint/lessons/44933398-what-is-osint"
+    },
+    {
+      "status": 403,
+      "url": "https://www.cisco.com/c/en/us/solutions/enterprise-networks/what-is-enterprise-networking.html"
+    },
+    {
+      "status": 403,
+      "url": "https://www.cloudflare.com/learning/security/ddos/glossary/common-ddos-attack-vectors"
+    },
+    {
+      "status": 403,
+      "url": "https://www.cloudflare.com/learning/bots/what-is-a-bot"
+    },
+    {
+      "status": 403,
+      "url": "https://www.cisco.com/c/en/us/products/security/what-is-network-security.html"
+    },
+    {
+      "status": 403,
+      "url": "https://www.cloudflare.com/learning/cdn/what-is-a-cdn"
+    },
+    {
+      "status": 403,
+      "url": "https://www.cloudflare.com/learning/security/threats/what-is-a-web-application-firewall-waf"
+    },
+    {
+      "status": 403,
+      "url": "https://www.cloudflare.com/learning/ddos/what-is-a-ddos-attack"
+    },
+    {
+      "status": 403,
+      "url": "https://www.cloudflare.com/learning/dns/what-is-dns"
+    },
+    {
+      "status": 403,
+      "url": "https://www.cloudflare.com/learning/security/what-is-web-security"
+    },
+    {
+      "status": 403,
+      "url": "https://start.me/p/b5Aow7/asint_collection"
+    },
+    {
+      "status": 403,
+      "url": "https://search.censys.io/"
+    },
+    {
+      "status": 403,
+      "url": "https://start.me/p/1kJKR9/commandergirl-s-suggestions?locale=en"
+    },
+    {
+      "status": 403,
+      "url": "https://www.dehashed.com/"
+    },
+    {
+      "status": 403,
+      "url": "https://epieos.com/"
+    },
+    {
+      "status": 403,
+      "url": "https://www.cisco.com/c/en/us/solutions/small-business/resource-center/networking/networking-basics.html"
+    },
+    {
+      "status": 403,
+      "url": "https://domain.glass/"
+    },
+    {
+      "status": 403,
+      "url": "https://osint.rocks/"
+    },
+    {
+      "status": 403,
+      "url": "https://securitytrails.com/"
+    },
+    {
+      "status": 403,
+      "url": "https://socialcatfish.com/"
+    },
+    {
+      "status": 403,
+      "url": "https://www.tracelabs.org/"
+    },
+    {
+      "status": 403,
+      "url": "https://usersearch.org/"
+    },
+    {
+      "status": 464,
+      "url": "https://whatsmyname.app/"
+    },
+    {
+      "status": 403,
+      "url": "https://book.hacktricks.xyz/windows/checklist-windows-privilege-escalation"
+    },
+    {
+      "status": "ETIMEDOUT",
+      "url": "https://lens.google.com/"
+    },
+    {
+      "status": 403,
+      "url": "https://book.hacktricks.xyz/windows/windows-local-privilege-escalation"
+    },
+    {
+      "status": 403,
+      "url": "https://www.akamai.com/infectionmonkey"
+    },
+    {
+      "status": 403,
+      "url": "https://www.iso.org/isoiec-27001-information-security-management.html"
+    },
+    {
+      "status": 429,
+      "url": "https://grep.app/search"
+    },
+    {
+      "status": 403,
+      "url": "https://vuldb.com/"
+    },
+    {
+      "status": 403,
+      "url": "https://securityheaders.com/"
+    },
+    {
+      "status": 403,
+      "url": "https://secure-cookie.io/"
+    }
+  ],
+  "failures": []
+}

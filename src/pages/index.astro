@@ -1,0 +1,534 @@
+---
+import '../styles/global.css';
+import ResourceCard from '../components/ResourceCard.astro';
+import SearchBar from '../components/SearchBar.astro';
+import CategoryFilter from '../components/CategoryFilter.astro';
+import ThemeToggle from '../components/ThemeToggle.astro';
+import MobileFilterDrawer from '../components/MobileFilterDrawer.astro';
+import CommandPalette from '../components/CommandPalette.astro';
+import SiteMeta from '../components/SiteMeta.astro';
+import health from '../data/link-health.json';
+import { SITE, formatDate } from '../lib/site';
+
+interface Resource {
+  id: number;
+  slug: string;
+  title: string;
+  url: string;
+  description: string;
+  category: string;
+  favicon?: string;
+  tags?: string[];
+  lastUpdated?: string;
+  verified?: boolean;
+  featured?: boolean;
+}
+
+// Load resources
+let resources: Resource[] = [];
+try {
+  const resourcesModule = await import('../data/resources.json');
+  resources = (resourcesModule.default || []) as Resource[];
+
+  resources.sort((a, b) => {
+    if (a.featured && !b.featured) return -1;
+    if (!a.featured && b.featured) return 1;
+    if (a.category !== b.category) return a.category.localeCompare(b.category);
+    return a.title.localeCompare(b.title);
+  });
+} catch {
+  console.warn('resources.json not found - using empty array');
+}
+
+const categoryCount = resources.reduce((acc, r) => {
+  acc[r.category] = (acc[r.category] || 0) + 1;
+  return acc;
+}, {} as Record<string, number>);
+
+const categories = Object.keys(categoryCount).sort();
+const checkedAt = formatDate(health.lastChecked);
+
+const lastSync = resources.length > 0
+  ? new Date(Math.max(...resources.map(r => new Date(r.lastUpdated || 0).getTime()))).toLocaleDateString()
+  : 'Never';
+---
+
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <SiteMeta />
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FDKYW3KLD4"></script>
+  <script is:inline>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-FDKYW3KLD4');
+  </script>
+
+  <title>CyberHub - Curated Cybersecurity Resources & Tools</title>
+  <meta name="title" content="CyberHub - Curated Cybersecurity Resources & Tools" />
+  <meta name="description" content="Comprehensive collection of cybersecurity resources, tools, blogs, CTFs, and learning platforms. Find the best pentesting tools, OSINT frameworks, malware analysis platforms, and more." />
+  <meta name="keywords" content="cybersecurity, pentesting, hacking, CTF, OSINT, malware analysis, bug bounty, security tools, cyber security resources" />
+  <meta name="author" content="Havoc" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CyberHub" />
+  <meta property="og:url" content="https://cyberhub.havocsec.dev/" />
+  <meta property="og:title" content="CyberHub - Curated Cybersecurity Resources & Tools" />
+  <meta property="og:description" content="Comprehensive collection of cybersecurity resources, tools, blogs, CTFs, and learning platforms." />
+  <meta property="og:image" content="https://cyberhub.havocsec.dev/og-image.png" />
+  <meta property="og:image:alt" content="CyberHub — curated cybersecurity resources" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://cyberhub.havocsec.dev/" />
+  <meta name="twitter:title" content="CyberHub - Curated Cybersecurity Resources & Tools" />
+  <meta name="twitter:description" content="Comprehensive collection of cybersecurity resources, tools, blogs, CTFs, and learning platforms." />
+  <meta name="twitter:image" content="https://cyberhub.havocsec.dev/og-image.png" />
+
+  <link rel="canonical" href="https://cyberhub.havocsec.dev/" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+  <!-- Prevent theme flash -->
+  <script is:inline>
+    (function () {
+      let t = 'dark';
+      try { t = localStorage.getItem('theme') || 'dark'; } catch {}
+      document.documentElement.classList.remove('dark', 'light');
+      document.documentElement.classList.add(t);
+    })();
+  </script>
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "CyberHub",
+      "description": "Curated cybersecurity resources and tools",
+      "url": "https://cyberhub.havocsec.dev/",
+      "author": { "@type": "Person", "name": "Havoc", "url": "https://havocsec.dev" },
+      "publisher": {
+        "@type": "Organization",
+        "name": "CyberHub",
+        "logo": { "@type": "ImageObject", "url": "https://cyberhub.havocsec.dev/favicon.svg" }
+      }
+    }
+  </script>
+</head>
+<body>
+  <MobileFilterDrawer categories={categories} />
+  <CommandPalette />
+
+  <!-- ── Header ─────────────────────────────────────────── -->
+  <header class="surface sticky top-0 z-40 border-b">
+    <div class="container mx-auto px-4">
+      <div class="flex items-center justify-between gap-4 h-16">
+        <a href="/" class="flex items-center gap-2.5 flex-shrink-0 group">
+          <div class="relative">
+            <svg class="w-8 h-8 text-cyber-blue transition-transform group-hover:scale-105" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zM12 11.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/>
+            </svg>
+            <span class="absolute inset-0 blur-lg bg-cyber-blue/30 -z-10"></span>
+          </div>
+          <div class="leading-none">
+            <h1 class="text-lg font-extrabold tracking-tight">
+              Cyber<span class="gradient-text">Hub</span>
+            </h1>
+            <p class="text-[11px] text-text-muted font-mono mt-0.5 hidden sm:block">security knowledge base</p>
+          </div>
+        </a>
+
+        <div class="flex-1 max-w-lg hidden sm:block">
+          <SearchBar />
+        </div>
+
+        <nav class="hidden lg:flex items-center gap-4 text-xs font-semibold text-text-secondary" aria-label="Site">
+          <a href="/start-here" class="hover:text-cyber-blue transition-colors">Start Here</a>
+          <a href="/stats" class="hover:text-cyber-blue transition-colors">Stats</a>
+          <a href="/submit" class="hover:text-cyber-blue transition-colors">Submit</a>
+        </nav>
+
+        <div class="flex items-center gap-1.5">
+          <a
+            href="https://github.com/Daniel-wambua/cyberhub"
+            target="_blank" rel="noopener noreferrer"
+            class="w-10 h-10 rounded-lg flex items-center justify-center text-text-secondary hover:text-text-primary hover:bg-dark-hover transition-colors"
+            aria-label="GitHub Repository"
+          >
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+            </svg>
+          </a>
+          <ThemeToggle />
+        </div>
+      </div>
+
+      <!-- Mobile search -->
+      <div class="sm:hidden pb-3">
+        <SearchBar />
+      </div>
+    </div>
+  </header>
+
+  <!-- ── Hero ───────────────────────────────────────────── -->
+  <section class="relative overflow-hidden border-b border-dark-border">
+    <div class="container mx-auto px-4 py-12 md:py-16 text-center relative z-10">
+      
+      <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight mb-4">
+        The <span class="gradient-text">cybersecurity</span> toolkit,<br class="hidden md:block" />
+        all in one place.
+      </h2>
+      <p class="text-text-secondary max-w-2xl mx-auto text-base md:text-lg leading-relaxed">
+        A hand-picked collection of the best tools, labs, CTFs, and learning platforms
+        for hackers, pentesters, and security researchers.
+      </p>
+
+      <div class="flex flex-wrap items-center justify-center gap-3 mt-8">
+        <a href="/start-here" class="btn-primary flex items-center gap-2">
+          Start learning
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+        </a>
+        <button id="random-resource" type="button" class="btn-secondary flex items-center gap-2">
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/>
+          </svg>
+          Surprise me
+        </button>
+        <button id="open-palette" type="button" class="btn-secondary flex items-center gap-2">
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+          Quick search <kbd class="text-[10px] font-mono opacity-70">⌘K</kbd>
+        </button>
+      </div>
+
+      <!-- Stats -->
+      <div class="flex items-center justify-center gap-8 md:gap-12 mt-10">
+        <div class="text-center">
+          <div class="text-2xl md:text-3xl font-extrabold gradient-text tabular-nums">{resources.length}</div>
+          <div class="text-xs text-text-muted uppercase tracking-wider mt-1">Resources</div>
+        </div>
+        <div class="w-px h-10 bg-dark-border"></div>
+        <div class="text-center">
+          <div class="text-2xl md:text-3xl font-extrabold text-text-primary tabular-nums">{categories.length}</div>
+          <div class="text-xs text-text-muted uppercase tracking-wider mt-1">Categories</div>
+        </div>
+        <div class="w-px h-10 bg-dark-border"></div>
+        <div class="text-center">
+          <div class="text-2xl md:text-3xl font-extrabold text-emerald-400 tabular-nums">{health.reachable}</div>
+          <div class="text-xs text-text-muted uppercase tracking-wider mt-1">Links checked {checkedAt}</div>
+        </div>
+      </div>
+    </div>
+    <!-- decorative grid -->
+    <div class="absolute inset-0 -z-0 opacity-[0.15]" style="background-image: linear-gradient(rgba(0,217,255,0.4) 1px, transparent 1px), linear-gradient(90deg, rgba(0,217,255,0.4) 1px, transparent 1px); background-size: 48px 48px; mask-image: radial-gradient(ellipse 60% 60% at 50% 0%, black, transparent);"></div>
+  </section>
+
+  <!-- ── Main ───────────────────────────────────────────── -->
+  <main class="container mx-auto px-4 py-8">
+    <div class="flex gap-6">
+      <!-- Sidebar Categories (lg+) -->
+      <aside class="hidden lg:block w-56 flex-shrink-0">
+        <div class="sticky top-20 max-h-[calc(100vh-6rem)] overflow-y-auto pr-2 sidebar-scroll">
+          <h3 class="text-xs font-semibold text-text-muted uppercase tracking-wider mb-3 px-2">Categories</h3>
+          <nav class="space-y-0.5">
+            <button data-category="all" class="sidebar-btn active" aria-pressed="true">
+              <svg class="w-3.5 h-3.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+              <span class="truncate">All</span>
+              <span class="ml-auto text-xs text-text-muted tabular-nums">{resources.length}</span>
+            </button>
+            <button id="sidebar-favorites" class="sidebar-btn" aria-pressed="false">
+              <svg class="w-3.5 h-3.5 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"/></svg>
+              <span class="truncate">Favorites</span>
+            </button>
+            <div class="h-px bg-dark-border my-2"></div>
+            {categories.map(c => (
+              <button data-category={c} class="sidebar-btn" aria-pressed="false">
+                <span class="truncate">{c}</span>
+                <span class="ml-auto text-xs text-text-muted tabular-nums">{categoryCount[c]}</span>
+              </button>
+            ))}
+          </nav>
+        </div>
+      </aside>
+
+      <!-- Content area -->
+      <div class="flex-1 min-w-0">
+        <!-- Horizontal scrollable filter (md only, hidden on lg where sidebar shows) -->
+        <div class="mb-5 hidden md:block lg:hidden">
+          <CategoryFilter categories={categories.map(c => `${c} (${categoryCount[c]})`)} />
+        </div>
+
+        <div class="flex items-center justify-between gap-3 mb-5">
+          <h3 class="text-sm font-semibold text-text-secondary uppercase tracking-wider">
+            <span id="resultsLabel">All Resources</span>
+            <span id="resultsCount" class="text-text-muted font-normal">· {resources.length}</span>
+          </h3>
+          <label class="flex items-center gap-2 text-xs text-text-muted">
+            <span class="hidden sm:inline">Sort</span>
+            <select id="sortSelect" class="bg-dark-raised border border-dark-border rounded-lg px-2.5 py-1.5 text-xs text-text-secondary focus:outline-none focus:border-cyber-blue/60">
+              <option value="featured">Featured first</option>
+              <option value="title">A → Z</option>
+              <option value="category">Category</option>
+            </select>
+          </label>
+        </div>
+
+        <!-- Resources Grid -->
+        <div id="resourcesGrid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
+          {resources.map(resource => (
+            <div
+              data-category={resource.category}
+              data-title={resource.title.toLowerCase()}
+              data-description={(resource.description || '').toLowerCase()}
+              data-tags={(resource.tags || []).join(' ').toLowerCase()}
+              data-url={resource.url.toLowerCase()}
+              data-slug={resource.slug}
+              data-featured={resource.featured ? '1' : '0'}
+            >
+              <ResourceCard {...resource} />
+            </div>
+          ))}
+        </div>
+
+        <!-- No Results -->
+        <div id="noResults" class="hidden text-center py-20">
+          <div class="w-16 h-16 mx-auto rounded-2xl bg-dark-raised border border-dark-border flex items-center justify-center mb-4">
+            <svg class="w-8 h-8 text-text-muted" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-semibold text-text-primary mb-1">No results found</h3>
+          <p class="text-text-secondary text-sm">Try a different search term or category.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ── Footer ─────────────────────────────────────────── -->
+  <footer class="border-t border-dark-border mt-12 bg-dark-surface/30">
+    <div class="container mx-auto px-4 py-10">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Brand -->
+        <div>
+          <div class="flex items-center gap-2 mb-3">
+            <svg class="w-6 h-6 text-cyber-blue" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zM12 11.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/>
+            </svg>
+            <span class="text-base font-extrabold">Cyber<span class="gradient-text">Hub</span></span>
+          </div>
+          <p class="text-sm text-text-muted leading-relaxed">
+            A curated knowledge base of {resources.length}+ cybersecurity resources for hackers, pentesters, and security researchers.
+          </p>
+        </div>
+
+        <!-- Links -->
+        <div>
+          <h4 class="text-xs font-semibold text-text-muted uppercase tracking-wider mb-3">Links</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="/start-here" class="text-text-secondary hover:text-cyber-blue transition-colors">Start Here &amp; Collections</a></li>
+            <li><a href="/stats" class="text-text-secondary hover:text-cyber-blue transition-colors">Stats &amp; Link Health</a></li>
+            <li><a href="/submit" class="text-text-secondary hover:text-cyber-blue transition-colors">Submit a resource</a></li>
+            <li><a href={SITE.github} target="_blank" rel="noopener noreferrer" class="text-text-secondary hover:text-cyber-blue transition-colors">GitHub Repository</a></li>
+            <li><a href="https://havocsec.dev" target="_blank" rel="noopener noreferrer" class="text-text-secondary hover:text-cyber-blue transition-colors">Havoc's Blog</a></li>
+            <li><a href="https://guns.lol/0xhavoc" target="_blank" rel="noopener noreferrer" class="text-text-secondary hover:text-cyber-blue transition-colors">All Socials</a></li>
+          </ul>
+        </div>
+
+        <!-- Info -->
+        <div>
+          <h4 class="text-xs font-semibold text-text-muted uppercase tracking-wider mb-3">Info</h4>
+          <ul class="space-y-2 text-sm text-text-muted">
+            <li>Last updated: <span class="text-text-secondary">{lastSync}</span></li>
+            <li>{categories.length} categories · {resources.length} resources</li>
+            <li>Built with Astro + Tailwind</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bottom bar -->
+      <div class="border-t border-dark-border mt-8 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-text-muted">
+        <span>&copy; {new Date().getFullYear()} CyberHub. Open source and community-driven.</span>
+        <span class="flex items-center gap-1.5">
+          Built by
+          <a href="https://guns.lol/0xhavoc" target="_blank" rel="noopener noreferrer" class="font-semibold gradient-text hover:opacity-80 transition-opacity">Havoc</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <style>
+    .sidebar-btn {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      width: 100%;
+      padding: 0.4rem 0.5rem;
+      border-radius: 0.5rem;
+      font-size: 0.8125rem;
+      font-weight: 500;
+      color: var(--text-sec, #8b949e);
+      transition: all 0.15s;
+    }
+    .sidebar-btn:hover { background: rgba(22, 32, 50, 0.8); color: #e6edf3; }
+    .sidebar-btn.active {
+      background: linear-gradient(135deg, rgba(0, 217, 255, 0.12), rgba(124, 58, 237, 0.08));
+      color: #00d9ff;
+      font-weight: 600;
+    }
+    .sidebar-scroll::-webkit-scrollbar { width: 4px; }
+    .sidebar-scroll::-webkit-scrollbar-thumb { background: #1e2d3d; border-radius: 4px; }
+    :global(html.light) .sidebar-btn { color: #6b7280; }
+    :global(html.light) .sidebar-btn:hover { background: #f3f4f6; color: #111827; }
+    :global(html.light) .sidebar-btn.active { background: rgba(0, 180, 216, 0.08); color: #0891b2; }
+  </style>
+
+  <script>
+    let currentCategory = 'all';
+    let currentSearch = '';
+    let sortMode = 'featured';
+
+    function stripCount(cat: string) {
+      return cat.replace(/\s*\(\d+\)\s*$/, '');
+    }
+
+    function getFavorites(): Record<string, boolean> {
+      try { return JSON.parse(localStorage.getItem('favorites') || '{}'); } catch { return {}; }
+    }
+
+    function syncSidebarActive(activeCat: string) {
+      document.querySelectorAll('.sidebar-btn').forEach(btn => {
+        const btnCat = (btn as HTMLElement).dataset.category;
+        const active = btnCat === activeCat || (btn.id === 'sidebar-favorites' && activeCat === 'favorites');
+        btn.classList.toggle('active', active);
+        btn.setAttribute('aria-pressed', String(active));
+      });
+    }
+
+    const searchAliases: Record<string, string> = {
+      privesc: 'privilege',
+      priv: 'privilege',
+      k8s: 'kubernetes',
+      'ci/cd': 'devsecops',
+      ad: 'active directory',
+      iam: 'identity',
+      cves: 'cve',
+    };
+
+    function filterResources() {
+      const cards = document.querySelectorAll('#resourcesGrid > div');
+      const noResults = document.getElementById('noResults');
+      const resultsCount = document.getElementById('resultsCount');
+      const resultsLabel = document.getElementById('resultsLabel');
+      const tokens = currentSearch.split(/\s+/).filter(Boolean);
+      const favorites = getFavorites();
+      const activeCat = stripCount(currentCategory);
+      let visibleCount = 0;
+
+      cards.forEach(card => {
+        const el = card as HTMLElement;
+        const category = el.dataset.category || '';
+        const slug = el.dataset.slug || '';
+        const haystack = [
+          el.dataset.title || '',
+          el.dataset.description || '',
+          el.dataset.tags || '',
+          el.dataset.url || '',
+          category.toLowerCase(),
+        ].join(' ');
+
+        const matchesCategory =
+          activeCat === 'all' ||
+          category === activeCat ||
+          (activeCat === 'favorites' && !!favorites[slug]);
+
+        const matchesSearch = tokens.every(raw => haystack.includes(searchAliases[raw] || raw));
+
+        if (matchesCategory && matchesSearch) {
+          el.style.display = 'block';
+          visibleCount++;
+        } else {
+          el.style.display = 'none';
+        }
+      });
+
+      if (noResults) noResults.style.display = visibleCount === 0 ? 'block' : 'none';
+      if (resultsCount) resultsCount.textContent = `· ${visibleCount}`;
+      if (resultsLabel) {
+        resultsLabel.textContent = currentSearch
+          ? `Results for "${currentSearch}"`
+          : activeCat === 'all' ? 'All Resources'
+          : activeCat === 'favorites' ? 'Favorites'
+          : activeCat;
+      }
+
+      document.dispatchEvent(new CustomEvent('searchComplete'));
+    }
+
+    function sortCards() {
+      const grid = document.getElementById('resourcesGrid');
+      if (!grid) return;
+      const cards = Array.from(grid.children) as HTMLElement[];
+      cards.sort((a, b) => {
+        if (sortMode === 'title') return (a.dataset.title || '').localeCompare(b.dataset.title || '');
+        if (sortMode === 'category') {
+          return (a.dataset.category || '').localeCompare(b.dataset.category || '')
+            || (a.dataset.title || '').localeCompare(b.dataset.title || '');
+        }
+        const featured = Number(b.dataset.featured || 0) - Number(a.dataset.featured || 0);
+        return featured
+          || (a.dataset.category || '').localeCompare(b.dataset.category || '')
+          || (a.dataset.title || '').localeCompare(b.dataset.title || '');
+      });
+      const fragment = document.createDocumentFragment();
+      cards.forEach(card => fragment.appendChild(card));
+      grid.appendChild(fragment);
+    }
+
+    function setCategory(cat: string) {
+      currentCategory = cat;
+      syncSidebarActive(stripCount(cat));
+      filterResources();
+    }
+
+    // Sidebar buttons
+    const sidebarBtns = document.querySelectorAll('.sidebar-btn');
+
+    sidebarBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const cat = (btn as HTMLElement).dataset.category || 'all';
+        setCategory(cat);
+        window.dispatchEvent(new CustomEvent('categoryChange', { detail: cat }));
+      });
+    });
+
+    // External category changes (from mobile drawer or horizontal filter)
+    window.addEventListener('categoryChange', ((e: CustomEvent) => {
+      setCategory(e.detail);
+    }) as EventListener);
+
+    document.addEventListener('favoritesChanged', () => {
+      if (stripCount(currentCategory) === 'favorites') filterResources();
+    });
+
+    window.addEventListener('search', ((e: CustomEvent) => {
+      currentSearch = e.detail;
+      filterResources();
+    }) as EventListener);
+
+    document.getElementById('sortSelect')?.addEventListener('change', (e) => {
+      sortMode = (e.target as HTMLSelectElement).value;
+      sortCards();
+      filterResources();
+    });
+
+    document.getElementById('random-resource')?.addEventListener('click', () => {
+      const cards = Array.from(document.querySelectorAll('#resourcesGrid > div')) as HTMLElement[];
+      const pick = cards[Math.floor(Math.random() * cards.length)];
+      const url = pick?.dataset.url;
+      if (url) window.open(url, '_blank', 'noopener');
+    });
+
+    sortCards();
+    filterResources();
+  </script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+stages:
+  - validate
+
+validate:
+  stage: validate
+  image: node:24
+  cache:
+    key:
+      files:
+        - package-lock.json
+    paths:
+      - node_modules/
+  script:
+    - npm ci
+    - npm run check-links -- --no-http
+    - npm run build
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+    - if: '$CI_COMMIT_BRANCH == "main"'

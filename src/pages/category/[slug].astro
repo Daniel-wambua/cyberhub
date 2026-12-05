@@ -1,0 +1,119 @@
+---
+import '../../styles/global.css';
+import resources from '../../data/resources.json';
+import ResourceCard from '../../components/ResourceCard.astro';
+import ThemeToggle from '../../components/ThemeToggle.astro';
+import SiteMeta from '../../components/SiteMeta.astro';
+import { SITE, categorySlug, categoryHref } from '../../lib/site';
+
+export async function getStaticPaths() {
+  const groups = new Map<string, typeof resources>();
+  for (const resource of resources) {
+    const slug = categorySlug(resource.category);
+    if (!groups.has(slug)) groups.set(slug, []);
+    groups.get(slug)!.push(resource);
+  }
+  return Array.from(groups.entries()).map(([slug, items]) => ({
+    params: { slug },
+    props: { category: items[0].category, items },
+  }));
+}
+
+const { category, items } = Astro.props;
+const sorted = [...items].sort((a, b) => {
+  if (a.featured && !b.featured) return -1;
+  if (!a.featured && b.featured) return 1;
+  return a.title.localeCompare(b.title);
+});
+const canonicalUrl = `${SITE.url}${categoryHref(category)}`;
+---
+
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <SiteMeta />
+  <title>{category} Resources — CyberHub</title>
+  <meta name="description" content={`${items.length} curated ${category} cybersecurity resources, tools and learning platforms.`} />
+  <link rel="canonical" href={canonicalUrl} />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CyberHub" />
+  <meta property="og:url" content={canonicalUrl} />
+  <meta property="og:title" content={`${category} Resources — CyberHub`} />
+  <meta property="og:description" content={`${items.length} curated ${category} cybersecurity resources.`} />
+  <meta property="og:image" content={`${SITE.url}/og-image.png`} />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={`${category} Resources — CyberHub`} />
+  <meta name="twitter:description" content={`${items.length} curated ${category} cybersecurity resources.`} />
+  <meta name="twitter:image" content={`${SITE.url}/og-image.png`} />
+  <script type="application/ld+json" set:html={JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: `${category} Resources`,
+    description: `${items.length} curated ${category} cybersecurity resources.`,
+    url: canonicalUrl,
+    isPartOf: { '@type': 'WebSite', name: 'CyberHub', url: SITE.url },
+    mainEntity: {
+      '@type': 'ItemList',
+      numberOfItems: items.length,
+      itemListElement: sorted.map((r, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        name: r.title,
+        url: `${SITE.url}/resource/${r.slug}`,
+      })),
+    },
+  })} />
+</head>
+<body class="min-h-screen">
+  <header class="surface sticky top-0 z-40 border-b">
+    <div class="container mx-auto px-4">
+      <div class="flex items-center justify-between h-16">
+        <a href="/" class="flex items-center gap-2.5 group">
+          <svg class="w-7 h-7 text-cyber-blue" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zM12 11.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/>
+          </svg>
+          <span class="text-lg font-extrabold tracking-tight">Cyber<span class="gradient-text">Hub</span></span>
+        </a>
+        <div class="hidden sm:flex items-center gap-4 text-sm text-text-secondary">
+          <a href="/start-here" class="hover:text-cyber-blue transition-colors">Start Here</a>
+          <a href="/stats" class="hover:text-cyber-blue transition-colors">Stats</a>
+          <a href="/submit" class="hover:text-cyber-blue transition-colors">Submit</a>
+        </div>
+        <ThemeToggle />
+      </div>
+    </div>
+  </header>
+
+  <main class="container mx-auto px-4 py-10">
+    <nav class="flex items-center gap-2 text-sm text-text-muted mb-5" aria-label="Breadcrumb">
+      <a href="/" class="hover:text-cyber-blue transition-colors">Home</a>
+      <span aria-hidden="true">/</span>
+      <span class="text-text-secondary">{category}</span>
+    </nav>
+
+    <div class="flex flex-wrap items-end justify-between gap-3 mb-8">
+      <div>
+        <h1 class="text-3xl md:text-4xl font-extrabold tracking-tight mb-2">{category}</h1>
+        <p class="text-text-secondary">{items.length} curated resources in this category.</p>
+      </div>
+      <a href="/" class="btn-secondary">← All resources</a>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
+      {sorted.map((item) => <ResourceCard {...item} />)}
+    </div>
+  </main>
+
+  <footer class="border-t border-dark-border mt-12 py-8">
+    <div class="container mx-auto px-4 flex flex-wrap items-center justify-between gap-3 text-xs text-text-muted">
+      <span>&copy; {new Date().getFullYear()} CyberHub. Open source and community-driven.</span>
+      <div class="flex flex-wrap gap-4">
+        <a href="/start-here" class="hover:text-cyber-blue transition-colors">Start Here</a>
+        <a href="/stats" class="hover:text-cyber-blue transition-colors">Stats</a>
+        <a href="/submit" class="hover:text-cyber-blue transition-colors">Submit a resource</a>
+        <a href={SITE.github} target="_blank" rel="noopener noreferrer" class="hover:text-cyber-blue transition-colors">GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

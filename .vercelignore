@@ -1,0 +1,13 @@
+node_modules
+.git
+.gitignore
+.vscode
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
+bookmarks_10_11_25.html
+check-progress.sh
+DESCRIPTION_FETCHING.md
+SETUP_COMPLETE.md

@@ -1,0 +1,245 @@
+{
+  "paths": [
+    {
+      "slug": "beginner-pentester",
+      "title": "Beginner → Pentester",
+      "description": "Start with guided labs, learn the web fundamentals, then move into real tooling and machines.",
+      "level": "Beginner to intermediate",
+      "resources": [
+        "https://tryhackme.com/",
+        "https://overthewire.org/",
+        "https://portswigger.net/web-security",
+        "https://owasp.org/www-project-web-security-testing-guide/",
+        "https://hacktricks.wiki/en/index.html",
+        "https://github.com/danielmiessler/SecLists",
+        "https://nmap.org/",
+        "https://portswigger.net/burp",
+        "https://github.com/sqlmapproject/sqlmap",
+        "https://github.com/projectdiscovery/nuclei",
+        "https://www.hackthebox.com/"
+      ]
+    },
+    {
+      "slug": "blue-team-soc",
+      "title": "Blue Team / SOC",
+      "description": "Build detection, investigation and incident-response skills with hands-on defensive labs and open-source tooling.",
+      "level": "Beginner to intermediate",
+      "resources": [
+        "https://letsdefend.io/",
+        "https://blueteamlabs.online/",
+        "https://cyberdefenders.org/",
+        "https://wazuh.com",
+        "https://github.com/SigmaHQ/sigma",
+        "https://github.com/elastic/detection-rules",
+        "https://github.com/Yamato-Security/hayabusa",
+        "https://github.com/WithSecureOpenSource/chainsaw",
+        "https://securityonionsolutions.com/",
+        "https://zeek.org/",
+        "https://suricata.io/",
+        "https://attack.mitre.org/"
+      ]
+    },
+    {
+      "slug": "homelab-builder",
+      "title": "Homelab Builder",
+      "description": "Go from one server to a secure, remotely accessible, backed-up homelab.",
+      "level": "Beginner to advanced",
+      "resources": [
+        "https://www.proxmox.com/en/products/proxmox-virtual-environment/overview",
+        "https://docs.docker.com/",
+        "https://docs.docker.com/compose/",
+        "https://www.portainer.io/",
+        "https://www.truenas.com/",
+        "https://tailscale.com/",
+        "https://pi-hole.net/",
+        "https://nginxproxymanager.com/",
+        "https://github.com/dani-garcia/vaultwarden",
+        "https://github.com/louislam/uptime-kuma",
+        "https://restic.net/",
+        "https://wiki.serversatho.me/"
+      ]
+    },
+    {
+      "slug": "exploit-development",
+      "title": "Exploit Development",
+      "description": "Learn binary exploitation from memory corruption fundamentals through ROP, heap techniques and kernel research.",
+      "level": "Intermediate to advanced",
+      "resources": [
+        "https://pwn.college",
+        "https://guyinatuxedo.github.io/",
+        "https://github.com/shellphish/how2heap",
+        "https://ropemporium.com/",
+        "https://github.com/Gallopsled/pwntools",
+        "https://github.com/hugsy/gef",
+        "https://github.com/pwndbg/pwndbg",
+        "https://ctf-wiki.org/",
+        "https://github.com/xairy/linux-kernel-exploitation",
+        "https://shell-storm.org/"
+      ]
+    },
+    {
+      "slug": "osint-investigator",
+      "title": "OSINT Investigator",
+      "description": "Learn structured open-source intelligence collection, verification and people/domain investigation.",
+      "level": "Beginner to advanced",
+      "resources": [
+        "https://bellingcat.gitbook.io/toolkit",
+        "https://osintframework.com/",
+        "https://whatsmyname.app/",
+        "https://github.com/sherlock-project/sherlock",
+        "https://github.com/soxoj/maigret",
+        "https://shodan.io/",
+        "https://search.censys.io/",
+        "https://epieos.com/",
+        "https://github.com/mxrch/GHunt",
+        "https://gralhix.com/list-of-osint-exercises/",
+        "https://web-check.xyz/",
+        "https://www.tracelabs.org/"
+      ]
+    },
+    {
+      "slug": "ai-security",
+      "title": "AI Security",
+      "description": "Understand LLM risks, red-team models and build guardrails for AI-powered applications.",
+      "level": "Intermediate",
+      "resources": [
+        "https://genai.owasp.org/llm-top-10/",
+        "https://atlas.mitre.org/",
+        "https://github.com/NVIDIA/garak",
+        "https://github.com/Azure/PyRIT",
+        "https://github.com/promptfoo/promptfoo",
+        "https://github.com/protectai/llm-guard",
+        "https://incidentdatabase.ai/",
+        "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/red-teaming",
+        "https://huggingface.co/",
+        "https://openwebui.com/"
+      ]
+    }
+  ],
+  "collections": [
+    {
+      "slug": "windows-privilege-escalation",
+      "title": "Windows Privilege Escalation",
+      "description": "Enumeration, credential access, token abuse and post-exploitation tooling for Windows targets.",
+      "resources": [
+        "https://github.com/carlospolop/PEASS-ng",
+        "https://github.com/GhostPack/Seatbelt",
+        "https://github.com/PowerShellMafia/PowerSploit",
+        "https://lolbas-project.github.io/#",
+        "https://book.hacktricks.xyz/windows/windows-local-privilege-escalation",
+        "https://github.com/GhostPack",
+        "https://github.com/Flangvik/SharpCollection",
+        "https://github.com/redcanaryco/atomic-red-team",
+        "https://github.com/SpecterOps/BloodHound",
+        "https://github.com/Pennyw0rth/NetExec"
+      ]
+    },
+    {
+      "slug": "detection-engineering",
+      "title": "Detection Engineering",
+      "description": "Write, test and operationalize detections across endpoint, network and cloud telemetry.",
+      "resources": [
+        "https://github.com/SigmaHQ/sigma",
+        "https://github.com/elastic/detection-rules",
+        "https://github.com/Yamato-Security/hayabusa",
+        "https://github.com/WithSecureOpenSource/chainsaw",
+        "https://wazuh.com",
+        "https://securityonionsolutions.com/",
+        "https://zeek.org/",
+        "https://suricata.io/",
+        "https://github.com/redcanaryco/atomic-red-team",
+        "https://attack.mitre.org/",
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      ]
+    },
+    {
+      "slug": "cloud-attack-paths",
+      "title": "Cloud Attack Paths",
+      "description": "Enumerate cloud identities and resources, find privilege-escalation paths and practice in vulnerable labs.",
+      "resources": [
+        "https://github.com/nccgroup/ScoutSuite",
+        "https://github.com/prowler-cloud/prowler",
+        "https://github.com/RhinoSecurityLabs/pacu",
+        "https://github.com/RhinoSecurityLabs/cloudgoat",
+        "https://github.com/initstring/cloud_enum",
+        "https://steampipe.io/",
+        "https://github.com/cartography-cncf/cartography",
+        "http://flaws.cloud/",
+        "https://aws.amazon.com/security-hub/",
+        "https://cloud.google.com/security/products/security-command-center"
+      ]
+    },
+    {
+      "slug": "homelab-security",
+      "title": "Homelab Security",
+      "description": "Harden a self-hosted environment with identity, remote access, DNS filtering, monitoring and backups.",
+      "resources": [
+        "https://www.proxmox.com/en/products/proxmox-virtual-environment/overview",
+        "https://tailscale.com/",
+        "https://headscale.net/",
+        "https://pi-hole.net/",
+        "https://adguard.com/en/adguard-home/overview.html",
+        "https://www.authelia.com/",
+        "https://goauthentik.io/",
+        "https://github.com/dani-garcia/vaultwarden",
+        "https://wazuh.com",
+        "https://securityonionsolutions.com/",
+        "https://github.com/louislam/uptime-kuma",
+        "https://restic.net/"
+      ]
+    },
+    {
+      "slug": "web-app-pentesting",
+      "title": "Web App Pentesting",
+      "description": "A practical toolkit for testing authentication, authorization, injection, APIs and modern web surfaces.",
+      "resources": [
+        "https://portswigger.net/web-security",
+        "https://hacktricks.wiki/en/index.html",
+        "https://owasp.org/www-project-web-security-testing-guide/",
+        "https://owasp.org/www-project-top-ten",
+        "https://portswigger.net/burp",
+        "https://www.zaproxy.org/",
+        "https://github.com/sqlmapproject/sqlmap",
+        "https://github.com/ffuf/ffuf",
+        "https://github.com/projectdiscovery/nuclei",
+        "https://github.com/swisskyrepo/PayloadsAllTheThings",
+        "https://github.com/danielmiessler/SecLists",
+        "https://owasp.org/www-project-juice-shop/"
+      ]
+    },
+    {
+      "slug": "malware-analysis",
+      "title": "Malware Analysis",
+      "description": "Static and dynamic analysis tooling for suspicious files, Windows binaries and network artifacts.",
+      "resources": [
+        "https://www.virustotal.com/gui/",
+        "https://tria.ge/",
+        "https://www.hybrid-analysis.com/",
+        "https://analyze.intezer.com/",
+        "https://github.com/kevoreilly/CAPEv2",
+        "https://remnux.org/",
+        "https://github.com/mandiant/flare-vm",
+        "https://github.com/horsicq/Detect-It-Easy",
+        "https://x64dbg.com/",
+        "https://virustotal.github.io/yara/",
+        "https://bazaar.abuse.ch/"
+      ]
+    },
+    {
+      "slug": "digital-forensics",
+      "title": "Digital Forensics",
+      "description": "Disk, memory and Windows artifact analysis for incident response and investigations.",
+      "resources": [
+        "https://github.com/volatilityfoundation/volatility3",
+        "https://www.autopsy.com/",
+        "https://www.sleuthkit.org/",
+        "https://github.com/simsong/bulk_extractor",
+        "https://ericzimmerman.github.io/",
+        "https://www.kroll.com/en/services/cyber-risk/incident-response-litigation-support/kroll-artifact-parser-extractor-kape",
+        "https://github.com/WithSecureOpenSource/chainsaw",
+        "https://github.com/Yamato-Security/hayabusa",
+        "https://www.aldeid.com/wiki/Stegsolve"
+      ]
+    }
+  ]
+}

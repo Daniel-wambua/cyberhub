@@ -1,0 +1,122 @@
+---
+import resources from '../data/resources.json';
+const items = resources.map((r) => ({ title: r.title, slug: r.slug, category: r.category, url: r.url }));
+---
+
+<dialog id="command-palette" class="command-palette" aria-label="Quick search">
+  <div class="command-panel surface">
+    <div class="flex items-center gap-3 px-4 py-3 border-b border-dark-border">
+      <svg class="w-5 h-5 text-text-muted flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+      </svg>
+      <input id="command-input" class="flex-1 bg-transparent border-0 outline-none text-text-primary placeholder-text-muted text-sm" placeholder="Jump to a resource…" autocomplete="off" spellcheck="false" aria-label="Search all resources" />
+      <kbd class="text-[10px] font-mono text-text-muted bg-dark-raised border border-dark-border rounded px-1.5 py-0.5">Esc</kbd>
+    </div>
+    <ul id="command-results" class="max-h-[60vh] overflow-y-auto p-2" role="listbox" aria-label="Matching resources"></ul>
+    <p class="px-4 py-2 border-t border-dark-border text-[11px] text-text-muted">↑↓ to move · Enter to open · Shift+Enter to visit site</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="command-index" set:html={JSON.stringify(items)}></script>
+
+<style>
+  .command-palette {
+    padding: 0;
+    border: 0;
+    background: transparent;
+    width: min(640px, calc(100vw - 2rem));
+    margin: 10vh auto auto;
+  }
+  .command-palette::backdrop { background: rgba(0, 0, 0, 0.65); backdrop-filter: blur(4px); }
+  .command-panel { border-radius: 1rem; overflow: hidden; box-shadow: 0 24px 80px rgba(0, 0, 0, 0.55); }
+  .command-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.65rem 0.75rem;
+    border-radius: 0.6rem;
+    cursor: pointer;
+    color: #8b949e;
+    font-size: 0.875rem;
+  }
+  .command-item[aria-selected='true'], .command-item:hover { background: rgba(0, 217, 255, 0.1); color: #e6edf3; }
+  html.light .command-item { color: #4b5563; }
+  html.light .command-item[aria-selected='true'], html.light .command-item:hover { background: rgba(0, 180, 216, 0.08); color: #111827; }
+</style>
+
+<script>
+  const dialog = document.getElementById('command-palette') as HTMLDialogElement | null;
+  const input = document.getElementById('command-input') as HTMLInputElement | null;
+  const list = document.getElementById('command-results');
+  if (dialog && input && list) {
+    const items = JSON.parse(document.getElementById('command-index')?.textContent || '[]') as Array<{ title: string; slug: string; category: string; url: string }>;
+    let matches = items.slice(0, 8);
+    let active = 0;
+
+    const escapeHtml = (value: string) => value.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c] || c));
+
+    const render = () => {
+      list.innerHTML = '';
+      if (!matches.length) {
+        list.innerHTML = '<li class="px-3 py-6 text-center text-sm text-text-muted">No matching resources.</li>';
+        return;
+      }
+      matches.forEach((item, i) => {
+        const li = document.createElement('li');
+        li.className = 'command-item';
+        li.setAttribute('role', 'option');
+        li.setAttribute('aria-selected', String(i === active));
+        li.dataset.slug = item.slug;
+        li.dataset.url = item.url;
+        li.innerHTML = `<span class="flex-1 min-w-0 truncate">${escapeHtml(item.title)}</span><span class="text-[10px] uppercase tracking-wide opacity-60 flex-shrink-0">${escapeHtml(item.category)}</span>`;
+        li.addEventListener('mouseenter', () => { active = i; render(); });
+        li.addEventListener('click', (e) => {
+          if (e.shiftKey) window.open(item.url, '_blank', 'noopener');
+          else window.location.href = `/resource/${item.slug}`;
+        });
+        list.appendChild(li);
+      });
+    };
+
+    const aliases: Record<string, string> = { privesc: 'privilege', priv: 'privilege', k8s: 'kubernetes', ad: 'active directory', cves: 'cve' };
+
+    const filter = () => {
+      const q = input.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+      matches = (q.length ? items.filter((item) => {
+        const hay = `${item.title} ${item.category} ${item.url}`.toLowerCase();
+        return q.every((token) => hay.includes(aliases[token] || token));
+      }) : items).slice(0, 8);
+      active = 0;
+      render();
+    };
+
+    const open = () => {
+      input.value = '';
+      filter();
+      if (!dialog.open) dialog.showModal();
+      input.focus();
+    };
+
+    document.addEventListener('keydown', (e) => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        dialog.open ? dialog.close() : open();
+      }
+    });
+
+    document.getElementById('open-palette')?.addEventListener('click', open);
+
+    input.addEventListener('input', filter);
+    dialog.addEventListener('close', () => { input.value = ''; });
+    dialog.addEventListener('click', (e) => { if (e.target === dialog) dialog.close(); });
+    dialog.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowDown') { e.preventDefault(); active = Math.min(active + 1, matches.length - 1); render(); }
+      if (e.key === 'ArrowUp') { e.preventDefault(); active = Math.max(active - 1, 0); render(); }
+      if (e.key === 'Enter' && matches[active]) {
+        e.preventDefault();
+        if (e.shiftKey) window.open(matches[active].url, '_blank', 'noopener');
+        else window.location.href = `/resource/${matches[active].slug}`;
+      }
+    });
+  }
+</script>

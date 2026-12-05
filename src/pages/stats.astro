@@ -1,0 +1,129 @@
+---
+import '../styles/global.css';
+import resources from '../data/resources.json';
+import health from '../data/link-health.json';
+import ThemeToggle from '../components/ThemeToggle.astro';
+import SiteMeta from '../components/SiteMeta.astro';
+import { SITE, formatDate } from '../lib/site';
+
+const counts = resources.reduce((acc, r) => {
+  acc[r.category] = (acc[r.category] || 0) + 1;
+  return acc;
+}, {} as Record<string, number>);
+const categories = Object.entries(counts).sort((a, b) => b[1] - a[1]);
+const featured = resources.filter((r) => r.featured).length;
+const checkedAt = formatDate(health.lastChecked);
+const blocked = health.blocked ?? [];
+const failures = health.failures ?? [];
+---
+
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <SiteMeta />
+  <title>Stats &amp; Link Health — CyberHub</title>
+  <meta name="description" content="CyberHub catalogue statistics, category breakdown and automated link-health results." />
+  <link rel="canonical" href={`${SITE.url}/stats`} />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CyberHub" />
+  <meta property="og:url" content={`${SITE.url}/stats`} />
+  <meta property="og:title" content="Stats & Link Health — CyberHub" />
+  <meta property="og:description" content="Catalogue statistics and automated link-health results." />
+  <meta property="og:image" content={`${SITE.url}/og-image.png`} />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Stats & Link Health — CyberHub" />
+  <meta name="twitter:description" content="Catalogue statistics and automated link-health results." />
+  <meta name="twitter:image" content={`${SITE.url}/og-image.png`} />
+</head>
+<body class="min-h-screen">
+  <header class="surface sticky top-0 z-40 border-b">
+    <div class="container mx-auto px-4">
+      <div class="flex items-center justify-between h-16">
+        <a href="/" class="flex items-center gap-2.5 group">
+          <svg class="w-7 h-7 text-cyber-blue" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zM12 11.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/>
+          </svg>
+          <span class="text-lg font-extrabold tracking-tight">Cyber<span class="gradient-text">Hub</span></span>
+        </a>
+        <div class="hidden sm:flex items-center gap-4 text-sm text-text-secondary">
+          <a href="/start-here" class="hover:text-cyber-blue transition-colors">Start Here</a>
+          <a href="/" class="hover:text-cyber-blue transition-colors">All resources</a>
+          <a href="/submit" class="hover:text-cyber-blue transition-colors">Submit</a>
+        </div>
+        <ThemeToggle />
+      </div>
+    </div>
+  </header>
+
+  <main class="container mx-auto px-4 py-10 max-w-5xl">
+    <nav class="flex items-center gap-2 text-sm text-text-muted mb-5" aria-label="Breadcrumb">
+      <a href="/" class="hover:text-cyber-blue transition-colors">Home</a>
+      <span aria-hidden="true">/</span>
+      <span class="text-text-secondary">Stats</span>
+    </nav>
+
+    <h1 class="text-3xl md:text-4xl font-extrabold tracking-tight mb-2">Stats &amp; link health</h1>
+    <p class="text-text-secondary mb-8">Automated validation runs with <code class="text-cyber-blue">npm run check-links</code> and writes the report below.</p>
+
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-10">
+      <div class="card p-5"><div class="text-3xl font-extrabold gradient-text tabular-nums">{resources.length}</div><div class="text-xs text-text-muted uppercase tracking-wider mt-1">Resources</div></div>
+      <div class="card p-5"><div class="text-3xl font-extrabold text-text-primary tabular-nums">{categories.length}</div><div class="text-xs text-text-muted uppercase tracking-wider mt-1">Categories</div></div>
+      <div class="card p-5"><div class="text-3xl font-extrabold text-emerald-400 tabular-nums">{health.reachable}</div><div class="text-xs text-text-muted uppercase tracking-wider mt-1">Reachable</div></div>
+      <div class="card p-5"><div class="text-3xl font-extrabold text-cyber-blue tabular-nums">{featured}</div><div class="text-xs text-text-muted uppercase tracking-wider mt-1">Featured</div></div>
+    </div>
+
+    <div class="card p-6 mb-8">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 class="text-lg font-bold text-text-primary">Last link check</h2>
+          <p class="text-sm text-text-muted mt-1">{checkedAt} · {health.total} URLs checked · {blocked.length} bot-protected · {failures.length} failures</p>
+        </div>
+        <span class:list={['chip', failures.length ? 'bg-rose-500/10 text-rose-400 border border-rose-500/20' : 'bg-emerald-500/10 text-emerald-400 border border-emerald-500/20']}>
+          {failures.length ? 'Needs attention' : 'All reachable'}
+        </span>
+      </div>
+      {failures.length > 0 && (
+        <ul class="mt-4 space-y-1 text-sm text-rose-300">
+          {failures.map(f => <li><span class="font-mono">{f.status}</span> {f.url}</li>)}
+        </ul>
+      )}
+    </div>
+
+    <section class="mb-10">
+      <h2 class="text-sm font-semibold text-text-secondary uppercase tracking-wider mb-3">Resources by category</h2>
+      <div class="card p-2 divide-y divide-dark-border">
+        {categories.map(([name, count]) => (
+          <div class="flex items-center gap-3 px-3 py-2.5">
+            <span class="text-sm text-text-secondary flex-1">{name}</span>
+            <span class="text-xs text-text-muted tabular-nums">{count}</span>
+            <div class="w-24 h-1.5 rounded-full bg-dark-raised overflow-hidden">
+              <div class="h-full rounded-full" style={`width:${Math.round((count / resources.length) * 100)}%;background:linear-gradient(90deg,#00d9ff,#7c3aed)`}></div>
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    {blocked.length > 0 && (
+      <section>
+        <h2 class="text-sm font-semibold text-text-secondary uppercase tracking-wider mb-3">Bot-protected but reachable ({blocked.length})</h2>
+        <p class="text-xs text-text-muted mb-3">These return 403/429/464 to automated checks but load normally in a browser.</p>
+        <div class="card p-4 max-h-72 overflow-y-auto grid grid-cols-1 md:grid-cols-2 gap-1 text-xs font-mono text-text-muted">
+          {blocked.map(b => <span class="truncate">{b.status} {b.url}</span>)}
+        </div>
+      </section>
+    )}
+  </main>
+
+  <footer class="border-t border-dark-border mt-12 py-8">
+    <div class="container mx-auto px-4 flex flex-wrap items-center justify-between gap-3 text-xs text-text-muted">
+      <span>&copy; {new Date().getFullYear()} CyberHub. Open source and community-driven.</span>
+      <div class="flex flex-wrap gap-4">
+        <a href="/start-here" class="hover:text-cyber-blue transition-colors">Start Here</a>
+        <a href="/submit" class="hover:text-cyber-blue transition-colors">Submit</a>
+        <a href={SITE.github} target="_blank" rel="noopener noreferrer" class="hover:text-cyber-blue transition-colors">GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

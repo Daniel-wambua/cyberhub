@@ -1,0 +1,85 @@
+---
+interface Props {
+  categories: string[];
+}
+
+const { categories } = Astro.props;
+---
+
+<div class="w-full overflow-x-auto scrollbar-hide">
+  <div class="flex items-center gap-2 min-w-max pb-1">
+    <button data-category="all" class="category-btn active" aria-pressed="true">
+      All
+    </button>
+
+    <button id="favorites-filter" class="category-btn flex items-center gap-1.5" aria-pressed="false">
+      <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24">
+        <path d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" />
+      </svg>
+      Favorites
+    </button>
+
+    <span class="w-px h-5 bg-dark-border mx-1"></span>
+
+    {categories.map(category => (
+      <button data-category={category} class="category-btn" aria-pressed="false">
+        {category}
+      </button>
+    ))}
+  </div>
+</div>
+
+<style>
+  .scrollbar-hide::-webkit-scrollbar { display: none; }
+  .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+
+  .category-btn {
+    @apply whitespace-nowrap px-3.5 py-1.5 rounded-lg text-sm font-medium bg-dark-raised border border-dark-border text-text-secondary transition-all duration-150;
+  }
+  .category-btn:hover {
+    @apply text-text-primary border-dark-hover;
+  }
+  .category-btn.active {
+    @apply text-dark-bg border-transparent font-semibold;
+    background: linear-gradient(135deg, #00d9ff 0%, #06b6d4 100%);
+  }
+
+  :global(html.light) .category-btn { @apply bg-white border-gray-200 text-gray-600; }
+  :global(html.light) .category-btn:hover { @apply text-gray-900 border-gray-300; }
+</style>
+
+<script>
+  const categoryButtons = document.querySelectorAll('.category-btn');
+  const favoritesBtn = document.getElementById('favorites-filter');
+
+  function setActive(button: Element | null) {
+    categoryButtons.forEach(btn => {
+      const active = btn === button;
+      btn.classList.toggle('active', active);
+      btn.setAttribute('aria-pressed', String(active));
+    });
+  }
+
+  categoryButtons.forEach(button => {
+    button.addEventListener('click', () => {
+      setActive(button);
+      const category = (button as HTMLElement).dataset.category;
+      window.dispatchEvent(new CustomEvent('categoryChange', { detail: category }));
+    });
+  });
+
+  favoritesBtn?.addEventListener('click', () => {
+    setActive(favoritesBtn);
+    window.dispatchEvent(new CustomEvent('categoryChange', { detail: 'favorites' }));
+  });
+
+  window.addEventListener('categoryChange', ((e: CustomEvent) => {
+    const target = String(e.detail).replace(/\s*\(\d+\)\s*$/, '');
+    const match = Array.from(categoryButtons).find(btn => {
+      const el = btn as HTMLElement;
+      const value = (el.dataset.category || '').replace(/\s*\(\d+\)\s*$/, '');
+      return target === 'favorites' ? btn.id === 'favorites-filter' : value === target;
+    });
+    if (match) setActive(match);
+  }) as EventListener);
+</script>

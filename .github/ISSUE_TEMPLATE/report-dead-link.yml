@@ -1,0 +1,46 @@
+name: Report a dead link
+description: Report a 404, moved or broken resource
+title: "[Dead link] "
+labels: ["dead-link"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Broken URL
+      description: The URL currently listed in the catalogue.
+      placeholder: https://example.com/old-page
+    validations:
+      required: true
+
+  - type: dropdown
+    id: status
+    attributes:
+      label: What happens?
+      options:
+        - 404 / page not found
+        - Domain no longer resolves
+        - Redirects to unrelated content
+        - Paywall / login wall
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: replacement
+    attributes:
+      label: Suggested replacement URL
+      description: Optional — the new canonical URL if the resource moved.
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional context
+      description: Screenshots, redirect chains or anything else useful.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I checked that this is not a temporary outage or bot-blocking page.
+          required: true

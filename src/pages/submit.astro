@@ -1,0 +1,113 @@
+---
+import '../styles/global.css';
+import ThemeToggle from '../components/ThemeToggle.astro';
+import SiteMeta from '../components/SiteMeta.astro';
+import { SITE } from '../lib/site';
+
+const newResource = `${SITE.github}/issues/new?template=add-resource.yml`;
+const deadLink = `${SITE.github}/issues/new?template=report-dead-link.yml`;
+---
+
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <SiteMeta />
+  <title>Submit a Resource — CyberHub</title>
+  <meta name="description" content="Suggest a cybersecurity resource or report a dead link for the CyberHub catalogue." />
+  <link rel="canonical" href={`${SITE.url}/submit`} />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CyberHub" />
+  <meta property="og:url" content={`${SITE.url}/submit`} />
+  <meta property="og:title" content="Submit a Resource — CyberHub" />
+  <meta property="og:description" content="Suggest a cybersecurity resource or report a dead link." />
+  <meta property="og:image" content={`${SITE.url}/og-image.png`} />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Submit a Resource — CyberHub" />
+  <meta name="twitter:description" content="Suggest a cybersecurity resource or report a dead link." />
+  <meta name="twitter:image" content={`${SITE.url}/og-image.png`} />
+</head>
+<body class="min-h-screen">
+  <header class="surface sticky top-0 z-40 border-b">
+    <div class="container mx-auto px-4">
+      <div class="flex items-center justify-between h-16">
+        <a href="/" class="flex items-center gap-2.5 group">
+          <svg class="w-7 h-7 text-cyber-blue" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zM12 11.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/>
+          </svg>
+          <span class="text-lg font-extrabold tracking-tight">Cyber<span class="gradient-text">Hub</span></span>
+        </a>
+        <div class="hidden sm:flex items-center gap-4 text-sm text-text-secondary">
+          <a href="/start-here" class="hover:text-cyber-blue transition-colors">Start Here</a>
+          <a href="/stats" class="hover:text-cyber-blue transition-colors">Stats</a>
+          <a href="/" class="hover:text-cyber-blue transition-colors">All resources</a>
+        </div>
+        <ThemeToggle />
+      </div>
+    </div>
+  </header>
+
+  <main class="container mx-auto px-4 py-10 max-w-3xl">
+    <nav class="flex items-center gap-2 text-sm text-text-muted mb-5" aria-label="Breadcrumb">
+      <a href="/" class="hover:text-cyber-blue transition-colors">Home</a>
+      <span aria-hidden="true">/</span>
+      <span class="text-text-secondary">Submit</span>
+    </nav>
+
+    <h1 class="text-3xl md:text-4xl font-extrabold tracking-tight mb-3">Submit a resource</h1>
+    <p class="text-text-secondary leading-relaxed mb-8">
+      CyberHub is community-maintained. Use GitHub Issues for suggestions and dead-link reports — no account setup beyond GitHub is needed.
+    </p>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-10">
+      <a href={newResource} target="_blank" rel="noopener noreferrer" class="card p-6 group">
+        <div class="w-10 h-10 rounded-lg bg-cyber-blue/10 border border-cyber-blue/20 flex items-center justify-center mb-4">
+          <svg class="w-5 h-5 text-cyber-blue" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/></svg>
+        </div>
+        <h2 class="text-lg font-bold text-text-primary group-hover:text-cyber-blue transition-colors">Add a resource</h2>
+        <p class="text-sm text-text-muted mt-1.5 leading-relaxed">Suggest a tool, lab, blog, course or collection. Include the URL and why it belongs.</p>
+      </a>
+
+      <a href={deadLink} target="_blank" rel="noopener noreferrer" class="card p-6 group">
+        <div class="w-10 h-10 rounded-lg bg-rose-500/10 border border-rose-500/20 flex items-center justify-center mb-4">
+          <svg class="w-5 h-5 text-rose-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/></svg>
+        </div>
+        <h2 class="text-lg font-bold text-text-primary group-hover:text-cyber-blue transition-colors">Report a dead link</h2>
+        <p class="text-sm text-text-muted mt-1.5 leading-relaxed">Found a 404 or a resource that moved? Tell us the old and new URL if you have it.</p>
+      </a>
+    </div>
+
+    <section class="card p-6 mb-8">
+      <h2 class="text-lg font-bold text-text-primary mb-2">Prefer a pull request?</h2>
+      <p class="text-sm text-text-secondary leading-relaxed mb-4">
+        The catalogue is a single file: <code class="text-cyber-blue">src/data/resources.json</code>. Add an entry, run <code class="text-cyber-blue">npm run check-links</code>, then open a PR.
+        Read the contribution guide for the schema and review checklist.
+      </p>
+      <div class="flex flex-wrap gap-3">
+        <a href={`${SITE.github}/blob/main/CONTRIBUTING.md`} target="_blank" rel="noopener noreferrer" class="btn-secondary">Contribution guide</a>
+        <a href={`${SITE.github}/blob/main/src/data/resources.json`} target="_blank" rel="noopener noreferrer" class="btn-secondary">Open resources.json</a>
+      </div>
+    </section>
+
+    <section class="card p-6">
+      <h2 class="text-lg font-bold text-text-primary mb-2">What gets accepted</h2>
+      <ul class="text-sm text-text-secondary space-y-2 list-disc list-inside">
+        <li>Working, relevant cybersecurity resources: tools, labs, CTFs, research, courses, frameworks or curated lists.</li>
+        <li>Correct category and a short, factual description — no marketing copy.</li>
+        <li>No pirated content, credential dumps, doxxing tools or illegal material.</li>
+        <li>Duplicates are merged; dead or abandoned links are pruned.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="border-t border-dark-border mt-12 py-8">
+    <div class="container mx-auto px-4 flex flex-wrap items-center justify-between gap-3 text-xs text-text-muted">
+      <span>&copy; {new Date().getFullYear()} CyberHub. Open source and community-driven.</span>
+      <div class="flex flex-wrap gap-4">
+        <a href="/start-here" class="hover:text-cyber-blue transition-colors">Start Here</a>
+        <a href="/stats" class="hover:text-cyber-blue transition-colors">Stats</a>
+        <a href={SITE.github} target="_blank" rel="noopener noreferrer" class="hover:text-cyber-blue transition-colors">GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

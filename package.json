@@ -1,0 +1,29 @@
+{
+  "name": "overwatch-cybersec-hub",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "High-performance Astro cybersecurity knowledge hub",
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro preview",
+    "build": "astro build",
+    "prebuild": "node scripts/check-links.mjs --no-http",
+    "preview": "astro preview",
+    "update": "node src/scripts/updateResources.js",
+    "fetch-descriptions": "node src/scripts/fetchDescriptions.js",
+    "add-likes": "node src/scripts/addLikesField.js",
+    "fix-favicons": "node src/scripts/fixFavicons.js",
+    "check-links": "node scripts/check-links.mjs"
+  },
+  "dependencies": {
+    "@astrojs/tailwind": "^5.0.0",
+    "astro": "^5.15.4",
+    "jsdom": "^27.1.0",
+    "node-fetch": "^2.7.0",
+    "tailwindcss": "^3.4.0",
+    "tslib": "^2.8.1"
+  },
+  "devDependencies": {
+    "open-graph-scraper": "^6.5.0"
+  }
+}

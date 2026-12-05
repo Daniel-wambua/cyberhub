@@ -1,0 +1,145 @@
+---
+import '../styles/global.css';
+import resources from '../data/resources.json';
+import collections from '../data/collections.json';
+import ThemeToggle from '../components/ThemeToggle.astro';
+import SiteMeta from '../components/SiteMeta.astro';
+import { SITE, resourceHref } from '../lib/site';
+
+const byUrl = new Map(resources.map((r) => [r.url, r]));
+const resolve = (urls: string[]) => urls.map((url) => byUrl.get(url)).filter(Boolean) as typeof resources;
+const paths = collections.paths.map((p) => ({ ...p, items: resolve(p.resources) }));
+const groups = collections.collections.map((c) => ({ ...c, items: resolve(c.resources) }));
+const totalCurated = paths.length + groups.length;
+---
+
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <SiteMeta />
+  <title>Start Here — CyberHub Learning Paths &amp; Collections</title>
+  <meta name="description" content="Curated cybersecurity learning paths and targeted resource collections for pentesting, blue team, homelab, exploit development, OSINT and AI security." />
+  <link rel="canonical" href={`${SITE.url}/start-here`} />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CyberHub" />
+  <meta property="og:url" content={`${SITE.url}/start-here`} />
+  <meta property="og:title" content="Start Here — CyberHub Learning Paths & Collections" />
+  <meta property="og:description" content="Curated cybersecurity learning paths and targeted resource collections." />
+  <meta property="og:image" content={`${SITE.url}/og-image.png`} />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Start Here — CyberHub Learning Paths & Collections" />
+  <meta name="twitter:description" content="Curated cybersecurity learning paths and targeted resource collections." />
+  <meta name="twitter:image" content={`${SITE.url}/og-image.png`} />
+</head>
+<body class="min-h-screen">
+  <header class="surface sticky top-0 z-40 border-b">
+    <div class="container mx-auto px-4">
+      <div class="flex items-center justify-between h-16">
+        <a href="/" class="flex items-center gap-2.5 group">
+          <svg class="w-7 h-7 text-cyber-blue" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zM12 11.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/>
+          </svg>
+          <span class="text-lg font-extrabold tracking-tight">Cyber<span class="gradient-text">Hub</span></span>
+        </a>
+        <div class="hidden sm:flex items-center gap-4 text-sm text-text-secondary">
+          <a href="/" class="hover:text-cyber-blue transition-colors">All resources</a>
+          <a href="/stats" class="hover:text-cyber-blue transition-colors">Stats</a>
+          <a href="/submit" class="hover:text-cyber-blue transition-colors">Submit</a>
+        </div>
+        <ThemeToggle />
+      </div>
+    </div>
+  </header>
+
+  <main class="container mx-auto px-4 py-10 max-w-6xl">
+    <nav class="flex items-center gap-2 text-sm text-text-muted mb-5" aria-label="Breadcrumb">
+      <a href="/" class="hover:text-cyber-blue transition-colors">Home</a>
+      <span aria-hidden="true">/</span>
+      <span class="text-text-secondary">Start Here</span>
+    </nav>
+
+    <section class="mb-12">
+      <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight mb-3">Start here.</h1>
+      <p class="text-text-secondary max-w-3xl text-base md:text-lg leading-relaxed">
+        Pick a path or a targeted collection, then work through the links in order. Every item below is already in the catalogue and can be opened directly.
+      </p>
+    </section>
+
+    <section class="mb-14" id="paths">
+      <div class="flex items-end justify-between gap-3 mb-5">
+        <div>
+          <h2 class="text-2xl font-extrabold tracking-tight">Learning paths</h2>
+          <p class="text-sm text-text-muted mt-1">Structured routes from first steps to advanced practice.</p>
+        </div>
+        <span class="chip bg-cyber-blue/10 text-cyber-blue border border-cyber-blue/20">{paths.length} paths</span>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+        {paths.map(path => (
+          <article class="card p-6" id={path.slug}>
+            <div class="flex items-start justify-between gap-3 mb-3">
+              <h3 class="text-xl font-bold text-text-primary">{path.title}</h3>
+              <span class="chip bg-dark-raised border border-dark-border text-text-muted whitespace-nowrap">{path.level}</span>
+            </div>
+            <p class="text-sm text-text-secondary leading-relaxed mb-4">{path.description}</p>
+            <ol class="space-y-2">
+              {path.items.map((item, i) => (
+                <li class="flex items-start gap-3 text-sm">
+                  <span class="mt-0.5 w-5 h-5 rounded-full bg-cyber-blue/10 text-cyber-blue text-[11px] font-bold flex items-center justify-center flex-shrink-0">{i + 1}</span>
+                  <a href={resourceHref(item.slug)} class="text-text-secondary hover:text-cyber-blue transition-colors leading-snug">{item.title}</a>
+                  <span class="ml-auto text-[10px] uppercase tracking-wide text-text-muted hidden sm:block">{item.category}</span>
+                </li>
+              ))}
+            </ol>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <section id="collections">
+      <div class="flex items-end justify-between gap-3 mb-5">
+        <div>
+          <h2 class="text-2xl font-extrabold tracking-tight">Targeted collections</h2>
+          <p class="text-sm text-text-muted mt-1">Focused toolkits for a specific job or specialty.</p>
+        </div>
+        <span class="chip bg-cyber-purple/10 text-violet-400 border border-cyber-purple/20">{groups.length} collections</span>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5">
+        {groups.map(group => (
+          <article class="card p-5" id={group.slug}>
+            <h3 class="text-lg font-bold text-text-primary mb-1.5">{group.title}</h3>
+            <p class="text-sm text-text-secondary leading-relaxed mb-4">{group.description}</p>
+            <ul class="space-y-1.5">
+              {group.items.map(item => (
+                <li class="flex items-center gap-2 text-sm">
+                  <span class="w-1 h-1 rounded-full bg-cyber-blue flex-shrink-0"></span>
+                  <a href={resourceHref(item.slug)} class="text-text-secondary hover:text-cyber-blue transition-colors truncate">{item.title}</a>
+                </li>
+              ))}
+            </ul>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <section class="mt-14 card p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <div>
+        <h2 class="text-lg font-bold text-text-primary">Missing something useful?</h2>
+        <p class="text-sm text-text-muted mt-1">Suggest a resource or report a dead link — the catalogue is community-maintained.</p>
+      </div>
+      <a href="/submit" class="btn-primary flex-shrink-0">Submit a resource</a>
+    </section>
+  </main>
+
+  <footer class="border-t border-dark-border mt-12 py-8">
+    <div class="container mx-auto px-4 flex flex-wrap items-center justify-between gap-3 text-xs text-text-muted">
+      <span>&copy; {new Date().getFullYear()} CyberHub. Open source and community-driven.</span>
+      <div class="flex flex-wrap gap-4">
+        <a href="/" class="hover:text-cyber-blue transition-colors">All resources</a>
+        <a href="/stats" class="hover:text-cyber-blue transition-colors">Stats</a>
+        <a href="/submit" class="hover:text-cyber-blue transition-colors">Submit</a>
+        <a href={SITE.github} target="_blank" rel="noopener noreferrer" class="hover:text-cyber-blue transition-colors">GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

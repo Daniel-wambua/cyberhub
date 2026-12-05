@@ -1,0 +1,188 @@
+---
+interface Props {
+  id: number;
+  slug: string;
+  title: string;
+  url: string;
+  description: string;
+  category: string;
+  favicon?: string;
+  tags?: string[];
+  lastUpdated?: string;
+  verified?: boolean;
+  featured?: boolean;
+}
+
+const { id, slug, title, url, description, category, favicon, tags = [], featured } = Astro.props;
+
+const categoryColors: Record<string, string> = {
+  'CTFs':             'bg-cyber-blue/10 text-cyber-blue border border-cyber-blue/20',
+  'Labs':             'bg-emerald-500/10 text-emerald-400 border border-emerald-500/20',
+  'Learning':         'bg-violet-500/10 text-violet-400 border border-violet-500/20',
+  'Tools':            'bg-amber-500/10 text-amber-400 border border-amber-500/20',
+  'Blogs':            'bg-pink-500/10 text-pink-400 border border-pink-500/20',
+  'OSINT':            'bg-orange-500/10 text-orange-400 border border-orange-500/20',
+  'AI Tools':         'bg-cyber-purple/10 text-violet-400 border border-cyber-purple/20',
+  'Platforms':        'bg-blue-500/10 text-blue-400 border border-blue-500/20',
+  'Pentesting':       'bg-red-500/10 text-red-400 border border-red-500/20',
+  'Malware Analysis': 'bg-fuchsia-500/10 text-fuchsia-400 border border-fuchsia-500/20',
+  'Bug Bounty':       'bg-green-500/10 text-green-400 border border-green-500/20',
+  'YouTube':          'bg-red-600/10 text-red-500 border border-red-600/20',
+  'API Security':     'bg-indigo-500/10 text-indigo-400 border border-indigo-500/20',
+  'Blue Team':        'bg-sky-500/10 text-sky-400 border border-sky-500/20',
+  'Cloud Security':   'bg-sky-500/10 text-sky-400 border border-sky-500/20',
+  'Container Security': 'bg-cyan-500/10 text-cyan-400 border border-cyan-500/20',
+  'Digital Forensics': 'bg-lime-500/10 text-lime-400 border border-lime-500/20',
+  'Exploit Development': 'bg-red-500/10 text-red-400 border border-red-500/20',
+  'Incident Response': 'bg-orange-500/10 text-orange-400 border border-orange-500/20',
+  'Homelab':          'bg-emerald-500/10 text-emerald-400 border border-emerald-500/20',
+  'Mobile Security':  'bg-cyan-500/10 text-cyan-400 border border-cyan-500/20',
+  'Red Team':         'bg-red-500/10 text-red-400 border border-red-500/20',
+  'Reverse Engineering': 'bg-violet-500/10 text-violet-400 border border-violet-500/20',
+  'Threat Intelligence': 'bg-orange-500/10 text-orange-400 border border-orange-500/20',
+  'Vulnerabilities':  'bg-rose-500/10 text-rose-400 border border-rose-500/20',
+  'Web Security':     'bg-cyan-500/10 text-cyan-400 border border-cyan-500/20',
+  'Wireless Security': 'bg-emerald-500/10 text-emerald-400 border border-emerald-500/20',
+  'Wordlists':        'bg-amber-500/10 text-amber-400 border border-amber-500/20',
+};
+const categoryColor = categoryColors[category] || 'bg-gray-500/10 text-gray-400 border border-gray-500/20';
+
+function getDomain(urlString: string) {
+  try { return new URL(urlString).hostname.replace('www.', ''); }
+  catch { return urlString; }
+}
+const domain = getDomain(url);
+const initial = title.trim().charAt(0).toUpperCase();
+---
+
+<article class="resource-card card group relative flex flex-col animate-slide-up" data-id={id} data-slug={slug}>
+  {featured && (
+    <span class="absolute -top-px -right-px chip bg-cyber-blue/15 text-cyber-blue border border-cyber-blue/30 rounded-tr-xl rounded-bl-lg rounded-tl-none rounded-br-none">
+      <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.958a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.368 2.446a1 1 0 00-.363 1.118l1.287 3.957c.3.922-.755 1.688-1.54 1.118l-3.367-2.446a1 1 0 00-1.175 0l-3.368 2.446c-.784.57-1.838-.196-1.539-1.118l1.287-3.957a1 1 0 00-.363-1.118L2.98 9.385c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.287-3.958z"/></svg>
+      Featured
+    </span>
+  )}
+
+  <!-- Header -->
+  <div class="flex items-start gap-3">
+    <div class="favicon-wrap w-11 h-11 rounded-lg flex-shrink-0 flex items-center justify-center bg-dark-raised border border-dark-border overflow-hidden">
+      {favicon ? (
+        <img
+          src={favicon}
+          alt=""
+          class="w-full h-full object-cover favicon-img"
+          loading="lazy"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+        />
+      ) : null}
+      <span class="favicon-fallback w-full h-full items-center justify-center text-lg font-bold gradient-text" style={favicon ? 'display:none' : 'display:flex'}>{initial}</span>
+    </div>
+
+    <div class="flex-1 min-w-0">
+      <h3 class="text-base font-semibold text-text-primary leading-snug line-clamp-2 group-hover:text-cyber-blue transition-colors">
+        <a href={url} target="_blank" rel="noopener noreferrer" class="stretched-link">{title}</a>
+      </h3>
+      <p class="text-xs text-text-muted font-mono mt-1 truncate">{domain}</p>
+    </div>
+
+    <button
+      class="favorite-btn relative z-10 p-1.5 -m-1 rounded-lg hover:bg-dark-hover transition-colors flex-shrink-0"
+      data-resource-id={slug}
+      data-legacy-id={id}
+      aria-label={`Bookmark ${title}`}
+      aria-pressed="false"
+    >
+      <svg class="star-icon w-4 h-4 text-text-muted transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" />
+      </svg>
+    </button>
+  </div>
+
+  <!-- Description -->
+  <p class="text-sm text-text-secondary leading-relaxed mt-3 line-clamp-3 flex-1">
+    {description || 'No description available.'}
+  </p>
+
+  <!-- Footer -->
+  <div class="flex items-center gap-2 mt-4 pt-3 border-t border-dark-border">
+    <span class={`chip ${categoryColor}`}>{category}</span>
+    <a
+      href={`/resource/${slug}`}
+      class="details-link relative z-10 ml-auto inline-flex items-center gap-1 text-xs font-semibold text-text-muted hover:text-cyber-blue transition-colors"
+      aria-label={`View details for ${title}`}
+    >
+      Details
+      <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+      </svg>
+    </a>
+  </div>
+</article>
+
+<style>
+  .resource-card { min-height: 190px; }
+
+  /* Make the whole card clickable via the title link */
+  .stretched-link::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+  }
+
+  .favorite-btn.favorited .star-icon {
+    fill: #f59e0b;
+    stroke: #f59e0b;
+  }
+  .favorite-btn:hover .star-icon { color: #f59e0b; }
+</style>
+
+<script>
+  const favorites: Record<string, boolean> = (() => {
+    try { return JSON.parse(localStorage.getItem('favorites') || '{}'); } catch { return {}; }
+  })();
+
+  // Older builds keyed favorites by numeric id. Move them to stable slugs once.
+  (function migrateLegacyFavorites() {
+    const legacy = new Map<string, string>();
+    document.querySelectorAll<HTMLElement>('[data-legacy-id]').forEach(el => {
+      const id = el.dataset.legacyId;
+      const slug = el.dataset.resourceId;
+      if (id && slug) legacy.set(id, slug);
+    });
+    let changed = false;
+    for (const key of Object.keys(favorites)) {
+      const slug = legacy.get(key);
+      if (slug) { favorites[slug] = true; delete favorites[key]; changed = true; }
+    }
+    if (changed) {
+      try { localStorage.setItem('favorites', JSON.stringify(favorites)); } catch {}
+    }
+  })();
+
+  function paintFavorites() {
+    document.querySelectorAll('.favorite-btn').forEach(btn => {
+      const id = btn.getAttribute('data-resource-id');
+      const active = !!(id && favorites[id]);
+      btn.classList.toggle('favorited', active);
+      btn.setAttribute('aria-pressed', String(active));
+    });
+  }
+
+  // One delegated listener: cards are re-rendered by filtering, so per-button listeners duplicate.
+  document.addEventListener('click', (e) => {
+    const btn = (e.target as Element).closest('.favorite-btn');
+    if (!btn) return;
+    e.preventDefault();
+    e.stopPropagation();
+    const id = btn.getAttribute('data-resource-id');
+    if (!id) return;
+    if (favorites[id]) delete favorites[id]; else favorites[id] = true;
+    try { localStorage.setItem('favorites', JSON.stringify(favorites)); } catch {}
+    paintFavorites();
+    document.dispatchEvent(new CustomEvent('favoritesChanged'));
+  });
+
+  document.addEventListener('DOMContentLoaded', paintFavorites);
+  document.addEventListener('searchComplete', paintFavorites);
+</script>

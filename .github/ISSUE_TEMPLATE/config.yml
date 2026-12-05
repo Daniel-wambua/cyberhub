@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: CyberHub website
+    url: https://cyberhub.havocsec.dev
+    about: Browse the catalogue or use search before suggesting a duplicate.
+  - name: Contribution guide
+    url: https://github.com/Daniel-wambua/cyberhub/blob/main/CONTRIBUTING.md
+    about: Read the schema and review checklist before opening a PR.
