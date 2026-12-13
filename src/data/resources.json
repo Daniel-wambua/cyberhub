@@ -7702,14 +7702,14 @@
     "id": 510,
     "slug": "usersearch",
     "title": "UserSearch",
-    "url": "https://usersearch.org/",
-    "description": "Search by username or email on 600+ social networks & dating sites like Instagram, Tinder, Snapchat, Match & Facebook.  Instant results, with no signup.",
+    "url": "https://usersearch.com/",
+    "description": "Username, email and phone research with premium OSINT data from multiple providers in one platform. Some username checks need no account; full access requires an account and premium data is paid.",
     "category": "OSINT",
-    "favicon": "https://www.google.com/s2/favicons?domain=usersearch.org&sz=64",
+    "favicon": "https://www.google.com/s2/favicons?domain=usersearch.com&sz=64",
     "tags": [
       "OSINT"
     ],
-    "lastUpdated": "2026-12-05T11:56:57.595124+00:00",
+    "lastUpdated": "2026-12-13T00:39:03.494405Z",
     "verified": true,
     "likes": 0
   },
