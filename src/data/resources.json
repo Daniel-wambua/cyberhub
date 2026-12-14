@@ -11197,5 +11197,35 @@
     "lastUpdated": "2026-12-05T11:56:57.595124+00:00",
     "verified": true,
     "likes": 0
+  },
+  {
+    "id": 739,
+    "slug": "myosintapp-research",
+    "title": "MyOSINT username verification research",
+    "url": "https://www.myosintapp.com/research/",
+    "description": "Free username-verification benchmarks and US internet-crime datasets with reproducible samples and official API verdicts.",
+    "category": "OSINT",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.myosintapp.com&sz=64",
+    "tags": [
+      "OSINT"
+    ],
+    "lastUpdated": "2026-12-14T06:13:50.025737+00:00",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 740,
+    "slug": "granthaldenbooks-labs-the-beacon-that-wasnt",
+    "title": "The Beacon That Wasn’t",
+    "url": "https://granthaldenbooks.com/labs/the-beacon-that-wasnt",
+    "description": "Free offline SOC lab: investigate 30 near-periodic TLS connections across three evidence releases and compare your reasoning with a worked solution.",
+    "category": "Blue Team",
+    "favicon": "https://www.google.com/s2/favicons?domain=granthaldenbooks.com&sz=64",
+    "tags": [
+      "Blue Team"
+    ],
+    "lastUpdated": "2026-12-14T06:13:50.025737+00:00",
+    "verified": true,
+    "likes": 0
   }
 ]
