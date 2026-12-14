@@ -1,7 +1,7 @@
 {
   "lastChecked": "2026-12-14T06:25:26.673Z",
   "total": 740,
-  "reachable": 737,
+  "reachable": 738,
   "blocked": [
     {
       "status": 403,
@@ -188,10 +188,6 @@
     {
       "status": 502,
       "url": "https://ctflearn.com"
-    },
-    {
-      "status": "UND_ERR_CONNECT_TIMEOUT",
-      "url": "https://www.sleuthkit.org/"
     },
     {
       "status": "CERT_HAS_EXPIRED",
