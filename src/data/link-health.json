@@ -1,7 +1,7 @@
 {
-  "lastChecked": "2026-12-05T13:07:23.321Z",
+  "lastChecked": "2026-12-14T06:25:26.673Z",
   "total": 740,
-  "reachable": 740,
+  "reachable": 737,
   "blocked": [
     {
       "status": 403,
@@ -29,6 +29,10 @@
     },
     {
       "status": 429,
+      "url": "https://en.wikipedia.org/wiki/List_of_file_signatures"
+    },
+    {
+      "status": 429,
       "url": "https://shop.hak5.org/products/usb-rubber-ducky"
     },
     {
@@ -53,11 +57,15 @@
     },
     {
       "status": 403,
+      "url": "https://www.myosint.training/courses/take/introduction-to-osint/lessons/44933398-what-is-osint"
+    },
+    {
+      "status": 403,
       "url": "https://www.joesandbox.com/"
     },
     {
       "status": 403,
-      "url": "https://www.myosint.training/courses/take/introduction-to-osint/lessons/44933398-what-is-osint"
+      "url": "https://www.cisco.com/c/en/us/solutions/small-business/resource-center/networking/networking-basics.html"
     },
     {
       "status": 403,
@@ -65,15 +73,11 @@
     },
     {
       "status": 403,
-      "url": "https://www.cloudflare.com/learning/security/ddos/glossary/common-ddos-attack-vectors"
-    },
-    {
-      "status": 403,
       "url": "https://www.cloudflare.com/learning/bots/what-is-a-bot"
     },
     {
       "status": 403,
-      "url": "https://www.cisco.com/c/en/us/products/security/what-is-network-security.html"
+      "url": "https://www.cloudflare.com/learning/security/ddos/glossary/common-ddos-attack-vectors"
     },
     {
       "status": 403,
@@ -81,11 +85,15 @@
     },
     {
       "status": 403,
-      "url": "https://www.cloudflare.com/learning/security/threats/what-is-a-web-application-firewall-waf"
+      "url": "https://www.cisco.com/c/en/us/products/security/what-is-network-security.html"
     },
     {
       "status": 403,
       "url": "https://www.cloudflare.com/learning/ddos/what-is-a-ddos-attack"
+    },
+    {
+      "status": 403,
+      "url": "https://www.cloudflare.com/learning/security/threats/what-is-a-web-application-firewall-waf"
     },
     {
       "status": 403,
@@ -113,15 +121,11 @@
     },
     {
       "status": 403,
-      "url": "https://epieos.com/"
-    },
-    {
-      "status": 403,
-      "url": "https://www.cisco.com/c/en/us/solutions/small-business/resource-center/networking/networking-basics.html"
-    },
-    {
-      "status": 403,
       "url": "https://domain.glass/"
+    },
+    {
+      "status": 403,
+      "url": "https://epieos.com/"
     },
     {
       "status": 403,
@@ -140,20 +144,12 @@
       "url": "https://www.tracelabs.org/"
     },
     {
-      "status": 403,
-      "url": "https://usersearch.org/"
-    },
-    {
       "status": 464,
       "url": "https://whatsmyname.app/"
     },
     {
       "status": 403,
       "url": "https://book.hacktricks.xyz/windows/checklist-windows-privilege-escalation"
-    },
-    {
-      "status": "ETIMEDOUT",
-      "url": "https://lens.google.com/"
     },
     {
       "status": 403,
@@ -177,12 +173,29 @@
     },
     {
       "status": 403,
+      "url": "https://secure-cookie.io/"
+    },
+    {
+      "status": 403,
       "url": "https://securityheaders.com/"
     },
     {
       "status": 403,
-      "url": "https://secure-cookie.io/"
+      "url": "https://www.aircrack-ng.org"
     }
   ],
-  "failures": []
+  "failures": [
+    {
+      "status": 502,
+      "url": "https://ctflearn.com"
+    },
+    {
+      "status": "UND_ERR_CONNECT_TIMEOUT",
+      "url": "https://www.sleuthkit.org/"
+    },
+    {
+      "status": "CERT_HAS_EXPIRED",
+      "url": "https://www.onyphe.io/"
+    }
+  ]
 }
