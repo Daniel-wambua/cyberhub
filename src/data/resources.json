@@ -11227,5 +11227,110 @@
     "lastUpdated": "2026-12-14T06:13:50.025737+00:00",
     "verified": true,
     "likes": 0
+  },
+  {
+    "id": 741,
+    "slug": "loop-android-malware-analysis-archive",
+    "title": "LOOP Android Malware Analysis Archive",
+    "url": "https://loop.runs-on.dev/",
+    "description": "Independent archive of Android malware teardowns covering APK permissions, payload behavior and command-and-control infrastructure.",
+    "category": "Malware Analysis",
+    "favicon": "https://www.google.com/s2/favicons?domain=loop.runs-on.dev&sz=64",
+    "tags": [
+      "Malware Analysis"
+    ],
+    "lastUpdated": "2026-12-19T13:50:46.000Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 742,
+    "slug": "qbx-chain-ml-dsa-87-signature-lab",
+    "title": "QBX Chain — ML-DSA-87 signature lab",
+    "url": "https://qbxchain.org/",
+    "description": "Experimental testnet for studying ML-DSA-87 signature verification with a three-peer local setup and read-only explorer.",
+    "category": "Cryptography",
+    "favicon": "https://www.google.com/s2/favicons?domain=qbxchain.org&sz=64",
+    "tags": [
+      "Cryptography"
+    ],
+    "lastUpdated": "2026-12-19T13:50:46.000Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 743,
+    "slug": "promptinjects",
+    "title": "PromptInjects",
+    "url": "https://promptinjects.com/play",
+    "description": "Free prompt-injection challenges that simulate everyday AI applications, with instructor-run competitions and shared leaderboards.",
+    "category": "Learning",
+    "favicon": "https://www.google.com/s2/favicons?domain=promptinjects.com&sz=64",
+    "tags": [
+      "Learning"
+    ],
+    "lastUpdated": "2026-12-19T13:50:46.000Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 744,
+    "slug": "cybernexus-cyber-academy",
+    "title": "CYBERNEXUS Cyber Academy",
+    "url": "https://neonhax.cloud/cyber-academy/",
+    "description": "Free classroom lessons, quizzes and fictional cybersecurity simulations, including tracing a packet through a simulated network.",
+    "category": "Learning",
+    "favicon": "https://www.google.com/s2/favicons?domain=neonhax.cloud&sz=64",
+    "tags": [
+      "Learning"
+    ],
+    "lastUpdated": "2026-12-19T13:50:46.000Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 745,
+    "slug": "cyber-sanjay-practice-desk",
+    "title": "Cyber Sanjay Practice Desk",
+    "url": "https://www.cybersanjay.com/practice",
+    "description": "Beginner blue-team exercises interpreting fictional sign-in logs, DNS records and timestamps, with worked example analyst notes.",
+    "category": "Blue Team",
+    "favicon": "https://www.google.com/s2/favicons?domain=www.cybersanjay.com&sz=64",
+    "tags": [
+      "Blue Team"
+    ],
+    "lastUpdated": "2026-12-19T13:50:46.000Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 746,
+    "slug": "malware-families-catalog",
+    "title": "Malware Families Catalog",
+    "url": "https://malware-families-catalog.systemhelpdesk.com/",
+    "description": "Searchable catalog for looking up detection names, comparing malware family aliases and checking public-source review status.",
+    "category": "Threat Intelligence",
+    "favicon": "https://www.google.com/s2/favicons?domain=malware-families-catalog.systemhelpdesk.com&sz=64",
+    "tags": [
+      "Threat Intelligence"
+    ],
+    "lastUpdated": "2026-12-19T13:50:46.000Z",
+    "verified": true,
+    "likes": 0
+  },
+  {
+    "id": 747,
+    "slug": "how-to-check-and-revoke-token-approvals",
+    "title": "How to Check and Revoke Token Approvals: A Practical Security Guide",
+    "url": "https://encryptionlearn.com/read-ethereum-token-approvals/",
+    "description": "Beginner guide to reviewing ERC-20 token approvals: allowance versus site connection, permit/Permit2 risks, and checking or revoking permissions.",
+    "category": "Learning",
+    "favicon": "https://www.google.com/s2/favicons?domain=encryptionlearn.com&sz=64",
+    "tags": [
+      "Learning"
+    ],
+    "lastUpdated": "2026-12-19T13:50:46.000Z",
+    "verified": true,
+    "likes": 0
   }
 ]
