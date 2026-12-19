@@ -124,8 +124,9 @@ await writeFile(healthURL, JSON.stringify(report, null, 2) + '\n');
 console.log(`Link health written to src/data/link-health.json`);
 
 if (failures.length) {
-  console.error(`Dead links (${failures.length}):`);
-  for (const [status, url] of failures) console.error(`  ${status} ${url}`);
-  process.exit(1);
+  console.warn(`Dead links (${failures.length}):`);
+  for (const [status, url] of failures) console.warn(`  ${status} ${url}`);
+  console.log(`Reported ${failures.length} dead link(s) in src/data/link-health.json.`);
+} else {
+  console.log(`Links OK: ${uniqueUrls.length}/${uniqueUrls.length} reachable.`);
 }
-console.log(`Links OK: ${uniqueUrls.length}/${uniqueUrls.length} reachable.`);

@@ -1,15 +1,23 @@
 {
-  "lastChecked": "2026-12-14T06:25:26.673Z",
-  "total": 740,
-  "reachable": 738,
+  "lastChecked": "2026-12-19T14:12:41.900Z",
+  "total": 747,
+  "reachable": 747,
   "blocked": [
+    {
+      "status": 403,
+      "url": "https://www.darkreading.com"
+    },
     {
       "status": 403,
       "url": "https://university.apisec.ai/library"
     },
     {
       "status": 403,
-      "url": "https://www.darkreading.com"
+      "url": "https://infosecwriteups.com/"
+    },
+    {
+      "status": 403,
+      "url": "https://infosecwriteups.com/recon-everything-48aafbb8987"
     },
     {
       "status": 403,
@@ -73,7 +81,7 @@
     },
     {
       "status": 403,
-      "url": "https://www.cloudflare.com/learning/bots/what-is-a-bot"
+      "url": "https://www.cisco.com/c/en/us/products/security/what-is-network-security.html"
     },
     {
       "status": 403,
@@ -85,15 +93,15 @@
     },
     {
       "status": 403,
-      "url": "https://www.cisco.com/c/en/us/products/security/what-is-network-security.html"
-    },
-    {
-      "status": 403,
-      "url": "https://www.cloudflare.com/learning/ddos/what-is-a-ddos-attack"
+      "url": "https://www.cloudflare.com/learning/bots/what-is-a-bot"
     },
     {
       "status": 403,
       "url": "https://www.cloudflare.com/learning/security/threats/what-is-a-web-application-firewall-waf"
+    },
+    {
+      "status": 403,
+      "url": "https://www.cloudflare.com/learning/ddos/what-is-a-ddos-attack"
     },
     {
       "status": 403,
@@ -105,11 +113,11 @@
     },
     {
       "status": 403,
-      "url": "https://start.me/p/b5Aow7/asint_collection"
+      "url": "https://search.censys.io/"
     },
     {
       "status": 403,
-      "url": "https://search.censys.io/"
+      "url": "https://start.me/p/b5Aow7/asint_collection"
     },
     {
       "status": 403,
@@ -133,11 +141,11 @@
     },
     {
       "status": 403,
-      "url": "https://securitytrails.com/"
+      "url": "https://socialcatfish.com/"
     },
     {
       "status": 403,
-      "url": "https://socialcatfish.com/"
+      "url": "https://securitytrails.com/"
     },
     {
       "status": 403,
@@ -173,25 +181,16 @@
     },
     {
       "status": 403,
-      "url": "https://secure-cookie.io/"
+      "url": "https://securityheaders.com/"
     },
     {
       "status": 403,
-      "url": "https://securityheaders.com/"
+      "url": "https://secure-cookie.io/"
     },
     {
       "status": 403,
       "url": "https://www.aircrack-ng.org"
     }
   ],
-  "failures": [
-    {
-      "status": 502,
-      "url": "https://ctflearn.com"
-    },
-    {
-      "status": "CERT_HAS_EXPIRED",
-      "url": "https://www.onyphe.io/"
-    }
-  ]
+  "failures": []
 }

@@ -29,6 +29,8 @@ jobs:
   links:
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -38,3 +40,11 @@ jobs:
       - run: npm ci
       - name: Check every resource URL
         run: npm run check-links
+      - name: Commit link-health report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/link-health.json
+          git diff --cached --quiet && exit 0
+          git commit -m "chore: update link health report"
+          git push
