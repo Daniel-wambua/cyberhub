@@ -1,15 +1,15 @@
 {
-  "lastChecked": "2026-12-19T14:12:41.900Z",
+  "lastChecked": "2026-12-21T14:42:17.472Z",
   "total": 747,
   "reachable": 747,
   "blocked": [
     {
       "status": 403,
-      "url": "https://www.darkreading.com"
+      "url": "https://university.apisec.ai/library"
     },
     {
       "status": 403,
-      "url": "https://university.apisec.ai/library"
+      "url": "https://www.darkreading.com"
     },
     {
       "status": 403,
@@ -20,8 +20,8 @@
       "url": "https://infosecwriteups.com/recon-everything-48aafbb8987"
     },
     {
-      "status": 403,
-      "url": "https://thehackernews.com"
+      "status": 429,
+      "url": "https://googleprojectzero.blogspot.com/"
     },
     {
       "status": 403,
@@ -33,23 +33,59 @@
     },
     {
       "status": 403,
+      "url": "https://www.dcode.fr/en"
+    },
+    {
+      "status": 403,
+      "url": "https://md5hashing.net/hash_type_checker"
+    },
+    {
+      "status": 403,
+      "url": "https://md5hashing.net/hash"
+    },
+    {
+      "status": 403,
+      "url": "https://hashkiller.io/"
+    },
+    {
+      "status": 403,
+      "url": "https://www.urlencoder.org/"
+    },
+    {
+      "status": 403,
       "url": "https://www.kroll.com/en/services/cyber-risk/incident-response-litigation-support/kroll-artifact-parser-extractor-kape"
-    },
-    {
-      "status": 429,
-      "url": "https://en.wikipedia.org/wiki/List_of_file_signatures"
-    },
-    {
-      "status": 429,
-      "url": "https://shop.hak5.org/products/usb-rubber-ducky"
-    },
-    {
-      "status": 429,
-      "url": "https://shop.hak5.org/products/wifi-pineapple"
     },
     {
       "status": 403,
       "url": "https://docs.paperless-ngx.com/"
+    },
+    {
+      "status": 403,
+      "url": "https://www.reddit.com/r/selfhosted/wiki/index/"
+    },
+    {
+      "status": 403,
+      "url": "https://wiki.serversatho.me/networking"
+    },
+    {
+      "status": 403,
+      "url": "https://wiki.serversatho.me/containerization"
+    },
+    {
+      "status": 403,
+      "url": "https://wiki.serversatho.me/servermanagement"
+    },
+    {
+      "status": 403,
+      "url": "https://wiki.serversatho.me/"
+    },
+    {
+      "status": 403,
+      "url": "https://www.degraeve.com/reference/specialcharacters.php"
+    },
+    {
+      "status": 403,
+      "url": "https://jsfiddle.net/"
     },
     {
       "status": 403,
@@ -61,11 +97,15 @@
     },
     {
       "status": 403,
-      "url": "https://book.hacktricks.xyz/linux-unix/linux-privilege-escalation-checklist"
+      "url": "https://infosec-conferences.com/"
     },
     {
       "status": 403,
       "url": "https://www.myosint.training/courses/take/introduction-to-osint/lessons/44933398-what-is-osint"
+    },
+    {
+      "status": 403,
+      "url": "https://book.hacktricks.xyz/linux-unix/linux-privilege-escalation-checklist"
     },
     {
       "status": 403,
@@ -77,19 +117,7 @@
     },
     {
       "status": 403,
-      "url": "https://www.cisco.com/c/en/us/solutions/enterprise-networks/what-is-enterprise-networking.html"
-    },
-    {
-      "status": 403,
-      "url": "https://www.cisco.com/c/en/us/products/security/what-is-network-security.html"
-    },
-    {
-      "status": 403,
       "url": "https://www.cloudflare.com/learning/security/ddos/glossary/common-ddos-attack-vectors"
-    },
-    {
-      "status": 403,
-      "url": "https://www.cloudflare.com/learning/cdn/what-is-a-cdn"
     },
     {
       "status": 403,
@@ -97,11 +125,23 @@
     },
     {
       "status": 403,
-      "url": "https://www.cloudflare.com/learning/security/threats/what-is-a-web-application-firewall-waf"
+      "url": "https://www.cloudflare.com/learning/cdn/what-is-a-cdn"
+    },
+    {
+      "status": 403,
+      "url": "https://www.cisco.com/c/en/us/solutions/enterprise-networks/what-is-enterprise-networking.html"
     },
     {
       "status": 403,
       "url": "https://www.cloudflare.com/learning/ddos/what-is-a-ddos-attack"
+    },
+    {
+      "status": 403,
+      "url": "https://www.cloudflare.com/learning/security/threats/what-is-a-web-application-firewall-waf"
+    },
+    {
+      "status": 403,
+      "url": "https://www.cisco.com/c/en/us/products/security/what-is-network-security.html"
     },
     {
       "status": 403,
@@ -113,11 +153,11 @@
     },
     {
       "status": 403,
-      "url": "https://search.censys.io/"
+      "url": "https://start.me/p/b5Aow7/asint_collection"
     },
     {
       "status": 403,
-      "url": "https://start.me/p/b5Aow7/asint_collection"
+      "url": "https://search.censys.io/"
     },
     {
       "status": 403,
@@ -137,15 +177,27 @@
     },
     {
       "status": 403,
+      "url": "https://tools.myosint.training/"
+    },
+    {
+      "status": 403,
+      "url": "https://nixintel.info/osint/geolocation-at-the-retail-park/"
+    },
+    {
+      "status": 403,
       "url": "https://osint.rocks/"
     },
     {
       "status": 403,
-      "url": "https://socialcatfish.com/"
+      "url": "https://securitytrails.com/"
     },
     {
       "status": 403,
-      "url": "https://securitytrails.com/"
+      "url": "https://shodan.io/"
+    },
+    {
+      "status": 403,
+      "url": "https://tineye.com/"
     },
     {
       "status": 403,
@@ -172,6 +224,10 @@
       "url": "https://www.iso.org/isoiec-27001-information-security-management.html"
     },
     {
+      "status": 403,
+      "url": "https://maltiverse.com/search"
+    },
+    {
       "status": 429,
       "url": "https://grep.app/search"
     },
@@ -186,6 +242,10 @@
     {
       "status": 403,
       "url": "https://secure-cookie.io/"
+    },
+    {
+      "status": 403,
+      "url": "https://highon.coffee/blog/reverse-shell-cheat-sheet/"
     },
     {
       "status": 403,
