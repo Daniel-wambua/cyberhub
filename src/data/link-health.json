@@ -1,15 +1,15 @@
 {
-  "lastChecked": "2026-12-21T14:42:17.472Z",
+  "lastChecked": "2026-12-28T15:58:28.865Z",
   "total": 747,
-  "reachable": 747,
+  "reachable": 745,
   "blocked": [
     {
       "status": 403,
-      "url": "https://university.apisec.ai/library"
+      "url": "https://www.darkreading.com"
     },
     {
       "status": 403,
-      "url": "https://www.darkreading.com"
+      "url": "https://university.apisec.ai/library"
     },
     {
       "status": 403,
@@ -20,8 +20,8 @@
       "url": "https://infosecwriteups.com/recon-everything-48aafbb8987"
     },
     {
-      "status": 429,
-      "url": "https://googleprojectzero.blogspot.com/"
+      "status": 403,
+      "url": "https://hackenproof.com/"
     },
     {
       "status": 403,
@@ -37,11 +37,11 @@
     },
     {
       "status": 403,
-      "url": "https://md5hashing.net/hash_type_checker"
+      "url": "https://md5hashing.net/hash"
     },
     {
       "status": 403,
-      "url": "https://md5hashing.net/hash"
+      "url": "https://md5hashing.net/hash_type_checker"
     },
     {
       "status": 403,
@@ -113,11 +113,19 @@
     },
     {
       "status": 403,
+      "url": "https://www.cisco.com/c/en/us/solutions/enterprise-networks/what-is-enterprise-networking.html"
+    },
+    {
+      "status": 403,
       "url": "https://www.cisco.com/c/en/us/solutions/small-business/resource-center/networking/networking-basics.html"
     },
     {
       "status": 403,
       "url": "https://www.cloudflare.com/learning/security/ddos/glossary/common-ddos-attack-vectors"
+    },
+    {
+      "status": 403,
+      "url": "https://www.cisco.com/c/en/us/products/security/what-is-network-security.html"
     },
     {
       "status": 403,
@@ -129,10 +137,6 @@
     },
     {
       "status": 403,
-      "url": "https://www.cisco.com/c/en/us/solutions/enterprise-networks/what-is-enterprise-networking.html"
-    },
-    {
-      "status": 403,
       "url": "https://www.cloudflare.com/learning/ddos/what-is-a-ddos-attack"
     },
     {
@@ -141,15 +145,11 @@
     },
     {
       "status": 403,
-      "url": "https://www.cisco.com/c/en/us/products/security/what-is-network-security.html"
+      "url": "https://www.cloudflare.com/learning/security/what-is-web-security"
     },
     {
       "status": 403,
       "url": "https://www.cloudflare.com/learning/dns/what-is-dns"
-    },
-    {
-      "status": 403,
-      "url": "https://www.cloudflare.com/learning/security/what-is-web-security"
     },
     {
       "status": 403,
@@ -177,11 +177,11 @@
     },
     {
       "status": 403,
-      "url": "https://tools.myosint.training/"
+      "url": "https://nixintel.info/osint/geolocation-at-the-retail-park/"
     },
     {
       "status": 403,
-      "url": "https://nixintel.info/osint/geolocation-at-the-retail-park/"
+      "url": "https://tools.myosint.training/"
     },
     {
       "status": 403,
@@ -197,11 +197,11 @@
     },
     {
       "status": 403,
-      "url": "https://tineye.com/"
+      "url": "https://www.tracelabs.org/"
     },
     {
       "status": 403,
-      "url": "https://www.tracelabs.org/"
+      "url": "https://tineye.com/"
     },
     {
       "status": 464,
@@ -250,7 +250,24 @@
     {
       "status": 403,
       "url": "https://www.aircrack-ng.org"
+    },
+    {
+      "status": "TypeError",
+      "url": "https://tmuxcheatsheet.com/"
+    },
+    {
+      "status": 429,
+      "url": "https://loop.runs-on.dev/"
     }
   ],
-  "failures": []
+  "failures": [
+    {
+      "status": "EAI_AGAIN",
+      "url": "https://picoctf.org/"
+    },
+    {
+      "status": 503,
+      "url": "https://raw.githubusercontent.com/eelsivart/nessus-report-downloader/master/nessus6-report-downloader.rb"
+    }
+  ]
 }
